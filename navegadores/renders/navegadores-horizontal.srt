@@ -1,0 +1,215 @@
+1
+00:00:01,000 --> 00:00:03,878
+¿Una página se ve mal o no carga como debería?
+
+2
+00:00:06,768 --> 00:00:09,891
+Muchas veces se arregla en dos segundos con este atajo.
+
+3
+00:00:10,576 --> 00:00:13,867
+Y si quieres borrar tu historial, también te enseño cómo.
+
+4
+00:00:16,252 --> 00:00:18,647
+En esta guía verás los atajos más útiles,
+
+5
+00:00:18,697 --> 00:00:20,185
+cómo ver y borrar tu historial,
+
+6
+00:00:20,235 --> 00:00:24,935
+y cómo limpiar la caché y las cookies en Chrome, Edge, Firefox, Brave y Opera.
+
+7
+00:00:27,504 --> 00:00:30,160
+Primero, elige según tu objetivo.
+
+8
+00:00:30,932 --> 00:00:33,922
+El historial es la lista de páginas que visitaste.
+
+9
+00:00:34,196 --> 00:00:37,515
+Bórralo por privacidad: no cierra ninguna sesión.
+
+10
+00:00:38,296 --> 00:00:41,832
+La caché guarda copias de las páginas para que carguen rápido.
+
+11
+00:00:42,095 --> 00:00:45,091
+Bórrala si una web se ve mal o desactualizada.
+
+12
+00:00:45,876 --> 00:00:48,754
+Las cookies mantienen tus sesiones iniciadas.
+
+13
+00:00:49,029 --> 00:00:52,503
+Si las borras, tendrás que volver a entrar con tu contraseña.
+
+14
+00:00:55,088 --> 00:00:57,354
+Aprende estos cinco atajos.
+
+15
+00:00:58,232 --> 00:01:02,225
+Uno: recarga normal, con F5 o Ctrl + R.
+
+16
+00:01:02,499 --> 00:01:06,129
+Vuelve a cargar la página y puede reutilizar copias guardadas.
+
+17
+00:01:08,016 --> 00:01:11,258
+Dos: recarga forzada, con Ctrl + Shift + R.
+
+18
+00:01:11,308 --> 00:01:15,139
+Descarga todo de nuevo: pruébala primero si una página falla.
+
+19
+00:01:17,008 --> 00:01:20,243
+Tres: el historial, con Ctrl + H.
+
+20
+00:01:20,506 --> 00:01:24,594
+En Firefox, la lista completa se abre con Ctrl + Shift + H.
+
+21
+00:01:26,480 --> 00:01:30,595
+Cuatro: la ventana de borrado, con Ctrl + Shift + Supr.
+
+22
+00:01:30,858 --> 00:01:34,467
+Es el atajo maestro y funciona igual en los cinco navegadores.
+
+23
+00:01:36,360 --> 00:01:39,914
+Y cinco: la ventana privada, con Ctrl + Shift + N,
+
+24
+00:01:39,964 --> 00:01:42,570
+o Ctrl + Shift + P en Firefox.
+
+25
+00:01:42,833 --> 00:01:45,472
+Lo que navegas ahí no queda en el historial.
+
+26
+00:01:48,644 --> 00:01:52,325
+Con Ctrl + Shift + Supr se abre la ventana de borrado.
+
+27
+00:01:53,204 --> 00:01:57,319
+Arriba eliges el período: la última hora, hoy o desde siempre.
+
+28
+00:01:58,196 --> 00:02:00,662
+Luego marca solo lo que necesitas.
+
+29
+00:02:01,356 --> 00:02:05,761
+Para borrar tu historial sin cerrar sesiones, marca únicamente el historial.
+
+30
+00:02:07,260 --> 00:02:10,317
+Si una página falla, marca solo la caché.
+
+31
+00:02:11,796 --> 00:02:14,808
+Y marca las cookies solo si quieres empezar de cero.
+
+32
+00:02:15,071 --> 00:02:17,655
+Para terminar, pulsa el botón de borrar.
+
+33
+00:02:21,040 --> 00:02:25,456
+En Chrome, abre los tres puntos, entra en Historial y otra vez en Historial.
+
+34
+00:02:26,744 --> 00:02:29,763
+Para borrar una sola página, pasa el cursor sobre ella,
+
+35
+00:02:29,813 --> 00:02:32,786
+abre sus tres puntos y elige Quitar del historial.
+
+36
+00:02:36,180 --> 00:02:39,125
+En Edge, Ctrl + H abre un panel.
+
+37
+00:02:40,220 --> 00:02:45,081
+Para ver la lista completa, pulsa sus tres puntos y elige Abrir página del historial.
+
+38
+00:02:46,156 --> 00:02:50,316
+Para borrar una página, pasa el cursor sobre ella y pulsa la equis.
+
+39
+00:02:53,496 --> 00:02:58,012
+En Firefox, usa Ctrl + Shift + H para abrir el historial completo.
+
+40
+00:02:59,296 --> 00:03:03,812
+Para borrar una página, haz clic derecho sobre ella y elige Eliminar página.
+
+41
+00:03:07,096 --> 00:03:08,734
+Brave funciona igual que Chrome:
+
+42
+00:03:08,784 --> 00:03:11,155
+menú de las tres líneas, Historial,
+
+43
+00:03:12,040 --> 00:03:15,019
+y cada página se quita desde sus tres puntos.
+
+44
+00:03:18,104 --> 00:03:22,810
+En Opera, abre el historial con Ctrl + H o con el reloj de la barra lateral,
+
+45
+00:03:23,696 --> 00:03:26,151
+y borra cada página con la equis.
+
+46
+00:03:29,332 --> 00:03:34,015
+Un cuidado importante: en Chrome, Brave y Opera hay opciones avanzadas.
+
+47
+00:03:34,900 --> 00:03:37,641
+Deja sin marcar las contraseñas y el autocompletado,
+
+48
+00:03:37,691 --> 00:03:39,895
+o borrarás tus claves guardadas.
+
+49
+00:03:40,780 --> 00:03:43,354
+Y si una página falla, sigue este orden:
+
+50
+00:03:43,404 --> 00:03:46,228
+primero la recarga forzada, después solo la caché,
+
+51
+00:03:46,278 --> 00:03:49,084
+y las cookies únicamente como último recurso.
+
+52
+00:03:52,172 --> 00:03:57,069
+Listo. Ya sabes ver y borrar tu historial, limpiar la caché y las cookies,
+
+53
+00:03:57,119 --> 00:03:59,746
+y usar los atajos que lo hacen en segundos.
+
+54
+00:04:00,644 --> 00:04:03,077
+Guarda este video para tenerlo a mano.

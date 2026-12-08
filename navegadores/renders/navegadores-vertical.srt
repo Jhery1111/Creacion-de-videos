@@ -1,0 +1,63 @@
+1
+00:00:00,800 --> 00:00:04,527
+¿Una página falla? Pulsa Ctrl + Shift + R:
+
+2
+00:00:04,577 --> 00:00:07,238
+la recarga forzada la arregla en segundos.
+
+3
+00:00:10,520 --> 00:00:13,889
+Historial: privacidad, no cierra sesiones.
+
+4
+00:00:14,568 --> 00:00:17,491
+Caché: arregla páginas que se ven mal.
+
+5
+00:00:18,160 --> 00:00:21,551
+Cookies: si las borras, se cierran tus sesiones.
+
+6
+00:00:23,932 --> 00:00:25,474
+Atajos clave:
+
+7
+00:00:26,104 --> 00:00:28,492
+Ctrl + H: tu historial.
+
+8
+00:00:29,668 --> 00:00:33,137
+Ctrl + Shift + Supr: la ventana de borrado.
+
+9
+00:00:34,312 --> 00:00:38,271
+Ctrl + Shift + N: ventana privada, sin historial.
+
+10
+00:00:40,960 --> 00:00:43,121
+En la ventana de borrado, elige el período
+
+11
+00:00:43,171 --> 00:00:46,200
+y marca solo el historial para no cerrar sesiones.
+
+12
+00:00:47,080 --> 00:00:50,048
+Deja sin marcar contraseñas y autocompletado.
+
+13
+00:00:52,720 --> 00:00:55,600
+¿Solo una página? Abre el historial,
+
+14
+00:00:55,650 --> 00:00:58,044
+pasa el cursor sobre ella y quítala.
+
+15
+00:01:01,336 --> 00:01:04,950
+Funciona en Chrome, Edge, Firefox, Brave y Opera.
+
+16
+00:01:05,624 --> 00:01:08,057
+Guarda este video para tenerlo a mano.
