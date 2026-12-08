@@ -1,0 +1,512 @@
+{
+ "0": [
+  {
+   "file": "h00_u0.mp3",
+   "dur": 3.168,
+   "segments": [
+    {
+     "text": "¿Una página se ve mal o no carga como debería?",
+     "start": 0.0,
+     "end": 2.378
+    }
+   ]
+  },
+  {
+   "file": "h00_u1.mp3",
+   "dur": 3.408,
+   "segments": [
+    {
+     "text": "Muchas veces se arregla en dos segundos con este atajo.",
+     "start": 0.0,
+     "end": 2.623
+    }
+   ]
+  },
+  {
+   "file": "h00_u2.mp3",
+   "dur": 3.576,
+   "segments": [
+    {
+     "text": "Y si quieres borrar tu historial, también te enseño cómo.",
+     "start": 0.0,
+     "end": 2.791
+    }
+   ]
+  }
+ ],
+ "1": [
+  {
+   "file": "h01_u0.mp3",
+   "dur": 8.952,
+   "segments": [
+    {
+     "text": "En esta guía verás los atajos más útiles,",
+     "start": 0.0,
+     "end": 2.167
+    },
+    {
+     "text": "cómo ver y borrar tu historial,",
+     "start": 2.445,
+     "end": 3.704
+    },
+    {
+     "text": "y cómo limpiar la caché y las cookies en Chrome, Edge, Firefox, Brave y Opera.",
+     "start": 3.983,
+     "end": 8.183
+    }
+   ]
+  }
+ ],
+ "2": [
+  {
+   "file": "h02_u0.mp3",
+   "dur": 2.928,
+   "segments": [
+    {
+     "text": "Primero, elige según tu objetivo.",
+     "start": 0.0,
+     "end": 2.156
+    }
+   ]
+  },
+  {
+   "file": "h02_u1.mp3",
+   "dur": 6.864,
+   "segments": [
+    {
+     "text": "El historial es la lista de páginas que visitaste.",
+     "start": 0.0,
+     "end": 2.49
+    },
+    {
+     "text": "Bórralo por privacidad: no cierra ninguna sesión.",
+     "start": 3.264,
+     "end": 6.083
+    }
+   ]
+  },
+  {
+   "file": "h02_u2.mp3",
+   "dur": 7.08,
+   "segments": [
+    {
+     "text": "La caché guarda copias de las páginas para que carguen rápido.",
+     "start": 0.0,
+     "end": 3.036
+    },
+    {
+     "text": "Bórrala si una web se ve mal o desactualizada.",
+     "start": 3.799,
+     "end": 6.295
+    }
+   ]
+  },
+  {
+   "file": "h02_u3.mp3",
+   "dur": 6.912,
+   "segments": [
+    {
+     "text": "Las cookies mantienen tus sesiones iniciadas.",
+     "start": 0.0,
+     "end": 2.378
+    },
+    {
+     "text": "Si las borras, tendrás que volver a entrar con tu contraseña.",
+     "start": 3.153,
+     "end": 6.127
+    }
+   ]
+  }
+ ],
+ "3": [
+  {
+   "file": "h03_u0.mp3",
+   "dur": 2.544,
+   "segments": [
+    {
+     "text": "Aprende estos cinco atajos.",
+     "start": 0.0,
+     "end": 1.766
+    }
+   ]
+  },
+  {
+   "file": "h03_u1.mp3",
+   "dur": 8.184,
+   "segments": [
+    {
+     "text": "Uno: recarga normal, con F5 o Ctrl + R.",
+     "start": 0.0,
+     "end": 3.493
+    },
+    {
+     "text": "Vuelve a cargar la página y puede reutilizar copias guardadas.",
+     "start": 4.267,
+     "end": 7.397
+    }
+   ]
+  },
+  {
+   "file": "h03_u2.mp3",
+   "dur": 7.392,
+   "segments": [
+    {
+     "text": "Dos: recarga forzada, con Ctrl + Shift + R.",
+     "start": 0.0,
+     "end": 3.281
+    },
+    {
+     "text": "Descarga todo de nuevo: pruébala primero si una página falla.",
+     "start": 3.292,
+     "end": 6.623
+    }
+   ]
+  },
+  {
+   "file": "h03_u3.mp3",
+   "dur": 7.872,
+   "segments": [
+    {
+     "text": "Tres: el historial, con Ctrl + H.",
+     "start": 0.0,
+     "end": 2.735
+    },
+    {
+     "text": "En Firefox, la lista completa se abre con Ctrl + Shift + H.",
+     "start": 3.498,
+     "end": 7.086
+    }
+   ]
+  },
+  {
+   "file": "h03_u4.mp3",
+   "dur": 8.28,
+   "segments": [
+    {
+     "text": "Cuatro: la ventana de borrado, con Ctrl + Shift + Supr.",
+     "start": 0.0,
+     "end": 3.615
+    },
+    {
+     "text": "Es el atajo maestro y funciona igual en los cinco navegadores.",
+     "start": 4.378,
+     "end": 7.487
+    }
+   ]
+  },
+  {
+   "file": "h03_u5.mp3",
+   "dur": 9.384,
+   "segments": [
+    {
+     "text": "Y cinco: la ventana privada, con Ctrl + Shift + N,",
+     "start": 0.0,
+     "end": 3.415
+    },
+    {
+     "text": "o Ctrl + Shift + P en Firefox.",
+     "start": 3.604,
+     "end": 5.71
+    },
+    {
+     "text": "Lo que navegas ahí no queda en el historial.",
+     "start": 6.473,
+     "end": 8.612
+    }
+   ]
+  }
+ ],
+ "4": [
+  {
+   "file": "h04_u0.mp3",
+   "dur": 3.96,
+   "segments": [
+    {
+     "text": "Con Ctrl + Shift + Supr se abre la ventana de borrado.",
+     "start": 0.0,
+     "end": 3.181
+    }
+   ]
+  },
+  {
+   "file": "h04_u1.mp3",
+   "dur": 4.392,
+   "segments": [
+    {
+     "text": "Arriba eliges el período: la última hora, hoy o desde siempre.",
+     "start": 0.0,
+     "end": 3.615
+    }
+   ]
+  },
+  {
+   "file": "h04_u2.mp3",
+   "dur": 2.76,
+   "segments": [
+    {
+     "text": "Luego marca solo lo que necesitas.",
+     "start": 0.0,
+     "end": 1.966
+    }
+   ]
+  },
+  {
+   "file": "h04_u3.mp3",
+   "dur": 4.704,
+   "segments": [
+    {
+     "text": "Para borrar tu historial sin cerrar sesiones, marca únicamente el historial.",
+     "start": 0.0,
+     "end": 3.905
+    }
+   ]
+  },
+  {
+   "file": "h04_u4.mp3",
+   "dur": 3.336,
+   "segments": [
+    {
+     "text": "Si una página falla, marca solo la caché.",
+     "start": 0.0,
+     "end": 2.557
+    }
+   ]
+  },
+  {
+   "file": "h04_u5.mp3",
+   "dur": 6.144,
+   "segments": [
+    {
+     "text": "Y marca las cookies solo si quieres empezar de cero.",
+     "start": 0.0,
+     "end": 2.512
+    },
+    {
+     "text": "Para terminar, pulsa el botón de borrar.",
+     "start": 3.275,
+     "end": 5.359
+    }
+   ]
+  }
+ ],
+ "5": [
+  {
+   "file": "h05_u0.mp3",
+   "dur": 4.704,
+   "segments": [
+    {
+     "text": "En Chrome, abre los tres puntos, entra en Historial y otra vez en Historial.",
+     "start": 0.0,
+     "end": 3.916
+    }
+   ]
+  },
+  {
+   "file": "h05_u1.mp3",
+   "dur": 6.336,
+   "segments": [
+    {
+     "text": "Para borrar una sola página, pasa el cursor sobre ella,",
+     "start": 0.0,
+     "end": 2.757
+    },
+    {
+     "text": "abre sus tres puntos y elige Quitar del historial.",
+     "start": 3.069,
+     "end": 5.542
+    }
+   ]
+  }
+ ],
+ "6": [
+  {
+   "file": "h06_u0.mp3",
+   "dur": 3.24,
+   "segments": [
+    {
+     "text": "En Edge, Ctrl + H abre un panel.",
+     "start": 0.0,
+     "end": 2.445
+    }
+   ]
+  },
+  {
+   "file": "h06_u1.mp3",
+   "dur": 5.136,
+   "segments": [
+    {
+     "text": "Para ver la lista completa, pulsa sus tres puntos y elige Abrir página del historial.",
+     "start": 0.0,
+     "end": 4.361
+    }
+   ]
+  },
+  {
+   "file": "h06_u2.mp3",
+   "dur": 4.44,
+   "segments": [
+    {
+     "text": "Para borrar una página, pasa el cursor sobre ella y pulsa la equis.",
+     "start": 0.0,
+     "end": 3.66
+    }
+   ]
+  }
+ ],
+ "7": [
+  {
+   "file": "h07_u0.mp3",
+   "dur": 4.8,
+   "segments": [
+    {
+     "text": "En Firefox, usa Ctrl + Shift + H para abrir el historial completo.",
+     "start": 0.0,
+     "end": 4.016
+    }
+   ]
+  },
+  {
+   "file": "h07_u1.mp3",
+   "dur": 4.8,
+   "segments": [
+    {
+     "text": "Para borrar una página, haz clic derecho sobre ella y elige Eliminar página.",
+     "start": 0.0,
+     "end": 4.016
+    }
+   ]
+  }
+ ],
+ "8": [
+  {
+   "file": "h08_u0.mp3",
+   "dur": 4.344,
+   "segments": [
+    {
+     "text": "Brave funciona igual que Chrome:",
+     "start": 0.0,
+     "end": 1.454
+    },
+    {
+     "text": "menú de las tres líneas, Historial,",
+     "start": 1.688,
+     "end": 3.559
+    }
+   ]
+  },
+  {
+   "file": "h08_u1.mp3",
+   "dur": 3.264,
+   "segments": [
+    {
+     "text": "y cada página se quita desde sus tres puntos.",
+     "start": 0.0,
+     "end": 2.479
+    }
+   ]
+  }
+ ],
+ "9": [
+  {
+   "file": "h09_u0.mp3",
+   "dur": 4.992,
+   "segments": [
+    {
+     "text": "En Opera, abre el historial con Ctrl + H o con el reloj de la barra lateral,",
+     "start": 0.0,
+     "end": 4.206
+    }
+   ]
+  },
+  {
+   "file": "h09_u1.mp3",
+   "dur": 2.736,
+   "segments": [
+    {
+     "text": "y borra cada página con la equis.",
+     "start": 0.0,
+     "end": 1.955
+    }
+   ]
+  }
+ ],
+ "10": [
+  {
+   "file": "h10_u0.mp3",
+   "dur": 4.968,
+   "segments": [
+    {
+     "text": "Un cuidado importante: en Chrome, Brave y Opera hay opciones avanzadas.",
+     "start": 0.0,
+     "end": 4.183
+    }
+   ]
+  },
+  {
+   "file": "h10_u1.mp3",
+   "dur": 5.28,
+   "segments": [
+    {
+     "text": "Deja sin marcar las contraseñas y el autocompletado,",
+     "start": 0.0,
+     "end": 2.557
+    },
+    {
+     "text": "o borrarás tus claves guardadas.",
+     "start": 2.791,
+     "end": 4.495
+    }
+   ]
+  },
+  {
+   "file": "h10_u2.mp3",
+   "dur": 8.592,
+   "segments": [
+    {
+     "text": "Y si una página falla, sigue este orden:",
+     "start": 0.0,
+     "end": 2.334
+    },
+    {
+     "text": "primero la recarga forzada, después solo la caché,",
+     "start": 2.624,
+     "end": 5.264
+    },
+    {
+     "text": "y las cookies únicamente como último recurso.",
+     "start": 5.498,
+     "end": 7.804
+    }
+   ]
+  }
+ ],
+ "11": [
+  {
+   "file": "h11_u0.mp3",
+   "dur": 7.872,
+   "segments": [
+    {
+     "text": "Listo. Ya sabes ver y borrar tu historial, limpiar la caché y las cookies,",
+     "start": 0.0,
+     "end": 4.679
+    },
+    {
+     "text": "y usar los atajos que lo hacen en segundos.",
+     "start": 4.947,
+     "end": 7.074
+    }
+   ]
+  },
+  {
+   "file": "h11_u1.mp3",
+   "dur": 2.712,
+   "segments": [
+    {
+     "text": "Guarda este video para tenerlo a mano.",
+     "start": 0.0,
+     "end": 1.933
+    }
+   ]
+  }
+ ]
+}

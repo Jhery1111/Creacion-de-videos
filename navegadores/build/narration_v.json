@@ -1,0 +1,172 @@
+{
+ "0": [
+  {
+   "file": "v00_u0.mp3",
+   "dur": 6.72,
+   "segments": [
+    {
+     "text": "¿Una página falla? Pulsa Ctrl + Shift + R:",
+     "start": 0.0,
+     "end": 3.498
+    },
+    {
+     "text": "la recarga forzada la arregla en segundos.",
+     "start": 3.777,
+     "end": 5.938
+    }
+   ]
+  }
+ ],
+ "1": [
+  {
+   "file": "v01_u0.mp3",
+   "dur": 3.648,
+   "segments": [
+    {
+     "text": "Historial: privacidad, no cierra sesiones.",
+     "start": 0.0,
+     "end": 2.869
+    }
+   ]
+  },
+  {
+   "file": "v01_u1.mp3",
+   "dur": 3.192,
+   "segments": [
+    {
+     "text": "Caché: arregla páginas que se ven mal.",
+     "start": 0.0,
+     "end": 2.423
+    }
+   ]
+  },
+  {
+   "file": "v01_u2.mp3",
+   "dur": 3.672,
+   "segments": [
+    {
+     "text": "Cookies: si las borras, se cierran tus sesiones.",
+     "start": 0.0,
+     "end": 2.891
+    }
+   ]
+  }
+ ],
+ "2": [
+  {
+   "file": "v02_u0.mp3",
+   "dur": 1.872,
+   "segments": [
+    {
+     "text": "Atajos clave:",
+     "start": 0.0,
+     "end": 1.042
+    }
+   ]
+  },
+  {
+   "file": "v02_u1.mp3",
+   "dur": 2.664,
+   "segments": [
+    {
+     "text": "Ctrl + H: tu historial.",
+     "start": 0.0,
+     "end": 1.888
+    }
+   ]
+  },
+  {
+   "file": "v02_u2.mp3",
+   "dur": 3.744,
+   "segments": [
+    {
+     "text": "Ctrl + Shift + Supr: la ventana de borrado.",
+     "start": 0.0,
+     "end": 2.969
+    }
+   ]
+  },
+  {
+   "file": "v02_u3.mp3",
+   "dur": 4.248,
+   "segments": [
+    {
+     "text": "Ctrl + Shift + N: ventana privada, sin historial.",
+     "start": 0.0,
+     "end": 3.459
+    }
+   ]
+  }
+ ],
+ "3": [
+  {
+   "file": "v03_u0.mp3",
+   "dur": 5.52,
+   "segments": [
+    {
+     "text": "En la ventana de borrado, elige el período",
+     "start": 0.0,
+     "end": 2.2
+    },
+    {
+     "text": "y marca solo el historial para no cerrar sesiones.",
+     "start": 2.211,
+     "end": 4.74
+    }
+   ]
+  },
+  {
+   "file": "v03_u1.mp3",
+   "dur": 3.24,
+   "segments": [
+    {
+     "text": "Deja sin marcar contraseñas y autocompletado.",
+     "start": 0.0,
+     "end": 2.468
+    }
+   ]
+  }
+ ],
+ "4": [
+  {
+   "file": "v04_u0.mp3",
+   "dur": 5.616,
+   "segments": [
+    {
+     "text": "¿Solo una página? Abre el historial,",
+     "start": 0.0,
+     "end": 2.64
+    },
+    {
+     "text": "pasa el cursor sobre ella y quítala.",
+     "start": 2.93,
+     "end": 4.824
+    }
+   ]
+  }
+ ],
+ "5": [
+  {
+   "file": "v05_u0.mp3",
+   "dur": 3.888,
+   "segments": [
+    {
+     "text": "Funciona en Chrome, Edge, Firefox, Brave y Opera.",
+     "start": 0.0,
+     "end": 3.114
+    }
+   ]
+  },
+  {
+   "file": "v05_u1.mp3",
+   "dur": 2.712,
+   "segments": [
+    {
+     "text": "Guarda este video para tenerlo a mano.",
+     "start": 0.0,
+     "end": 1.933
+    }
+   ]
+  }
+ ]
+}
