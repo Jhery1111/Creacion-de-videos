@@ -1,0 +1,59 @@
+1
+00:00:00,800 --> 00:00:03,032
+¿Una página se ve mal o no carga?
+
+2
+00:00:03,620 --> 00:00:05,592
+Pulsa Ctrl + Shift + R:
+
+3
+00:00:05,642 --> 00:00:07,679
+la recarga forzada la arregla.
+
+4
+00:00:10,364 --> 00:00:14,033
+Para que no se vean las páginas que visitaste, borra tu historial.
+
+5
+00:00:14,624 --> 00:00:16,061
+Pulsa Ctrl + H,
+
+6
+00:00:16,111 --> 00:00:18,661
+pasa el cursor sobre la página y quítala.
+
+7
+00:00:21,544 --> 00:00:25,102
+Para borrar todo, pulsa Ctrl + Shift + Supr.
+
+8
+00:00:25,784 --> 00:00:28,707
+Elige Desde siempre y pulsa Eliminar datos.
+
+9
+00:00:29,600 --> 00:00:33,760
+La caché arregla páginas que fallan; las cookies cierran tus sesiones.
+
+10
+00:00:36,240 --> 00:00:40,494
+¿No quieres dejar historial? Usa Ctrl + Shift + N.
+
+11
+00:00:40,774 --> 00:00:42,890
+Lo que navegas ahí no se guarda.
+
+12
+00:00:45,176 --> 00:00:47,854
+Funciona igual en Edge, Brave y Opera.
+
+13
+00:00:48,428 --> 00:00:52,320
+En Firefox, el historial completo es Ctrl + Shift + H.
+
+14
+00:00:54,704 --> 00:00:57,984
+Ojo: no marques contraseñas ni autocompletado.
+
+15
+00:00:58,580 --> 00:01:01,013
+Guarda este video para tenerlo a mano.
