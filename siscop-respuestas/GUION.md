@@ -1,6 +1,6 @@
 # Guion · SISCOP: cómo responder una correspondencia
 
-Video de **2:40**, 1920×1080, voz boliviana (es-BO), voseo y subtítulos.
+Video de **2:30**, 1920×1080, voz boliviana (es-BO), voseo y subtítulos.
 
 Mensaje central: **para contestar se usa Responder, nunca una Nueva correspondencia.**
 
@@ -43,18 +43,16 @@ Para cambiar algo: editá la frase, tachá con `~~así~~` lo que sobra o escrib�
 
 ---
 
-## Capítulo 2 · Por responder: dónde está
+## Capítulo 2 · Recepcionar: dónde llega
 
-*Duración: 27 s*
+*Duración: 17 s*
 
-**Se ve:** Bandeja de entrada: en cada fila "Enviado por…" y "Respondido por…". Carpeta Por responder con su contador. Panel del Instructivo del Comando General con la instrucción Dar respuesta. Recepcionar.
+**Se ve:** Bandeja de entrada: en cada fila "Enviado por…" y "Respondido por…". Se abre el oficio del Comando General (sin instrucciones) y se recepciona.
 
 **Voz:**
 
 1. Lo que tenés que contestar llega a tu Bandeja de entrada. En cada fila ves quién lo envió y, cuando ya se contestó, quién lo respondió.
-2. La carpeta Por responder te muestra lo que tu unidad todavía tiene que contestar.
-3. Al abrir un documento, sus instrucciones dicen qué se pide; por ejemplo, Dar respuesta.
-4. Antes de responder, recepcioná el documento: solo se responde lo que tu unidad ya recibió.
+2. Antes de responder, abrí el documento y recepcionalo: solo se responde lo que tu unidad ya recibió.
 
 **➕ Agregar:**
 

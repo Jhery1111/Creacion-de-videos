@@ -44,9 +44,7 @@ SCRIPT = {
     # 2 · Donde esta lo que hay que contestar
     2: [[s("Lo que tenés que contestar llega a tu Bandeja de entrada."),
          s("En cada fila ves quién lo envió y, cuando ya se contestó, quién lo respondió.")],
-        [s("La carpeta Por responder te muestra lo que tu unidad todavía tiene que contestar.")],
-        [s("Al abrir un documento, sus instrucciones dicen qué se pide; por ejemplo, Dar respuesta.")],
-        [s("Antes de responder, recepcioná el documento:"),
+        [s("Antes de responder, abrí el documento y recepcionalo:"),
          s("solo se responde lo que tu unidad ya recibió.")]],
     # 3 · Responder paso a paso
     3: [[s("Abrí el documento completo y hacé clic en Responder:"),

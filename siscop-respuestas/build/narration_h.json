@@ -92,39 +92,17 @@
   },
   {
    "file": "h02_u1.mp3",
-   "dur": 4.56,
+   "dur": 5.808,
    "segments": [
     {
-     "text": "La carpeta Por responder te muestra lo que tu unidad todavía tiene que contestar.",
+     "text": "Antes de responder, abrí el documento y recepcionalo:",
      "start": 0.0,
-     "end": 3.787
-    }
-   ]
-  },
-  {
-   "file": "h02_u2.mp3",
-   "dur": 5.304,
-   "segments": [
-    {
-     "text": "Al abrir un documento, sus instrucciones dicen qué se pide; por ejemplo, Dar respuesta.",
-     "start": 0.0,
-     "end": 4.541
-    }
-   ]
-  },
-  {
-   "file": "h02_u3.mp3",
-   "dur": 5.376,
-   "segments": [
-    {
-     "text": "Antes de responder, recepcioná el documento:",
-     "start": 0.0,
-     "end": 2.213
+     "end": 2.683
     },
     {
      "text": "solo se responde lo que tu unidad ya recibió.",
-     "start": 2.498,
-     "end": 4.617
+     "start": 2.946,
+     "end": 5.054
     }
    ]
   }

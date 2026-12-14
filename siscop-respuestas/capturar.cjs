@@ -3,7 +3,7 @@
 // Cada captura: caps/<nombre>.png a 3200x1800 (viewport 1600x900 con escala 2) y las cajas de
 // los controles que el video senala, tomadas del DOM: build/targets.json y build/targets.js.
 //
-// Datos: ../siscop-secretaria/datos/preparar.sh y luego datos/extra.mjs.
+// Datos: datos/preparar.sh (sin derivaciones ni instrucciones).
 // Uso: node capturar.cjs [--solo seccion,...]   (SISCOP local en :5050)
 const { chromium } = require('playwright')
 const fs = require('fs')
@@ -78,19 +78,10 @@ seccion('bandeja', async () => {
   await cap('01-entrada', {
     menu: nav('Bandeja de entrada'),
     carpetas: css('.bandeja-layout .v-navigation-drawer').first(),
-    porResponder: carpeta('Por responder'),
     respuestas: carpeta('Respuestas recibidas'),
     fila: fila(MANT),
     enviadoPor: fila(MANT).getByText(/Enviado por/),
     respondido: fila('Requerimiento de cuentas').getByText(/Respondido por/),
-    chipPor: css('.bandeja-row').getByText('Por responder', { exact: true }).first(),
-  })
-  await carpeta('Por responder').click(); await espera(1200); await quitarMouse()
-  await cap('02-por-responder', {
-    carpeta: carpeta('Por responder'),
-    fila: css('.bandeja-row').first(),
-    chip: css('.bandeja-row').first().getByText('Por responder', { exact: true }),
-    contador: css('.v-chip').filter({ hasText: /por responder/ }).first(),
   })
   await ir('/correspondencia/nueva'); await quitarMouse()
   await cap('03-nueva', {
@@ -109,7 +100,6 @@ seccion('responder', async () => {
   await cap('04-panel', {
     fila: fila(MANT),
     panel,
-    instrucciones: panel.getByText('Instrucciones', { exact: true }).locator('xpath=..'),
     recepcionar: panel.getByRole('button', { name: /^Recepcionar/ }),
   })
   await panel.getByRole('button', { name: /^Recepcionar/ }).click(); await espera(800)
@@ -127,7 +117,6 @@ seccion('responder', async () => {
   await quitarMouse()
   await cap('06-detalle', {
     codigo: css('.text-h5, .text-h4').filter({ hasText: /^\d+[IE][A-Z]$/ }).first(),
-    instrucciones: txt('Instrucciones:').locator('xpath=..'),
     responder: acciones.getByRole('button', { name: /^Responder$/i }),
   })
   await acciones.getByRole('button', { name: /^Responder$/i }).click(); await espera(1500)

@@ -54,7 +54,9 @@ const USUARIOS = {
 
 const lectura = ['VER_INICIO', 'VER_BANDEJA_ENTRADA', 'VER_BANDEJA_SALIDA']
 const operacion = ['CREAR_CORRESPONDENCIA', 'EDITAR_CORRESPONDENCIA', 'ATENDER_CORRESPONDENCIA']
-const ventanilla = ['ENVIAR_CORRESPONDENCIA', 'RECEPCIONAR_CORRESPONDENCIA', 'DERIVAR_CORRESPONDENCIA', 'RESPONDER_CORRESPONDENCIA']
+// Igual que SISCOP: derivar esta suspendido (DERIVAR=1 lo vuelve a poner, para un SISCOP que aun deriva).
+const DERIVAR = process.env.DERIVAR === '1'
+const ventanilla = ['ENVIAR_CORRESPONDENCIA', 'RECEPCIONAR_CORRESPONDENCIA', ...(DERIVAR ? ['DERIVAR_CORRESPONDENCIA'] : []), 'RESPONDER_CORRESPONDENCIA']
 const administracion = ['ARCHIVAR_CORRESPONDENCIA', 'RECEPCION_TERCEROS', 'VER_RECEPCION', 'VER_CONFIGURACION', 'GESTIONAR_ADSCRIPCIONES', 'VER_ORGANIGRAMA']
 const permisos = (rol, unidad) => !unidad ? [] : rol === 'SECRETARIA'
   ? [...lectura, ...operacion, ...ventanilla, ...administracion] : [...lectura, ...operacion]
@@ -185,7 +187,7 @@ async function main() {
   await recepcionar('carla', await detalleDe(circular.id, U.TELEMATICA))
   await api(tok.carla, 'PATCH', `/detalle/${(await detalleDe(circular.id, U.TELEMATICA)).id}/atender`)
   await recepcionar('carla', await detalleDe(informe.id, U.TELEMATICA))
-  {
+  if (DERIVAR) {
     const d = new FormData()
     for (const [k, v] of Object.entries({ estadoArchivo: 'SIN_ADJUNTO', instrucciones: `${I['DAR CURSO']},${I.INFORMAR}`, referencia: informe.referencia }))
       d.append(k, v)
@@ -234,11 +236,15 @@ async function main() {
     referencia: 'Respaldo semanal de la información de los servidores' },
   cuerpo: 'Se dispone el respaldo semanal de la información de los servidores institucionales a cargo de cada dependencia.' })
 
-  // Documento principal: el Comando General envia un Instructivo INTERNO, con instrucciones.
+  // Documento principal: el Comando General envia un Instructivo INTERNO, con instrucciones (o un oficio sin instrucciones, ver CG_SIN_INSTRUCCIONES).
   // Personal y La Paz ya respondieron; Telematica lo recibe pendiente.
-  const cg = await crearCorr(tok.elena, await nombreUnidad(U.COMANDO), { anexos: 1, campos: { ...remitentes.elena, tipoRegistro: 'INTERNO',
-    numeroDocumento: 'INST. CG N° 045/2026', tipoDocumentoId: T.INSTRUCTIVO, clasificacionId: C.CORRIENTE,
-    instrucciones: `${I.INFORMAR},${I['DAR RESPUESTA']}`, referencia: 'Mantenimiento preventivo de equipos de computación' },
+  // CG_SIN_INSTRUCCIONES=1 (video de Respuestas): un oficio sin instrucciones. Sigue INTERNO: SISCOP no deja
+  // al Comando General enviar externos, porque todas las unidades son sus dependientes.
+  const cgCampos = process.env.CG_SIN_INSTRUCCIONES === '1'
+    ? { numeroDocumento: 'OF. CG N° 045/2026', tipoDocumentoId: T.OFICIO }
+    : { numeroDocumento: 'INST. CG N° 045/2026', tipoDocumentoId: T.INSTRUCTIVO, instrucciones: `${I.INFORMAR},${I['DAR RESPUESTA']}` }
+  const cg = await crearCorr(tok.elena, await nombreUnidad(U.COMANDO), { anexos: 1, campos: { ...remitentes.elena, tipoRegistro: 'INTERNO', ...cgCampos,
+    clasificacionId: C.CORRIENTE, referencia: 'Mantenimiento preventivo de equipos de computación' },
   cuerpo: 'Se instruye realizar el mantenimiento preventivo de los equipos de computación de cada unidad e informar su cronograma.' })
   await api(tok.elena, 'POST', `/correspondencia/${cg.id}/enviar`, { unidadesDestino: [U.TELEMATICA, U.PERSONAL, U.LA_PAZ] })
   for (const [quien, unidad, num, ref] of [

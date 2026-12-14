@@ -260,7 +260,7 @@
 
   // ---------- capitulos ----------
   const STEPS = {
-    1: ['NO', 'Nueva correspondencia'], 2: ['POR RESPONDER', 'Dónde está'], 3: ['RESPONDER', 'Paso a paso'],
+    1: ['NO', 'Nueva correspondencia'], 2: ['RECEPCIONAR', 'Dónde llega'], 3: ['RESPONDER', 'Paso a paso'],
     4: ['RESULTADO', 'Atendido'], 5: ['DEL OTRO LADO', 'Respuestas recibidas'],
   };
   const NCH = 5;
@@ -373,23 +373,19 @@
   scene(2, function (root, T, ctx) {
     const k = kit(root, ctx);
     const S = T.S;
-    const E = '01-entrada', PR = '02-por-responder', PA = '04-panel';
-    const tPor = S(1, 0) + 0.3, tPanel = S(2, 0) - 0.2, tRec = S(3, 0) + 0.9;
-    k.shot(E).shot(PR, tPor + 0.15).shot(PA, tPanel, 0.4).shot('05-recepcionada', tRec + 0.25);
+    const E = '01-entrada', PA = '04-panel';
+    const tPanel = S(1, 0) + 0.7, tRec = S(1, 1) - 0.1;
+    k.shot(E).shot(PA, tPanel + 0.15, 0.4).shot('05-recepcionada', tRec + 0.25);
     k.click(E, 'menu', S(0, 0) + 0.8, 1.0).spot(E, 'fila', S(0, 0) + 1.3, S(0, 1), 3);
     k.zoom(union(R(E, 'fila'), R(E, 'respondido')), 1.35, S(0, 1) + 0.1, 0.8);
-    k.hl(E, 'enviadoPor', S(0, 1) + 0.4, S(0, 1) + 2.2, 3).hl(E, 'respondido', S(0, 1) + 2.4, tPor - 0.2, 3);
+    k.hl(E, 'enviadoPor', S(0, 1) + 0.4, S(0, 1) + 2.2, 3).hl(E, 'respondido', S(0, 1) + 2.4, tPanel - 0.3, 3);
     k.at(mid(R(E, 'enviadoPor')), S(0, 1) + 0.5, 0.8).at(mid(R(E, 'respondido')), S(0, 1) + 2.5, 0.7);
-    k.tip('Quién envió · quién respondió', 'En cada fila', S(0, 1) + 0.6, tPor - 0.2, { icon: IC.users, pos: 'br' });
-    k.home(tPor - 0.3, 0.5).click(E, 'porResponder', tPor, 0.8);
-    k.spot(PR, 'fila', tPor + 0.5, tPanel - 0.1, 4).hl(PR, 'contador', tPor + 0.9, tPanel - 0.1, 3);
-    k.tip('Lo que falta contestar', 'Por responder', S(1, 0) + 0.6, tPanel - 0.1, { icon: IC.reply, pos: 'br' });
-    k.zoom(R(PA, 'panel'), 1.3, tPanel + 0.3, 0.7).spot(PA, 'instrucciones', S(2, 0) + 0.6, tRec - 0.3, 4);
-    k.at(mid(R(PA, 'instrucciones')), S(2, 0) + 0.9, 0.8);
-    k.tip('Dar respuesta', 'Lo que se pide', S(2, 0) + 1.2, S(3, 0) - 0.1, { icon: IC.check, pos: 'bl' });
+    k.tip('Quién envió · quién respondió', 'En cada fila', S(0, 1) + 0.6, tPanel - 0.3, { icon: IC.users, pos: 'br' });
+    k.home(tPanel - 0.7, 0.5).click(E, 'fila', tPanel, 0.7);
+    k.zoom(R(PA, 'panel'), 1.3, tPanel + 0.4, 0.7).spot(PA, 'recepcionar', tPanel + 0.8, tRec - 0.1, 4);
     k.click(PA, 'recepcionar', tRec, 0.8).home(tRec + 0.2, 0.6).sfx(tRec + 0.4, 'chime');
     k.spot('05-recepcionada', 'estado', tRec + 0.5, T.dur - 0.2, 5);
-    k.tip('Primero recepcioná', 'Antes de responder', S(3, 1) + 0.1, T.dur - 0.2, { icon: IC.inbox, pos: 'br' });
+    k.tip('Primero recepcioná', 'Antes de responder', S(1, 1) + 0.1, T.dur - 0.2, { icon: IC.inbox, pos: 'br' });
     return k.done();
   });
 
@@ -402,7 +398,7 @@
       t4 = S(5, 1) + 0.2, tEnv = E(5) + 0.4;
     k.shot(D).shot(P1, tR + 0.15).shot(U1, tSig + 0.25, 0.3).shot(U2, tAnx + 0.2, 0.3).shot(P2, tUsar + 0.15)
       .shot(P3, t3 + 0.15).shot(P4, t4 + 0.15, 0.4).shot('13-respondida', tEnv + 0.15);
-    k.spot(D, 'instrucciones', 0.2, tR - 0.6, 4);
+    k.spot(D, 'responder', 0.2, tR - 0.6, 4);
     k.click(D, 'responder', tR, 1.1).lens(D, 'responder', tR - 0.6, tR + 0.4, { dx: -240, dy: 150 });
     k.spot(P1, 'destino', S(0, 1) + 0.05, S(1, 0) - 0.1, 4);
     k.tip('Llega a quien te lo envió', 'Respuesta', S(0, 1) + 0.3, S(1, 0) - 0.1, { icon: IC.reply, pos: 'br' });

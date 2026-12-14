@@ -2,7 +2,7 @@
  "fps": 30,
  "width": 1920,
  "height": 1080,
- "duration": 160.012,
+ "duration": 149.78,
  "scenes": [
   {
    "id": 0,
@@ -96,7 +96,7 @@
   {
    "id": 2,
    "start": 33.696,
-   "dur": 27.288,
+   "dur": 17.056,
    "utts": [
     {
      "file": "h02_u0.mp3",
@@ -118,41 +118,17 @@
     {
      "file": "h02_u1.mp3",
      "start": 9.448,
-     "dur": 4.56,
+     "dur": 5.808,
      "segments": [
       {
-       "text": "La carpeta Por responder te muestra lo que tu unidad todavía tiene que contestar.",
+       "text": "Antes de responder, abrí el documento y recepcionalo:",
        "start": 9.448,
-       "end": 13.235
-      }
-     ]
-    },
-    {
-     "file": "h02_u2.mp3",
-     "start": 14.608,
-     "dur": 5.304,
-     "segments": [
-      {
-       "text": "Al abrir un documento, sus instrucciones dicen qué se pide; por ejemplo, Dar respuesta.",
-       "start": 14.608,
-       "end": 19.149
-      }
-     ]
-    },
-    {
-     "file": "h02_u3.mp3",
-     "start": 20.512,
-     "dur": 5.376,
-     "segments": [
-      {
-       "text": "Antes de responder, recepcioná el documento:",
-       "start": 20.512,
-       "end": 22.725
+       "end": 12.131
       },
       {
        "text": "solo se responde lo que tu unidad ya recibió.",
-       "start": 23.01,
-       "end": 25.129
+       "start": 12.394,
+       "end": 14.502
       }
      ]
     }
@@ -160,7 +136,7 @@
   },
   {
    "id": 3,
-   "start": 60.984,
+   "start": 50.752,
    "dur": 40.116,
    "utts": [
     {
@@ -259,7 +235,7 @@
   },
   {
    "id": 4,
-   "start": 101.1,
+   "start": 90.868,
    "dur": 11.216,
    "utts": [
     {
@@ -290,7 +266,7 @@
   },
   {
    "id": 5,
-   "start": 112.316,
+   "start": 102.084,
    "dur": 29.28,
    "utts": [
     {
@@ -365,7 +341,7 @@
   },
   {
    "id": 6,
-   "start": 141.596,
+   "start": 131.364,
    "dur": 18.416,
    "utts": [
     {
@@ -469,149 +445,139 @@
    "end": 42.276
   },
   {
-   "text": "La carpeta Por responder te muestra lo que tu unidad todavía tiene que contestar.",
+   "text": "Antes de responder, abrí el documento y recepcionalo:",
    "start": 43.144,
-   "end": 47.431
-  },
-  {
-   "text": "Al abrir un documento, sus instrucciones dicen qué se pide; por ejemplo, Dar respuesta.",
-   "start": 48.304,
-   "end": 53.345
-  },
-  {
-   "text": "Antes de responder, recepcioná el documento:",
-   "start": 54.208,
-   "end": 56.656
+   "end": 46.04
   },
   {
    "text": "solo se responde lo que tu unidad ya recibió.",
-   "start": 56.706,
-   "end": 59.325
+   "start": 46.09,
+   "end": 48.698
   },
   {
    "text": "Abrí el documento completo y hacé clic en Responder:",
-   "start": 61.984,
-   "end": 64.606
+   "start": 51.752,
+   "end": 54.374
   },
   {
    "text": "la respuesta va directo a la bandeja de quien te lo envió.",
-   "start": 64.656,
-   "end": 67.571
+   "start": 54.424,
+   "end": 57.339
   },
   {
    "text": "En el paso uno, si vuelve a otra unidad de la Policía, elegí Externo;",
-   "start": 68.44,
-   "end": 72.647
+   "start": 58.208,
+   "end": 62.415
   },
   {
    "text": "y marcá la clasificación.",
-   "start": 72.697,
-   "end": 74.486
+   "start": 62.465,
+   "end": 64.254
   },
   {
    "text": "En el paso dos cargá los datos de tu oficio y adjuntá su PDF.",
-   "start": 75.352,
-   "end": 79.235
+   "start": 65.12,
+   "end": 69.003
   },
   {
    "text": "El sistema une tu respuesta al documento que recibiste:",
-   "start": 80.004,
-   "end": 82.67
+   "start": 69.772,
+   "end": 72.438
   },
   {
    "text": "sus hojas van primero, con candado, y las tuyas después.",
-   "start": 82.72,
-   "end": 86.356
+   "start": 72.488,
+   "end": 76.124
   },
   {
    "text": "Podés sumar más de un PDF y ordenarlos antes de aplicar.",
-   "start": 87.228,
-   "end": 90.739
+   "start": 76.996,
+   "end": 80.507
   },
   {
    "text": "En el paso tres el remitente ya viene cargado: escribí la referencia.",
-   "start": 91.62,
-   "end": 95.94
+   "start": 81.388,
+   "end": 85.708
   },
   {
    "text": "Revisá el resumen y hacé clic en Enviar respuesta.",
-   "start": 96.187,
-   "end": 99.037
+   "start": 85.955,
+   "end": 88.805
   },
   {
    "text": "El documento queda Atendido, con tu respuesta dentro de su expediente.",
-   "start": 102.1,
-   "end": 106.179
+   "start": 91.868,
+   "end": 95.947
   },
   {
    "text": "Y en la bandeja queda a la vista quién de tu unidad lo respondió.",
-   "start": 107.044,
-   "end": 110.446
+   "start": 96.812,
+   "end": 100.214
   },
   {
    "text": "Del otro lado, el Comando General la recibe en Respuestas recibidas,",
-   "start": 113.316,
-   "end": 116.9
+   "start": 103.084,
+   "end": 106.668
   },
   {
    "text": "marcada como Respuesta.",
-   "start": 116.95,
-   "end": 118.641
+   "start": 106.718,
+   "end": 108.409
   },
   {
    "text": "Al abrir su documento, en la pestaña Respuestas tiene una tarjeta por cada unidad que contestó,",
-   "start": 119.508,
-   "end": 124.25
+   "start": 109.276,
+   "end": 114.018
   },
   {
    "text": "con su escudo y su documento.",
-   "start": 124.3,
-   "end": 126.155
+   "start": 114.068,
+   "end": 115.923
   },
   {
    "text": "Toca la tuya y ve tu respuesta con el original adelante.",
-   "start": 127.22,
-   "end": 130.523
+   "start": 116.988,
+   "end": 120.291
   },
   {
    "text": "Una nueva correspondencia nunca aparecería acá.",
-   "start": 130.782,
-   "end": 133.719
+   "start": 120.55,
+   "end": 123.487
   },
   {
    "text": "Lo mismo vale para tu unidad:",
-   "start": 134.588,
-   "end": 136.183
+   "start": 124.356,
+   "end": 125.951
   },
   {
    "text": "las respuestas a lo que enviaste te llegan a Respuestas recibidas.",
-   "start": 136.233,
-   "end": 139.53
+   "start": 126.001,
+   "end": 129.298
   },
   {
    "text": "Recordá: recepcioná primero,",
-   "start": 142.396,
-   "end": 144.297
+   "start": 132.164,
+   "end": 134.065
   },
   {
    "text": "contestá siempre con Responder",
-   "start": 144.347,
-   "end": 145.598
+   "start": 134.115,
+   "end": 135.366
   },
   {
    "text": "y adjuntá tu oficio firmado.",
-   "start": 145.648,
-   "end": 147.623
+   "start": 135.416,
+   "end": 137.391
   },
   {
    "text": "Nueva correspondencia, solo para documentos nuevos.",
-   "start": 148.492,
-   "end": 151.938
+   "start": 138.26,
+   "end": 141.706
   },
   {
    "text": "SISCOP: cada respuesta, unida a su documento.",
-   "start": 152.812,
-   "end": 156.137
+   "start": 142.58,
+   "end": 145.905
   }
  ]
 }
