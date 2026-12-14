@@ -39,117 +39,109 @@ Lo que tenés que contestar llega a tu Bandeja de entrada.
 En cada fila ves quién lo envió y, cuando ya se contestó, quién lo respondió.
 
 11
-00:00:43,144 --> 00:00:47,431
-La carpeta Por responder te muestra lo que tu unidad todavía tiene que contestar.
+00:00:43,144 --> 00:00:46,040
+Antes de responder, abrí el documento y recepcionalo:
 
 12
-00:00:48,304 --> 00:00:53,345
-Al abrir un documento, sus instrucciones dicen qué se pide; por ejemplo, Dar respuesta.
-
-13
-00:00:54,208 --> 00:00:56,656
-Antes de responder, recepcioná el documento:
-
-14
-00:00:56,706 --> 00:00:59,325
+00:00:46,090 --> 00:00:48,698
 solo se responde lo que tu unidad ya recibió.
 
-15
-00:01:01,984 --> 00:01:04,606
+13
+00:00:51,752 --> 00:00:54,374
 Abrí el documento completo y hacé clic en Responder:
 
-16
-00:01:04,656 --> 00:01:07,571
+14
+00:00:54,424 --> 00:00:57,339
 la respuesta va directo a la bandeja de quien te lo envió.
 
-17
-00:01:08,440 --> 00:01:12,647
+15
+00:00:58,208 --> 00:01:02,415
 En el paso uno, si vuelve a otra unidad de la Policía, elegí Externo;
 
-18
-00:01:12,697 --> 00:01:14,486
+16
+00:01:02,465 --> 00:01:04,254
 y marcá la clasificación.
 
-19
-00:01:15,352 --> 00:01:19,235
+17
+00:01:05,120 --> 00:01:09,003
 En el paso dos cargá los datos de tu oficio y adjuntá su PDF.
 
-20
-00:01:20,004 --> 00:01:22,670
+18
+00:01:09,772 --> 00:01:12,438
 El sistema une tu respuesta al documento que recibiste:
 
-21
-00:01:22,720 --> 00:01:26,356
+19
+00:01:12,488 --> 00:01:16,124
 sus hojas van primero, con candado, y las tuyas después.
 
-22
-00:01:27,228 --> 00:01:30,739
+20
+00:01:16,996 --> 00:01:20,507
 Podés sumar más de un PDF y ordenarlos antes de aplicar.
 
-23
-00:01:31,620 --> 00:01:35,940
+21
+00:01:21,388 --> 00:01:25,708
 En el paso tres el remitente ya viene cargado: escribí la referencia.
 
-24
-00:01:36,187 --> 00:01:39,037
+22
+00:01:25,955 --> 00:01:28,805
 Revisá el resumen y hacé clic en Enviar respuesta.
 
-25
-00:01:42,100 --> 00:01:46,179
+23
+00:01:31,868 --> 00:01:35,947
 El documento queda Atendido, con tu respuesta dentro de su expediente.
 
-26
-00:01:47,044 --> 00:01:50,446
+24
+00:01:36,812 --> 00:01:40,214
 Y en la bandeja queda a la vista quién de tu unidad lo respondió.
 
-27
-00:01:53,316 --> 00:01:56,900
+25
+00:01:43,084 --> 00:01:46,668
 Del otro lado, el Comando General la recibe en Respuestas recibidas,
 
-28
-00:01:56,950 --> 00:01:58,641
+26
+00:01:46,718 --> 00:01:48,409
 marcada como Respuesta.
 
-29
-00:01:59,508 --> 00:02:04,250
+27
+00:01:49,276 --> 00:01:54,018
 Al abrir su documento, en la pestaña Respuestas tiene una tarjeta por cada unidad que contestó,
 
-30
-00:02:04,300 --> 00:02:06,155
+28
+00:01:54,068 --> 00:01:55,923
 con su escudo y su documento.
 
-31
-00:02:07,220 --> 00:02:10,523
+29
+00:01:56,988 --> 00:02:00,291
 Toca la tuya y ve tu respuesta con el original adelante.
 
-32
-00:02:10,782 --> 00:02:13,719
+30
+00:02:00,550 --> 00:02:03,487
 Una nueva correspondencia nunca aparecería acá.
 
-33
-00:02:14,588 --> 00:02:16,183
+31
+00:02:04,356 --> 00:02:05,951
 Lo mismo vale para tu unidad:
 
-34
-00:02:16,233 --> 00:02:19,530
+32
+00:02:06,001 --> 00:02:09,298
 las respuestas a lo que enviaste te llegan a Respuestas recibidas.
 
-35
-00:02:22,396 --> 00:02:24,297
+33
+00:02:12,164 --> 00:02:14,065
 Recordá: recepcioná primero,
 
-36
-00:02:24,347 --> 00:02:25,598
+34
+00:02:14,115 --> 00:02:15,366
 contestá siempre con Responder
 
-37
-00:02:25,648 --> 00:02:27,623
+35
+00:02:15,416 --> 00:02:17,391
 y adjuntá tu oficio firmado.
 
-38
-00:02:28,492 --> 00:02:31,938
+36
+00:02:18,260 --> 00:02:21,706
 Nueva correspondencia, solo para documentos nuevos.
 
-39
-00:02:32,812 --> 00:02:36,137
+37
+00:02:22,580 --> 00:02:25,905
 SISCOP: cada respuesta, unida a su documento.
