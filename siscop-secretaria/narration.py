@@ -17,7 +17,9 @@ import edge_tts.communicate
 # El proxy de la sesion re-firma TLS: confiar en su CA si existe.
 _CA = "/root/.ccr/ca-bundle.crt"
 if os.path.exists(_CA):
-    edge_tts.communicate._SSL_CTX = ssl.create_default_context(cafile=_CA)
+    _ctx = ssl.create_default_context(cafile=_CA)
+    edge_tts.communicate._SSL_CTX = _ctx  # edge-tts 6.x
+    edge_tts.communicate.SSL_CTX = _ctx   # edge-tts 7.x
 
 VOICE = "es-BO-SofiaNeural"
 RATE = "+4%"
