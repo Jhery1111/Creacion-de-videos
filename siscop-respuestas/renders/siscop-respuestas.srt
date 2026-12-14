@@ -1,0 +1,155 @@
+1
+00:00:01,800 --> 00:00:04,798
+SISCOP: cómo responder una correspondencia.
+
+2
+00:00:05,464 --> 00:00:08,065
+Para contestar un documento se usa el botón Responder,
+
+3
+00:00:08,115 --> 00:00:10,221
+nunca una nueva correspondencia.
+
+4
+00:00:13,104 --> 00:00:17,522
+Un error frecuente es registrar una Nueva correspondencia para contestar un documento.
+
+5
+00:00:18,408 --> 00:00:21,981
+Así la respuesta queda suelta: no se une al documento que te mandaron,
+
+6
+00:00:22,031 --> 00:00:23,937
+quien lo envió no la recibe como respuesta,
+
+7
+00:00:23,987 --> 00:00:26,366
+y en su documento no aparece ninguna.
+
+8
+00:00:27,240 --> 00:00:31,614
+Nueva correspondencia es solo para documentos nuevos, que no contestan a otro.
+
+9
+00:00:34,696 --> 00:00:37,814
+Lo que tenés que contestar llega a tu Bandeja de entrada.
+
+10
+00:00:38,072 --> 00:00:42,276
+En cada fila ves quién lo envió y, cuando ya se contestó, quién lo respondió.
+
+11
+00:00:43,144 --> 00:00:47,431
+La carpeta Por responder te muestra lo que tu unidad todavía tiene que contestar.
+
+12
+00:00:48,304 --> 00:00:53,345
+Al abrir un documento, sus instrucciones dicen qué se pide; por ejemplo, Dar respuesta.
+
+13
+00:00:54,208 --> 00:00:56,656
+Antes de responder, recepcioná el documento:
+
+14
+00:00:56,706 --> 00:00:59,325
+solo se responde lo que tu unidad ya recibió.
+
+15
+00:01:01,984 --> 00:01:04,606
+Abrí el documento completo y hacé clic en Responder:
+
+16
+00:01:04,656 --> 00:01:07,571
+la respuesta va directo a la bandeja de quien te lo envió.
+
+17
+00:01:08,440 --> 00:01:12,647
+En el paso uno, si vuelve a otra unidad de la Policía, elegí Externo;
+
+18
+00:01:12,697 --> 00:01:14,486
+y marcá la clasificación.
+
+19
+00:01:15,352 --> 00:01:19,235
+En el paso dos cargá los datos de tu oficio y adjuntá su PDF.
+
+20
+00:01:20,004 --> 00:01:22,670
+El sistema une tu respuesta al documento que recibiste:
+
+21
+00:01:22,720 --> 00:01:26,356
+sus hojas van primero, con candado, y las tuyas después.
+
+22
+00:01:27,228 --> 00:01:30,739
+Podés sumar más de un PDF y ordenarlos antes de aplicar.
+
+23
+00:01:31,620 --> 00:01:35,940
+En el paso tres el remitente ya viene cargado: escribí la referencia.
+
+24
+00:01:36,187 --> 00:01:39,037
+Revisá el resumen y hacé clic en Enviar respuesta.
+
+25
+00:01:42,100 --> 00:01:46,179
+El documento queda Atendido, con tu respuesta dentro de su expediente.
+
+26
+00:01:47,044 --> 00:01:50,446
+Y en la bandeja queda a la vista quién de tu unidad lo respondió.
+
+27
+00:01:53,316 --> 00:01:56,900
+Del otro lado, el Comando General la recibe en Respuestas recibidas,
+
+28
+00:01:56,950 --> 00:01:58,641
+marcada como Respuesta.
+
+29
+00:01:59,508 --> 00:02:04,250
+Al abrir su documento, en la pestaña Respuestas tiene una tarjeta por cada unidad que contestó,
+
+30
+00:02:04,300 --> 00:02:06,155
+con su escudo y su documento.
+
+31
+00:02:07,220 --> 00:02:10,523
+Toca la tuya y ve tu respuesta con el original adelante.
+
+32
+00:02:10,782 --> 00:02:13,719
+Una nueva correspondencia nunca aparecería acá.
+
+33
+00:02:14,588 --> 00:02:16,183
+Lo mismo vale para tu unidad:
+
+34
+00:02:16,233 --> 00:02:19,530
+las respuestas a lo que enviaste te llegan a Respuestas recibidas.
+
+35
+00:02:22,396 --> 00:02:24,297
+Recordá: recepcioná primero,
+
+36
+00:02:24,347 --> 00:02:25,598
+contestá siempre con Responder
+
+37
+00:02:25,648 --> 00:02:27,623
+y adjuntá tu oficio firmado.
+
+38
+00:02:28,492 --> 00:02:31,938
+Nueva correspondencia, solo para documentos nuevos.
+
+39
+00:02:32,812 --> 00:02:36,137
+SISCOP: cada respuesta, unida a su documento.
