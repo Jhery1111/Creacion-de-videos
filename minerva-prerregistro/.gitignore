@@ -1,0 +1,7 @@
+# artefactos intermedios
+build/chunks_*/
+build/preview/
+build/mix_*.wav
+build/video_noaudio_*.mp4
+build/*.log
+__pycache__/

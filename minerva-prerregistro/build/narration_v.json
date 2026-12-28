@@ -1,0 +1,231 @@
+{
+ "0": [
+  {
+   "file": "v00_u0.mp3",
+   "dur": 4.392,
+   "segments": [
+    {
+     "text": "MINERVA: cómo prerregistrarse para el examen de ascenso.",
+     "start": 0.0,
+     "end": 3.521
+    }
+   ]
+  },
+  {
+   "file": "v00_u1.mp3",
+   "dur": 8.448,
+   "segments": [
+    {
+     "text": "El examen es el domingo 4 de enero.",
+     "start": 0.0,
+     "end": 2.938
+    },
+    {
+     "text": "El prerregistro es hasta el 3 de enero, a las 23:59.",
+     "start": 2.938,
+     "end": 8.448
+    }
+   ]
+  }
+ ],
+ "1": [
+  {
+   "file": "v01_u0.mp3",
+   "dur": 5.04,
+   "segments": [
+    {
+     "text": "Ingrese desde su celular o computadora a minerva.policia.bo.",
+     "start": 0.0,
+     "end": 4.163
+    }
+   ]
+  }
+ ],
+ "2": [
+  {
+   "file": "v02_u0.mp3",
+   "dur": 2.688,
+   "segments": [
+    {
+     "text": "Toque la tarjeta Prerregistro.",
+     "start": 0.0,
+     "end": 1.816
+    }
+   ]
+  },
+  {
+   "file": "v02_u1.mp3",
+   "dur": 6.216,
+   "segments": [
+    {
+     "text": "Si le aparece Postulante en vez de Prerregistro,",
+     "start": 0.0,
+     "end": 2.52
+    },
+    {
+     "text": "abra la página en una pestaña de incógnito.",
+     "start": 2.854,
+     "end": 5.349
+    }
+   ]
+  }
+ ],
+ "3": [
+  {
+   "file": "v03_u0.mp3",
+   "dur": 3.696,
+   "segments": [
+    {
+     "text": "Escriba sus datos tal como figuran en su carnet.",
+     "start": 0.0,
+     "end": 2.829
+    }
+   ]
+  },
+  {
+   "file": "v03_u1.mp3",
+   "dur": 4.296,
+   "segments": [
+    {
+     "text": "Su escalafón será su contraseña",
+     "start": 0.0,
+     "end": 1.841
+    },
+    {
+     "text": "para entrar el día del examen.",
+     "start": 1.853,
+     "end": 3.41
+    }
+   ]
+  }
+ ],
+ "4": [
+  {
+   "file": "v04_u0.mp3",
+   "dur": 5.064,
+   "segments": [
+    {
+     "text": "Primero elija su grado;",
+     "start": 0.0,
+     "end": 1.322
+    },
+    {
+     "text": "el sistema le mostrará la sesión que le corresponde.",
+     "start": 1.594,
+     "end": 4.2
+    }
+   ]
+  }
+ ],
+ "5": [
+  {
+   "file": "v05_u0.mp3",
+   "dur": 2.112,
+   "segments": [
+    {
+     "text": "Revise con calma.",
+     "start": 0.0,
+     "end": 1.248
+    }
+   ]
+  },
+  {
+   "file": "v05_u1.mp3",
+   "dur": 3.12,
+   "segments": [
+    {
+     "text": "Si algo está mal, toque Corregir.",
+     "start": 0.0,
+     "end": 2.249
+    }
+   ]
+  },
+  {
+   "file": "v05_u2.mp3",
+   "dur": 2.976,
+   "segments": [
+    {
+     "text": "Si todo está bien, confirme.",
+     "start": 0.0,
+     "end": 2.1
+    }
+   ]
+  }
+ ],
+ "6": [
+  {
+   "file": "v06_u0.mp3",
+   "dur": 6.384,
+   "segments": [
+    {
+     "text": "Si ya tenía cuenta, no se preocupe:",
+     "start": 0.0,
+     "end": 2.187
+    },
+    {
+     "text": "puede continuar y su inscripción quedará en la sesión elegida.",
+     "start": 2.446,
+     "end": 5.522
+    }
+   ]
+  }
+ ],
+ "7": [
+  {
+   "file": "v07_u0.mp3",
+   "dur": 2.688,
+   "segments": [
+    {
+     "text": "Su inscripción queda pendiente.",
+     "start": 0.0,
+     "end": 1.816
+    }
+   ]
+  },
+  {
+   "file": "v07_u1.mp3",
+   "dur": 4.824,
+   "segments": [
+    {
+     "text": "Presente su factura al habilitador de su departamento",
+     "start": 0.0,
+     "end": 2.767
+    },
+    {
+     "text": "para quedar habilitado.",
+     "start": 2.78,
+     "end": 3.953
+    }
+   ]
+  }
+ ],
+ "8": [
+  {
+   "file": "v08_u0.mp3",
+   "dur": 4.824,
+   "segments": [
+    {
+     "text": "Prerregistro hasta el 3 de enero, a las 23:59.",
+     "start": 0.0,
+     "end": 4.824
+    }
+   ]
+  },
+  {
+   "file": "v08_u1.mp3",
+   "dur": 5.856,
+   "segments": [
+    {
+     "text": "Examen el 4 de enero.",
+     "start": 0.0,
+     "end": 2.44
+    },
+    {
+     "text": "Ingrese a minerva.policia.bo.",
+     "start": 2.44,
+     "end": 5.856
+    }
+   ]
+  }
+ ]
+}
