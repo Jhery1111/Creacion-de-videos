@@ -11,57 +11,53 @@ Ingrese desde su celular o computadora a minerva.policia.bo.
 Toque la tarjeta Prerregistro.
 
 4
-00:00:17,420 --> 00:00:20,224
-Si le aparece Postulante en vez de Prerregistro,
-
-5
-00:00:20,274 --> 00:00:23,269
-abra la página en una pestaña de incógnito.
-
-6
-00:00:24,736 --> 00:00:28,065
+00:00:18,920 --> 00:00:22,249
 Escriba sus datos tal como figuran en su carnet.
 
-7
-00:00:28,732 --> 00:00:30,535
+5
+00:00:22,916 --> 00:00:24,719
 Su escalafón será su contraseña
 
-8
-00:00:30,585 --> 00:00:32,642
+6
+00:00:24,769 --> 00:00:26,826
 para entrar el día del examen.
 
-9
-00:00:36,028 --> 00:00:37,572
+7
+00:00:30,212 --> 00:00:31,756
 Primero elija su grado;
 
-10
-00:00:37,622 --> 00:00:40,728
+8
+00:00:31,806 --> 00:00:34,912
 el sistema le mostrará la sesión que le corresponde.
 
-11
-00:00:42,892 --> 00:00:44,640
+9
+00:00:37,076 --> 00:00:38,824
 Revise con calma.
 
-12
-00:00:45,304 --> 00:00:48,053
+10
+00:00:39,488 --> 00:00:42,237
 Si algo está mal, toque Corregir.
 
-13
-00:00:48,724 --> 00:00:51,324
+11
+00:00:42,908 --> 00:00:45,508
 Si todo está bien, confirme.
 
+12
+00:00:47,284 --> 00:00:52,249
+Después del prerregistro, constitúyase en el Policonsultorio de la Policía de su departamento
+
+13
+00:00:52,299 --> 00:00:54,652
+y cancele el monto establecido.
+
 14
-00:00:53,100 --> 00:00:55,416
-Su inscripción queda pendiente.
+00:00:55,412 --> 00:00:58,438
+Presente su factura al habilitador para registrar su pago
 
 15
-00:00:56,088 --> 00:00:58,818
-Presente su factura al habilitador de su departamento
+00:00:58,488 --> 00:01:00,569
+y poder rendir su evaluación.
 
 16
-00:00:58,868 --> 00:01:00,541
-para quedar habilitado.
-
-17
-00:01:02,212 --> 00:01:06,072
+00:01:02,832 --> 00:01:06,692
 Ingrese a minerva.policia.bo y prerregístrese.
