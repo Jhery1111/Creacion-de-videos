@@ -1,0 +1,99 @@
+1
+00:00:00,800 --> 00:00:02,493
+A veces el policía se prerregistró
+
+2
+00:00:02,543 --> 00:00:03,513
+con otro departamento
+
+3
+00:00:03,563 --> 00:00:05,745
+y por eso no aparece en tu lista.
+
+4
+00:00:06,656 --> 00:00:08,934
+Ahora lo puedes traer tú mismo.
+
+5
+00:00:10,448 --> 00:00:11,666
+En tu sesión, toca
+
+6
+00:00:11,716 --> 00:00:14,407
+Buscar en todo el país por C.I.
+
+7
+00:00:16,820 --> 00:00:18,988
+Escribe su número de carnet completo,
+
+8
+00:00:19,038 --> 00:00:21,139
+sin complemento, y busca.
+
+9
+00:00:22,252 --> 00:00:23,875
+Verás su nombre, su sesión
+
+10
+00:00:23,925 --> 00:00:26,269
+y el departamento con el que se registró.
+
+11
+00:00:27,996 --> 00:00:30,072
+Verifica que sea la misma persona,
+
+12
+00:00:30,122 --> 00:00:31,862
+con su carnet en la mano.
+
+13
+00:00:34,372 --> 00:00:37,090
+Elige tu departamento y toca Traer.
+
+14
+00:00:38,596 --> 00:00:41,454
+Listo: ahora es de tu departamento.
+
+15
+00:00:43,388 --> 00:00:44,374
+Cierra la ventana
+
+16
+00:00:44,424 --> 00:00:46,628
+y búscalo en la lista de tu sesión.
+
+17
+00:00:47,740 --> 00:00:48,760
+Revisa sus datos
+
+18
+00:00:48,810 --> 00:00:50,551
+y habilítalo como siempre.
+
+19
+00:00:52,660 --> 00:00:54,376
+Recuerda: solo puedes traer
+
+20
+00:00:54,426 --> 00:00:55,640
+a quien está pendiente,
+
+21
+00:00:55,690 --> 00:00:57,697
+solo a tu propio departamento,
+
+22
+00:00:58,512 --> 00:01:00,402
+y cada traslado queda registrado
+
+23
+00:01:00,452 --> 00:01:01,706
+con tu usuario.
+
+24
+00:01:03,316 --> 00:01:05,276
+Cada policía en su departamento,
+
+25
+00:01:05,326 --> 00:01:07,113
+examen sin problemas.
