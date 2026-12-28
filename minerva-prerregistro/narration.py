@@ -37,9 +37,7 @@ MINERVA_URL = ("minerva.policia.bo", "minerva punto policía punto bo")
 def script(v):
     """Prerregistro MINERVA: una accion por escena, trato de usted, ritmo pausado."""
     return {
-        0: [[s("MINERVA: cómo prerregistrarse para el examen de ascenso.")],
-            [s("El examen es el domingo 4 de enero."),
-             s("El prerregistro es hasta el 3 de enero, a las 23:59.", "El prerregistro es hasta el 3 de enero, a las veintitrés y cincuenta y nueve.")]],
+        0: [[s("MINERVA: cómo prerregistrarse para el examen de ascenso.")]],
         1: [[s(f"Ingrese desde su celular o computadora a {MINERVA_URL[0]}.", f"Ingrese desde su celular o computadora a {MINERVA_URL[1]}.")]],
         2: [[s("Toque la tarjeta Prerregistro.")],
             [s("Si le aparece Postulante en vez de Prerregistro,"), s("abra la página en una pestaña de incógnito.")]],
@@ -47,11 +45,9 @@ def script(v):
             [s("Su escalafón será su contraseña"), s("para entrar el día del examen.")]],
         4: [[s("Primero elija su grado;"), s("el sistema le mostrará la sesión que le corresponde.")]],
         5: [[s("Revise con calma.")], [s("Si algo está mal, toque Corregir.")], [s("Si todo está bien, confirme.")]],
-        6: [[s("Si ya tenía cuenta, no se preocupe:"), s("puede continuar y su inscripción quedará en la sesión elegida.")]],
-        7: [[s("Su inscripción queda pendiente.")],
+        6: [[s("Su inscripción queda pendiente.")],
             [s("Presente su factura al habilitador de su departamento"), s("para quedar habilitado.")]],
-        8: [[s("Prerregistro hasta el 3 de enero, a las 23:59.", "Prerregistro hasta el 3 de enero, a las veintitrés y cincuenta y nueve.")],
-            [s("Examen el 4 de enero."), s(f"Ingrese a {MINERVA_URL[0]}.", f"Ingrese a {MINERVA_URL[1]}.")]],
+        7: [[s(f"Ingrese a {MINERVA_URL[0]} y prerregístrese.", f"Ingrese a {MINERVA_URL[1]} y prerregístrese.")]],
     }
 
 

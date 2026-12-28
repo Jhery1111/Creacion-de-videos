@@ -10,22 +10,6 @@
      "end": 3.521
     }
    ]
-  },
-  {
-   "file": "v00_u1.mp3",
-   "dur": 8.448,
-   "segments": [
-    {
-     "text": "El examen es el domingo 4 de enero.",
-     "start": 0.0,
-     "end": 2.938
-    },
-    {
-     "text": "El prerregistro es hasta el 3 de enero, a las 23:59.",
-     "start": 2.938,
-     "end": 8.448
-    }
-   ]
   }
  ],
  "1": [
@@ -155,24 +139,6 @@
  "6": [
   {
    "file": "v06_u0.mp3",
-   "dur": 6.384,
-   "segments": [
-    {
-     "text": "Si ya tenía cuenta, no se preocupe:",
-     "start": 0.0,
-     "end": 2.187
-    },
-    {
-     "text": "puede continuar y su inscripción quedará en la sesión elegida.",
-     "start": 2.446,
-     "end": 5.522
-    }
-   ]
-  }
- ],
- "7": [
-  {
-   "file": "v07_u0.mp3",
    "dur": 2.688,
    "segments": [
     {
@@ -183,7 +149,7 @@
    ]
   },
   {
-   "file": "v07_u1.mp3",
+   "file": "v06_u1.mp3",
    "dur": 4.824,
    "segments": [
     {
@@ -199,31 +165,15 @@
    ]
   }
  ],
- "8": [
+ "7": [
   {
-   "file": "v08_u0.mp3",
-   "dur": 4.824,
+   "file": "v07_u0.mp3",
+   "dur": 4.224,
    "segments": [
     {
-     "text": "Prerregistro hasta el 3 de enero, a las 23:59.",
+     "text": "Ingrese a minerva.policia.bo y prerregístrese.",
      "start": 0.0,
-     "end": 4.824
-    }
-   ]
-  },
-  {
-   "file": "v08_u1.mp3",
-   "dur": 5.856,
-   "segments": [
-    {
-     "text": "Examen el 4 de enero.",
-     "start": 0.0,
-     "end": 2.44
-    },
-    {
-     "text": "Ingrese a minerva.policia.bo.",
-     "start": 2.44,
-     "end": 5.856
+     "end": 3.36
     }
    ]
   }

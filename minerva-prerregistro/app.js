@@ -113,18 +113,12 @@
     const wd = el('abs', '<img src="assets/minerva_word.png" style="width:560px;display:block">', root); place(wd, W / 2 - 280, 600);
     const t1 = el('abs', 'Cómo prerregistrarse<br>para el examen de ascenso', root, { left: 0, width: W + 'px', textAlign: 'center', color: '#fff', font: "900 66px/1.15 'Inter'" });
     place(t1, 0, 760);
-    const card = el('abs', `<div style="font:800 40px/1.35 'Inter'">📅 Examen: <b>domingo 4 de enero</b></div>
-      <div style="font:800 40px/1.35 'Inter';margin-top:14px">⏰ Prerregistro hasta el <b>3 de enero a las 23:59</b></div>`, root,
-      { left: '70px', right: '70px', padding: '34px 38px', borderRadius: '30px', background: '#F2F0E8', color: '#22301f', boxShadow: '0 24px 60px rgba(0,0,0,.3)' });
-    place(card, 70, 1000);
-    const a1 = T.S(1, 0);
-    ev(ctx, 0.5, 'chime'); ev(ctx, a1, 'pop');
+    ev(ctx, 0.5, 'chime');
     return function (t) {
       const pe = soft(P(t, 0.2, 1.0));
       em.style.opacity = pe; em.style.transform = `scale(${lerp(0.85, 1, pe)})`;
       wd.style.clipPath = `inset(0 ${100 - soft(P(t, 0.8, 0.9)) * 100}% 0 0)`;
       rise(t1, t, 1.0);
-      rise(card, t, a1 - 0.2);
     };
   });
 
@@ -316,34 +310,8 @@
     };
   });
 
-  // ===== 6: si ya esta registrado =====
+  // ===== 6: despues del prerregistro =====
   scene(6, function (root, T, ctx) {
-    root.classList.add('bg-light');
-    stepHead(root, 'AVISO', 'Si ya está registrado', 'i');
-    const Ph = phone(root, 'minerva.policia.bo/prerregistro');
-    el('', `<div class="fhead"><div class="fe"></div><div><b>Prerregistro MINERVA</b><span>Examen de ascenso · Policía Boliviana</span></div></div>
-      <div class="alert-blue"><b>ℹ Ya está registrado en MINERVA</b>Sus datos se actualizarán y su inscripción quedará en la sesión elegida.</div>
-      <div style="margin:0 16px" class="fbtn">Continuar</div>`, Ph.page, { position: 'absolute', inset: 0, background: '#f4f7f5' });
-    const tch = touch(Ph.dp);
-    const alert = Ph.page.querySelector('.alert-blue');
-    const tCont = T.S(0, 1) + 2.0;
-    ev(ctx, tCont, 'tap'); ev(ctx, 0.4, 'pop');
-    let keys = null, rg = null;
-    return function (t) {
-      if (!keys) {
-        const btn = Ph.page.querySelector('.fbtn');
-        keys = [{ t: tCont, x: 180, y: 80 + btn.offsetTop + 24, d: 0.7, click: true }];
-        rg = ring(Ph.dp, 12, 80 + alert.offsetTop - 4, 336, alert.offsetHeight + 8);
-      }
-      const c = camApply(Ph.cam, camAt([{ t: 0, ...focus(180, 200, 1.25) }], t));
-      alert.style.opacity = soft(P(t, 0.3, 0.5));
-      drawRing(rg, t, 0.8, tCont - 0.3);
-      drawTouch(tch, keys, t, c);
-    };
-  });
-
-  // ===== 7: despues del prerregistro =====
-  scene(7, function (root, T, ctx) {
     root.classList.add('bg-light');
     stepHead(root, 'PASO 6', 'Después del prerregistro', '6');
     const item = (html, y) => { const n = el('abs', html, root, { left: '90px', right: '90px', textAlign: 'center' }); place(n, 90, y); return n; };
@@ -361,22 +329,21 @@
     };
   });
 
-  // ===== 8: cierre =====
-  scene(8, function (root, T, ctx) {
+  // ===== 7: cierre =====
+  scene(7, function (root, T, ctx) {
     root.classList.add('olive-bg');
     el('grid-o', '', root);
-    const em = el('abs', '<img src="assets/minerva_emblem.png" style="height:260px;display:block">', root); place(em, W / 2 - 114, 170);
-    const wd = el('abs', '<img src="assets/minerva_word.png" style="width:460px;display:block">', root); place(wd, W / 2 - 230, 460);
-    const box = (html, y) => { const n = el('abs', html, root, { left: '60px', right: '60px', padding: '28px 30px', borderRadius: '28px', background: '#F2F0E8', color: '#22301f', textAlign: 'center', font: "900 50px/1.2 'Inter'" }); place(n, 60, y); return n; };
-    const l1 = box('Prerregistro hasta el<br>3 de enero, 23:59', 640);
-    const l2 = box('Examen el 4 de enero', 900);
-    const l3 = box('🌐 minerva.policia.bo', 1060);
-    const a = T.S(0, 0), b = T.S(1, 0), b2 = T.S(1, 1);
-    [a, b, b2].forEach((x) => ev(ctx, x, 'pop'));
+    const em = el('abs', '<img src="assets/minerva_emblem.png" style="height:330px;display:block">', root); place(em, W / 2 - 144, 300);
+    const wd = el('abs', '<img src="assets/minerva_word.png" style="width:560px;display:block">', root); place(wd, W / 2 - 280, 670);
+    const l1 = el('abs', 'Prerregístrese en', root, { left: 0, width: W + 'px', textAlign: 'center', color: '#fff', font: "900 60px 'Inter'" });
+    place(l1, 0, 870);
+    const l2 = el('abs', '🌐 minerva.policia.bo', root, { left: '60px', right: '60px', padding: '30px', borderRadius: '30px', background: '#F2F0E8', color: '#22301f', textAlign: 'center', font: "900 62px 'Inter'" });
+    place(l2, 60, 980);
+    ev(ctx, T.S(0, 0), 'pop');
     return function (t) {
       const pe = soft(P(t, 0.1, 0.8));
       em.style.opacity = pe; wd.style.opacity = pe;
-      rise(l1, t, a); rise(l2, t, b); rise(l3, t, b2);
+      rise(l1, t, 0.3); rise(l2, t, T.S(0, 0) + 0.3);
     };
   });
 

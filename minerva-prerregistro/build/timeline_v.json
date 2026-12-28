@@ -2,39 +2,22 @@
  "fps": 30,
  "width": 1080,
  "height": 1920,
- "duration": 89.824,
+ "duration": 68.836,
  "scenes": [
   {
    "id": 0,
    "start": 0.0,
-   "dur": 14.34,
+   "dur": 6.792,
    "utts": [
     {
      "file": "v00_u0.mp3",
-     "start": 0.6,
+     "start": 0.8,
      "dur": 4.392,
      "segments": [
       {
        "text": "MINERVA: cómo prerregistrarse para el examen de ascenso.",
-       "start": 0.6,
-       "end": 4.121
-      }
-     ]
-    },
-    {
-     "file": "v00_u1.mp3",
-     "start": 5.292,
-     "dur": 8.448,
-     "segments": [
-      {
-       "text": "El examen es el domingo 4 de enero.",
-       "start": 5.292,
-       "end": 8.23
-      },
-      {
-       "text": "El prerregistro es hasta el 3 de enero, a las 23:59.",
-       "start": 8.23,
-       "end": 13.74
+       "start": 0.8,
+       "end": 4.321
       }
      ]
     }
@@ -42,7 +25,7 @@
   },
   {
    "id": 1,
-   "start": 14.34,
+   "start": 6.792,
    "dur": 7.14,
    "utts": [
     {
@@ -61,7 +44,7 @@
   },
   {
    "id": 2,
-   "start": 21.48,
+   "start": 13.932,
    "dur": 10.404,
    "utts": [
     {
@@ -97,7 +80,7 @@
   },
   {
    "id": 3,
-   "start": 31.884,
+   "start": 24.336,
    "dur": 11.292,
    "utts": [
     {
@@ -133,7 +116,7 @@
   },
   {
    "id": 4,
-   "start": 43.176,
+   "start": 35.628,
    "dur": 6.864,
    "utts": [
     {
@@ -157,7 +140,7 @@
   },
   {
    "id": 5,
-   "start": 50.04,
+   "start": 42.492,
    "dur": 10.208,
    "utts": [
     {
@@ -200,35 +183,11 @@
   },
   {
    "id": 6,
-   "start": 60.248,
-   "dur": 7.584,
-   "utts": [
-    {
-     "file": "v06_u0.mp3",
-     "start": 0.4,
-     "dur": 6.384,
-     "segments": [
-      {
-       "text": "Si ya tenía cuenta, no se preocupe:",
-       "start": 0.4,
-       "end": 2.587
-      },
-      {
-       "text": "puede continuar y su inscripción quedará en la sesión elegida.",
-       "start": 2.846,
-       "end": 5.922
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": 7,
-   "start": 67.832,
+   "start": 52.7,
    "dur": 9.012,
    "utts": [
     {
-     "file": "v07_u0.mp3",
+     "file": "v06_u0.mp3",
      "start": 0.4,
      "dur": 2.688,
      "segments": [
@@ -240,7 +199,7 @@
      ]
     },
     {
-     "file": "v07_u1.mp3",
+     "file": "v06_u1.mp3",
      "start": 3.388,
      "dur": 4.824,
      "segments": [
@@ -259,36 +218,19 @@
    ]
   },
   {
-   "id": 8,
-   "start": 76.844,
-   "dur": 12.98,
+   "id": 7,
+   "start": 61.712,
+   "dur": 7.124,
    "utts": [
     {
-     "file": "v08_u0.mp3",
-     "start": 0.4,
-     "dur": 4.824,
+     "file": "v07_u0.mp3",
+     "start": 0.5,
+     "dur": 4.224,
      "segments": [
       {
-       "text": "Prerregistro hasta el 3 de enero, a las 23:59.",
-       "start": 0.4,
-       "end": 5.224
-      }
-     ]
-    },
-    {
-     "file": "v08_u1.mp3",
-     "start": 5.524,
-     "dur": 5.856,
-     "segments": [
-      {
-       "text": "Examen el 4 de enero.",
-       "start": 5.524,
-       "end": 7.964
-      },
-      {
-       "text": "Ingrese a minerva.policia.bo.",
-       "start": 7.964,
-       "end": 11.38
+       "text": "Ingrese a minerva.policia.bo y prerregístrese.",
+       "start": 0.5,
+       "end": 3.86
       }
      ]
     }
@@ -298,118 +240,88 @@
  "cues": [
   {
    "text": "MINERVA: cómo prerregistrarse para el examen de ascenso.",
-   "start": 0.6,
-   "end": 4.621
-  },
-  {
-   "text": "El examen es el domingo 4 de enero.",
-   "start": 5.292,
-   "end": 8.18
-  },
-  {
-   "text": "El prerregistro es hasta el 3 de enero, a las 23:59.",
-   "start": 8.23,
-   "end": 14.24
+   "start": 0.8,
+   "end": 4.821
   },
   {
    "text": "Ingrese desde su celular o computadora a minerva.policia.bo.",
-   "start": 14.84,
-   "end": 19.503
+   "start": 7.292,
+   "end": 11.955
   },
   {
    "text": "Toque la tarjeta Prerregistro.",
-   "start": 21.98,
-   "end": 24.296
+   "start": 14.432,
+   "end": 16.748
   },
   {
    "text": "Si le aparece Postulante en vez de Prerregistro,",
-   "start": 24.968,
-   "end": 27.772
+   "start": 17.42,
+   "end": 20.224
   },
   {
    "text": "abra la página en una pestaña de incógnito.",
-   "start": 27.822,
-   "end": 30.817
+   "start": 20.274,
+   "end": 23.269
   },
   {
    "text": "Escriba sus datos tal como figuran en su carnet.",
-   "start": 32.284,
-   "end": 35.613
+   "start": 24.736,
+   "end": 28.065
   },
   {
    "text": "Su escalafón será su contraseña",
-   "start": 36.28,
-   "end": 38.083
+   "start": 28.732,
+   "end": 30.535
   },
   {
    "text": "para entrar el día del examen.",
-   "start": 38.133,
-   "end": 40.19
+   "start": 30.585,
+   "end": 32.642
   },
   {
    "text": "Primero elija su grado;",
-   "start": 43.576,
-   "end": 45.12
+   "start": 36.028,
+   "end": 37.572
   },
   {
    "text": "el sistema le mostrará la sesión que le corresponde.",
-   "start": 45.17,
-   "end": 48.276
+   "start": 37.622,
+   "end": 40.728
   },
   {
    "text": "Revise con calma.",
-   "start": 50.44,
-   "end": 52.188
+   "start": 42.892,
+   "end": 44.64
   },
   {
    "text": "Si algo está mal, toque Corregir.",
-   "start": 52.852,
-   "end": 55.601
+   "start": 45.304,
+   "end": 48.053
   },
   {
    "text": "Si todo está bien, confirme.",
-   "start": 56.272,
-   "end": 58.872
-  },
-  {
-   "text": "Si ya tenía cuenta, no se preocupe:",
-   "start": 60.648,
-   "end": 63.044
-  },
-  {
-   "text": "puede continuar y su inscripción quedará en la sesión elegida.",
-   "start": 63.094,
-   "end": 66.67
+   "start": 48.724,
+   "end": 51.324
   },
   {
    "text": "Su inscripción queda pendiente.",
-   "start": 68.232,
-   "end": 70.548
+   "start": 53.1,
+   "end": 55.416
   },
   {
    "text": "Presente su factura al habilitador de su departamento",
-   "start": 71.22,
-   "end": 73.95
+   "start": 56.088,
+   "end": 58.818
   },
   {
    "text": "para quedar habilitado.",
-   "start": 74.0,
-   "end": 75.673
+   "start": 58.868,
+   "end": 60.541
   },
   {
-   "text": "Prerregistro hasta el 3 de enero, a las 23:59.",
-   "start": 77.244,
-   "end": 82.318
-  },
-  {
-   "text": "Examen el 4 de enero.",
-   "start": 82.368,
-   "end": 84.758
-  },
-  {
-   "text": "Ingrese a minerva.policia.bo.",
-   "start": 84.808,
-   "end": 88.724
+   "text": "Ingrese a minerva.policia.bo y prerregístrese.",
+   "start": 62.212,
+   "end": 66.072
   }
  ]
 }

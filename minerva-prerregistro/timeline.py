@@ -15,15 +15,14 @@ narr = json.loads((ROOT / "build" / f"narration_{PRE}.json").read_text())
 
 # escena: (entrada, [pausa tras cada frase], cola). Las pausas dejan ver cada demostracion.
 PACING_H = {
-    0: (0.6, [0.3], 0.6),
+    0: (0.8, [], 1.6),
     1: (0.5, [], 1.6),
     2: (0.5, [0.3], 0.7),
     3: (0.4, [0.3], 2.6),
     4: (0.4, [], 1.4),
     5: (0.4, [0.3, 0.3], 1.0),
-    6: (0.4, [], 0.8),
-    7: (0.4, [0.3], 0.8),
-    8: (0.4, [0.3], 1.6),
+    6: (0.4, [0.3], 0.8),
+    7: (0.5, [], 2.4),
 }
 PACING_V = PACING_H
 PACING = PACING_V if V else PACING_H
