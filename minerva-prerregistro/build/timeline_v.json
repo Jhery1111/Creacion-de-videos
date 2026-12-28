@@ -2,7 +2,7 @@
  "fps": 30,
  "width": 1080,
  "height": 1920,
- "duration": 68.836,
+ "duration": 69.456,
  "scenes": [
   {
    "id": 0,
@@ -45,7 +45,7 @@
   {
    "id": 2,
    "start": 13.932,
-   "dur": 10.404,
+   "dur": 4.588,
    "utts": [
     {
      "file": "v02_u0.mp3",
@@ -58,29 +58,12 @@
        "end": 2.316
       }
      ]
-    },
-    {
-     "file": "v02_u1.mp3",
-     "start": 3.488,
-     "dur": 6.216,
-     "segments": [
-      {
-       "text": "Si le aparece Postulante en vez de Prerregistro,",
-       "start": 3.488,
-       "end": 6.008
-      },
-      {
-       "text": "abra la página en una pestaña de incógnito.",
-       "start": 6.342,
-       "end": 8.837
-      }
-     ]
     }
    ]
   },
   {
    "id": 3,
-   "start": 24.336,
+   "start": 18.52,
    "dur": 11.292,
    "utts": [
     {
@@ -116,7 +99,7 @@
   },
   {
    "id": 4,
-   "start": 35.628,
+   "start": 29.812,
    "dur": 6.864,
    "utts": [
     {
@@ -140,7 +123,7 @@
   },
   {
    "id": 5,
-   "start": 42.492,
+   "start": 36.676,
    "dur": 10.208,
    "utts": [
     {
@@ -183,35 +166,40 @@
   },
   {
    "id": 6,
-   "start": 52.7,
-   "dur": 9.012,
+   "start": 46.884,
+   "dur": 15.448,
    "utts": [
     {
      "file": "v06_u0.mp3",
      "start": 0.4,
-     "dur": 2.688,
+     "dur": 7.728,
      "segments": [
       {
-       "text": "Su inscripción queda pendiente.",
+       "text": "Después del prerregistro, constitúyase en el Policonsultorio de la Policía de su departamento",
        "start": 0.4,
-       "end": 2.216
+       "end": 5.403
+      },
+      {
+       "text": "y cancele el monto establecido.",
+       "start": 5.415,
+       "end": 7.268
       }
      ]
     },
     {
      "file": "v06_u1.mp3",
-     "start": 3.388,
-     "dur": 4.824,
+     "start": 8.528,
+     "dur": 5.52,
      "segments": [
       {
-       "text": "Presente su factura al habilitador de su departamento",
-       "start": 3.388,
-       "end": 6.155
+       "text": "Presente su factura al habilitador para registrar su pago",
+       "start": 8.528,
+       "end": 11.592
       },
       {
-       "text": "para quedar habilitado.",
-       "start": 6.168,
-       "end": 7.341
+       "text": "y poder rendir su evaluación.",
+       "start": 11.604,
+       "end": 13.185
       }
      ]
     }
@@ -219,7 +207,7 @@
   },
   {
    "id": 7,
-   "start": 61.712,
+   "start": 62.332,
    "dur": 7.124,
    "utts": [
     {
@@ -254,74 +242,69 @@
    "end": 16.748
   },
   {
-   "text": "Si le aparece Postulante en vez de Prerregistro,",
-   "start": 17.42,
-   "end": 20.224
-  },
-  {
-   "text": "abra la página en una pestaña de incógnito.",
-   "start": 20.274,
-   "end": 23.269
-  },
-  {
    "text": "Escriba sus datos tal como figuran en su carnet.",
-   "start": 24.736,
-   "end": 28.065
+   "start": 18.92,
+   "end": 22.249
   },
   {
    "text": "Su escalafón será su contraseña",
-   "start": 28.732,
-   "end": 30.535
+   "start": 22.916,
+   "end": 24.719
   },
   {
    "text": "para entrar el día del examen.",
-   "start": 30.585,
-   "end": 32.642
+   "start": 24.769,
+   "end": 26.826
   },
   {
    "text": "Primero elija su grado;",
-   "start": 36.028,
-   "end": 37.572
+   "start": 30.212,
+   "end": 31.756
   },
   {
    "text": "el sistema le mostrará la sesión que le corresponde.",
-   "start": 37.622,
-   "end": 40.728
+   "start": 31.806,
+   "end": 34.912
   },
   {
    "text": "Revise con calma.",
-   "start": 42.892,
-   "end": 44.64
+   "start": 37.076,
+   "end": 38.824
   },
   {
    "text": "Si algo está mal, toque Corregir.",
-   "start": 45.304,
-   "end": 48.053
+   "start": 39.488,
+   "end": 42.237
   },
   {
    "text": "Si todo está bien, confirme.",
-   "start": 48.724,
-   "end": 51.324
+   "start": 42.908,
+   "end": 45.508
   },
   {
-   "text": "Su inscripción queda pendiente.",
-   "start": 53.1,
-   "end": 55.416
+   "text": "Después del prerregistro, constitúyase en el Policonsultorio de la Policía de su departamento",
+   "start": 47.284,
+   "end": 52.249
   },
   {
-   "text": "Presente su factura al habilitador de su departamento",
-   "start": 56.088,
-   "end": 58.818
+   "text": "y cancele el monto establecido.",
+   "start": 52.299,
+   "end": 54.652
   },
   {
-   "text": "para quedar habilitado.",
-   "start": 58.868,
-   "end": 60.541
+   "text": "Presente su factura al habilitador para registrar su pago",
+   "start": 55.412,
+   "end": 58.438
+  },
+  {
+   "text": "y poder rendir su evaluación.",
+   "start": 58.488,
+   "end": 60.569
   },
   {
    "text": "Ingrese a minerva.policia.bo y prerregístrese.",
-   "start": 62.212,
-   "end": 66.072
+   "start": 62.832,
+   "end": 66.692
   }
  ]
 }

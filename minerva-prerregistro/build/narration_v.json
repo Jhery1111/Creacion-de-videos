@@ -36,22 +36,6 @@
      "end": 1.816
     }
    ]
-  },
-  {
-   "file": "v02_u1.mp3",
-   "dur": 6.216,
-   "segments": [
-    {
-     "text": "Si le aparece Postulante en vez de Prerregistro,",
-     "start": 0.0,
-     "end": 2.52
-    },
-    {
-     "text": "abra la página en una pestaña de incógnito.",
-     "start": 2.854,
-     "end": 5.349
-    }
-   ]
   }
  ],
  "3": [
@@ -139,28 +123,33 @@
  "6": [
   {
    "file": "v06_u0.mp3",
-   "dur": 2.688,
+   "dur": 7.728,
    "segments": [
     {
-     "text": "Su inscripción queda pendiente.",
+     "text": "Después del prerregistro, constitúyase en el Policonsultorio de la Policía de su departamento",
      "start": 0.0,
-     "end": 1.816
+     "end": 5.003
+    },
+    {
+     "text": "y cancele el monto establecido.",
+     "start": 5.015,
+     "end": 6.868
     }
    ]
   },
   {
    "file": "v06_u1.mp3",
-   "dur": 4.824,
+   "dur": 5.52,
    "segments": [
     {
-     "text": "Presente su factura al habilitador de su departamento",
+     "text": "Presente su factura al habilitador para registrar su pago",
      "start": 0.0,
-     "end": 2.767
+     "end": 3.064
     },
     {
-     "text": "para quedar habilitado.",
-     "start": 2.78,
-     "end": 3.953
+     "text": "y poder rendir su evaluación.",
+     "start": 3.076,
+     "end": 4.657
     }
    ]
   }

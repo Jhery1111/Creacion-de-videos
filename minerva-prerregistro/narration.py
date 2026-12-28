@@ -39,14 +39,14 @@ def script(v):
     return {
         0: [[s("MINERVA: cómo prerregistrarse para el examen de ascenso.")]],
         1: [[s(f"Ingrese desde su celular o computadora a {MINERVA_URL[0]}.", f"Ingrese desde su celular o computadora a {MINERVA_URL[1]}.")]],
-        2: [[s("Toque la tarjeta Prerregistro.")],
-            [s("Si le aparece Postulante en vez de Prerregistro,"), s("abra la página en una pestaña de incógnito.")]],
+        2: [[s("Toque la tarjeta Prerregistro.")]],
         3: [[s("Escriba sus datos tal como figuran en su carnet.")],
             [s("Su escalafón será su contraseña"), s("para entrar el día del examen.")]],
         4: [[s("Primero elija su grado;"), s("el sistema le mostrará la sesión que le corresponde.")]],
         5: [[s("Revise con calma.")], [s("Si algo está mal, toque Corregir.")], [s("Si todo está bien, confirme.")]],
-        6: [[s("Su inscripción queda pendiente.")],
-            [s("Presente su factura al habilitador de su departamento"), s("para quedar habilitado.")]],
+        6: [[s("Después del prerregistro, constitúyase en el Policonsultorio de la Policía de su departamento"),
+             s("y cancele el monto establecido.")],
+            [s("Presente su factura al habilitador para registrar su pago"), s("y poder rendir su evaluación.")]],
         7: [[s(f"Ingrese a {MINERVA_URL[0]} y prerregístrese.", f"Ingrese a {MINERVA_URL[1]} y prerregístrese.")]],
     }
 

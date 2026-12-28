@@ -67,7 +67,6 @@
       <div class="ps">Sistema de Evaluación Psicológica — Policía Boliviana</div><div class="pa">Selecciona tu tipo de acceso</div>
       <div class="pcard new"><div class="pi">📝</div><div><div class="pn">Prerregistro</div><div class="pd">Inscríbase al examen de ascenso</div></div><div class="pg">Ingresar ›</div></div>
       <div class="pcard"><div class="pi">🛡</div><div><div class="pn">Policía</div><div class="pd">Oficiales en evaluación para ascenso</div></div><div class="pg">Ingresar ›</div></div>
-      <div class="pcard"><div class="pi">👤</div><div><div class="pn">Postulante</div><div class="pd">Aspirantes de pregrado</div></div><div class="pg">Ingresar ›</div></div>
       <div class="pcard"><div class="pi">⚙</div><div><div class="pn">Administrador</div><div class="pd">Personal del sistema</div></div><div class="pg">Ingresar ›</div></div>`, page);
     return p;
   }
@@ -163,11 +162,8 @@
     const portalEl = portal(Ph.page);
     const card = portalEl.querySelector('.pcard.new');
     const tch = touch(Ph.dp);
-    const note = el('note', '<small>IMPORTANTE</small>Si le aparece «Postulante» en vez de «Prerregistro», abra la página en una <b>pestaña de incógnito</b>.', root);
-    place(note, 60, 1010, 960);
-    const a = T.S(0, 0), b = T.S(1, 0);
+    const a = T.S(0, 0), b = T.dur - 0.6;
     let rg = null, keys = null;
-    ev(ctx, b, 'pop');
     const tTap = a + 1.5;
     ev(ctx, tTap, 'tap');
     return function (t) {
@@ -179,7 +175,6 @@
       const c = camApply(Ph.cam, camAt([{ t: 0, ...CAM0 }, { t: a + 0.6, ...focus(180, 260, 1.2), d: 0.8 }, { t: b, ...CAM0, d: 0.6 }], t));
       drawRing(rg, t, a + 0.2);
       card.style.background = t >= tTap && t < tTap + 0.3 ? 'rgba(102,187,106,.4)' : '';
-      rise(note, t, b - 0.1);
       drawTouch(tch, keys, t, c);
     };
   });
@@ -313,19 +308,19 @@
   // ===== 6: despues del prerregistro =====
   scene(6, function (root, T, ctx) {
     root.classList.add('bg-light');
-    stepHead(root, 'PASO 6', 'Después del prerregistro', '6');
+    stepHead(root, 'PASO 6', 'Pago y habilitación', '6');
     const item = (html, y) => { const n = el('abs', html, root, { left: '90px', right: '90px', textAlign: 'center' }); place(n, 90, y); return n; };
-    const pend = item(`<span style="display:inline-block;padding:28px 60px;border-radius:999px;background:#fff3d6;border:5px solid #d39a00;color:#8a5a00;font:900 72px 'Inter'">⏳ PENDIENTE</span>`, 290);
-    const arr1 = item(`<div style="font:900 90px 'Inter';color:#71815E">↓</div>`, 450);
-    const box = (ic, txt) => `<div style="width:300px;height:300px;border-radius:44px;background:#fff;box-shadow:0 18px 44px rgba(48,60,46,.22);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;font:900 42px 'Inter';color:#22301f"><span style="font-size:130px;line-height:1">${ic}</span>${txt}</div>`;
-    const fac = item(`<div style="display:flex;gap:30px;justify-content:center;align-items:center">${box('🧾', 'Factura')}<div style="font:900 80px 'Inter';color:#71815E">→</div>${box('👮', 'Habilitador')}</div>
-      <div style="font:800 44px 'Inter';color:#465638;margin-top:22px">de su departamento</div>`, 580);
-    const arr2 = item(`<div style="font:900 90px 'Inter';color:#71815E">↓</div>`, 1010);
-    const hab = item(`<span style="display:inline-block;padding:28px 60px;border-radius:999px;background:#e5ead9;border:5px solid #465638;color:#303C2E;font:900 72px 'Inter'">✅ HABILITADO</span>`, 1170);
+    const box = (ic, txt, w) => `<div style="width:${w || 300}px;min-height:270px;border-radius:40px;background:#fff;box-shadow:0 18px 44px rgba(48,60,46,.22);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:20px;font:900 40px/1.15 'Inter';color:#22301f;text-align:center"><span style="font-size:120px;line-height:1">${ic}</span>${txt}</div>`;
+    const poli = item(`<div style="display:flex;justify-content:center">${box('🏥', 'Policonsultorio<br><span style="font:700 32px Inter;color:#465638">de la Policía de su departamento</span>', 820)}</div>
+      <div style="display:inline-block;margin-top:18px;padding:16px 34px;border-radius:999px;background:#e5ead9;border:4px solid #465638;font:900 40px 'Inter';color:#303C2E">💵 Cancele el monto establecido</div>`, 240);
+    const arr1 = item(`<div style="font:900 80px 'Inter';color:#71815E">↓</div>`, 690);
+    const fac = item(`<div style="display:flex;gap:26px;justify-content:center;align-items:center">${box('🧾', 'Factura')}<div style="font:900 80px 'Inter';color:#71815E">→</div>${box('👮', 'Habilitador<br><span style="font:700 30px Inter;color:#465638">registra su pago</span>')}</div>`, 790);
+    const arr2 = item(`<div style="font:900 80px 'Inter';color:#71815E">↓</div>`, 1110);
+    const ok = item(`<span style="display:inline-block;padding:26px 50px;border-radius:999px;background:#465638;color:#fff;font:900 52px 'Inter'">✅ Puede rendir su evaluación</span>`, 1220);
     const a = T.S(0, 0), b = T.S(1, 0), b2 = T.S(1, 1);
-    ev(ctx, a + 0.2, 'pop'); ev(ctx, b + 0.4, 'pop'); ev(ctx, b2 + 0.1, 'chime');
+    ev(ctx, a + 0.2, 'pop'); ev(ctx, T.S(0, 1), 'pop'); ev(ctx, b + 0.3, 'pop'); ev(ctx, b2 + 0.1, 'chime');
     return function (t) {
-      rise(pend, t, a + 0.2); rise(arr1, t, b); rise(fac, t, b + 0.3); rise(arr2, t, b2 - 0.3); rise(hab, t, b2);
+      rise(poli, t, a + 0.2); rise(arr1, t, b - 0.2); rise(fac, t, b); rise(arr2, t, b2 - 0.3); rise(ok, t, b2);
     };
   });
 
