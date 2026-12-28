@@ -1,0 +1,518 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 73.32,
+ "scenes": [
+  {
+   "id": 0,
+   "start": 0.0,
+   "dur": 8.188,
+   "utts": [
+    {
+     "file": "h00_u0.mp3",
+     "start": 0.8,
+     "dur": 6.888,
+     "segments": [
+      {
+       "text": "Si un policía se prerregistró",
+       "start": 0.8,
+       "end": 2.249
+      },
+      {
+       "text": "con algún dato mal,",
+       "start": 2.26,
+       "end": 3.123
+      },
+      {
+       "text": "el habilitador lo corrige en un minuto.",
+       "start": 3.429,
+       "end": 5.21
+      },
+      {
+       "text": "Te mostramos cómo.",
+       "start": 5.968,
+       "end": 6.908
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "start": 8.188,
+   "dur": 6.92,
+   "utts": [
+    {
+     "file": "h01_u0.mp3",
+     "start": 0.5,
+     "dur": 3.648,
+     "segments": [
+      {
+       "text": "Ingresa con tu usuario de habilitador",
+       "start": 0.5,
+       "end": 2.265
+      },
+      {
+       "text": "y entra a Habilitación.",
+       "start": 2.276,
+       "end": 3.38
+      }
+     ]
+    },
+    {
+     "file": "h01_u1.mp3",
+     "start": 4.548,
+     "dur": 1.872,
+     "segments": [
+      {
+       "text": "Elige la sesión.",
+       "start": 4.548,
+       "end": 5.614
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "start": 15.108,
+   "dur": 7.184,
+   "utts": [
+    {
+     "file": "h02_u0.mp3",
+     "start": 0.5,
+     "dur": 3.912,
+     "segments": [
+      {
+       "text": "Busca al policía por su carnet,",
+       "start": 0.5,
+       "end": 2.091
+      },
+      {
+       "text": "su nombre o su escalafón.",
+       "start": 2.342,
+       "end": 3.642
+      }
+     ]
+    },
+    {
+     "file": "h02_u1.mp3",
+     "start": 4.812,
+     "dur": 1.872,
+     "segments": [
+      {
+       "text": "Abre sus datos.",
+       "start": 4.812,
+       "end": 5.9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "start": 22.292,
+   "dur": 11.796,
+   "utts": [
+    {
+     "file": "h03_u0.mp3",
+     "start": 0.5,
+     "dur": 2.52,
+     "segments": [
+      {
+       "text": "Compara los datos con su carnet.",
+       "start": 0.5,
+       "end": 2.244
+      }
+     ]
+    },
+    {
+     "file": "h03_u1.mp3",
+     "start": 3.32,
+     "dur": 4.68,
+     "segments": [
+      {
+       "text": "Fíjate bien en el apellido,",
+       "start": 3.32,
+       "end": 4.747
+      },
+      {
+       "text": "el escalafón",
+       "start": 4.998,
+       "end": 5.686
+      },
+      {
+       "text": "y, sobre todo, el grado:",
+       "start": 5.697,
+       "end": 7.227
+      }
+     ]
+    },
+    {
+     "file": "h03_u2.mp3",
+     "start": 8.2,
+     "dur": 3.096,
+     "segments": [
+      {
+       "text": "muchos se registraron como «de servicio»",
+       "start": 8.2,
+       "end": 9.976
+      },
+      {
+       "text": "sin serlo.",
+       "start": 9.987,
+       "end": 10.534
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "start": 34.088,
+   "dur": 9.564,
+   "utts": [
+    {
+     "file": "h04_u0.mp3",
+     "start": 0.5,
+     "dur": 3.624,
+     "segments": [
+      {
+       "text": "Pulsa Editar datos,",
+       "start": 0.5,
+       "end": 1.621
+      },
+      {
+       "text": "corrige lo que esté mal",
+       "start": 1.872,
+       "end": 2.91
+      },
+      {
+       "text": "y guarda.",
+       "start": 2.921,
+       "end": 3.358
+      }
+     ]
+    },
+    {
+     "file": "h04_u1.mp3",
+     "start": 4.524,
+     "dur": 4.44,
+     "segments": [
+      {
+       "text": "El escalafón se escribe primero con números,",
+       "start": 4.524,
+       "end": 6.552
+      },
+      {
+       "text": "luego un guion y las letras.",
+       "start": 6.792,
+       "end": 8.191
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "start": 43.652,
+   "dur": 12.944,
+   "utts": [
+    {
+     "file": "h05_u0.mp3",
+     "start": 0.4,
+     "dur": 5.52,
+     "segments": [
+      {
+       "text": "Si corregiste el grado,",
+       "start": 0.4,
+       "end": 1.521
+      },
+      {
+       "text": "el sistema lo pasa solo a la sesión de su grado,",
+       "start": 1.805,
+       "end": 3.968
+      },
+      {
+       "text": "con su nuevo horario.",
+       "start": 4.176,
+       "end": 5.148
+      }
+     ]
+    },
+    {
+     "file": "h05_u1.mp3",
+     "start": 6.22,
+     "dur": 3.24,
+     "segments": [
+      {
+       "text": "Por eso ya no aparecerá",
+       "start": 6.22,
+       "end": 7.428
+      },
+      {
+       "text": "en la lista de esta sesión:",
+       "start": 7.439,
+       "end": 8.696
+      }
+     ]
+    },
+    {
+     "file": "h05_u2.mp3",
+     "start": 9.66,
+     "dur": 2.784,
+     "segments": [
+      {
+       "text": "búscalo en la sesión que indica el aviso.",
+       "start": 9.66,
+       "end": 11.677
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "start": 56.596,
+   "dur": 11.356,
+   "utts": [
+    {
+     "file": "h06_u0.mp3",
+     "start": 0.4,
+     "dur": 4.608,
+     "segments": [
+      {
+       "text": "Y si corregiste el escalafón o el carnet,",
+       "start": 0.4,
+       "end": 2.482
+      },
+      {
+       "text": "su acceso también se actualiza:",
+       "start": 2.745,
+       "end": 4.231
+      }
+     ]
+    },
+    {
+     "file": "h06_u1.mp3",
+     "start": 5.308,
+     "dur": 5.448,
+     "segments": [
+      {
+       "text": "desde ahora el policía ingresa",
+       "start": 5.308,
+       "end": 6.68
+      },
+      {
+       "text": "con su carnet y el escalafón corregido.",
+       "start": 6.691,
+       "end": 8.625
+      },
+      {
+       "text": "Avísale.",
+       "start": 9.373,
+       "end": 9.995
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "start": 67.952,
+   "dur": 5.368,
+   "utts": [
+    {
+     "file": "h07_u0.mp3",
+     "start": 0.4,
+     "dur": 3.168,
+     "segments": [
+      {
+       "text": "Datos correctos,",
+       "start": 0.4,
+       "end": 1.346
+      },
+      {
+       "text": "examen sin problemas.",
+       "start": 1.586,
+       "end": 2.788
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cues": [
+  {
+   "text": "Si un policía se prerregistró",
+   "start": 0.8,
+   "end": 2.21
+  },
+  {
+   "text": "con algún dato mal,",
+   "start": 2.26,
+   "end": 3.379
+  },
+  {
+   "text": "el habilitador lo corrige en un minuto.",
+   "start": 3.429,
+   "end": 5.71
+  },
+  {
+   "text": "Te mostramos cómo.",
+   "start": 5.968,
+   "end": 7.408
+  },
+  {
+   "text": "Ingresa con tu usuario de habilitador",
+   "start": 8.688,
+   "end": 10.414
+  },
+  {
+   "text": "y entra a Habilitación.",
+   "start": 10.464,
+   "end": 12.068
+  },
+  {
+   "text": "Elige la sesión.",
+   "start": 12.736,
+   "end": 14.302
+  },
+  {
+   "text": "Busca al policía por su carnet,",
+   "start": 15.608,
+   "end": 17.4
+  },
+  {
+   "text": "su nombre o su escalafón.",
+   "start": 17.45,
+   "end": 19.25
+  },
+  {
+   "text": "Abre sus datos.",
+   "start": 19.92,
+   "end": 21.508
+  },
+  {
+   "text": "Compara los datos con su carnet.",
+   "start": 22.792,
+   "end": 25.036
+  },
+  {
+   "text": "Fíjate bien en el apellido,",
+   "start": 25.612,
+   "end": 27.24
+  },
+  {
+   "text": "el escalafón",
+   "start": 27.29,
+   "end": 27.939
+  },
+  {
+   "text": "y, sobre todo, el grado:",
+   "start": 27.989,
+   "end": 30.019
+  },
+  {
+   "text": "muchos se registraron como «de servicio»",
+   "start": 30.492,
+   "end": 32.229
+  },
+  {
+   "text": "sin serlo.",
+   "start": 32.279,
+   "end": 33.326
+  },
+  {
+   "text": "Pulsa Editar datos,",
+   "start": 34.588,
+   "end": 35.91
+  },
+  {
+   "text": "corrige lo que esté mal",
+   "start": 35.96,
+   "end": 36.959
+  },
+  {
+   "text": "y guarda.",
+   "start": 37.009,
+   "end": 37.946
+  },
+  {
+   "text": "El escalafón se escribe primero con números,",
+   "start": 38.612,
+   "end": 40.83
+  },
+  {
+   "text": "luego un guion y las letras.",
+   "start": 40.88,
+   "end": 42.779
+  },
+  {
+   "text": "Si corregiste el grado,",
+   "start": 44.052,
+   "end": 45.407
+  },
+  {
+   "text": "el sistema lo pasa solo a la sesión de su grado,",
+   "start": 45.457,
+   "end": 47.778
+  },
+  {
+   "text": "con su nuevo horario.",
+   "start": 47.828,
+   "end": 49.3
+  },
+  {
+   "text": "Por eso ya no aparecerá",
+   "start": 49.872,
+   "end": 51.041
+  },
+  {
+   "text": "en la lista de esta sesión:",
+   "start": 51.091,
+   "end": 52.848
+  },
+  {
+   "text": "búscalo en la sesión que indica el aviso.",
+   "start": 53.312,
+   "end": 55.829
+  },
+  {
+   "text": "Y si corregiste el escalafón o el carnet,",
+   "start": 56.996,
+   "end": 59.291
+  },
+  {
+   "text": "su acceso también se actualiza:",
+   "start": 59.341,
+   "end": 61.327
+  },
+  {
+   "text": "desde ahora el policía ingresa",
+   "start": 61.904,
+   "end": 63.237
+  },
+  {
+   "text": "con su carnet y el escalafón corregido.",
+   "start": 63.287,
+   "end": 65.721
+  },
+  {
+   "text": "Avísale.",
+   "start": 65.969,
+   "end": 67.091
+  },
+  {
+   "text": "Datos correctos,",
+   "start": 68.352,
+   "end": 69.488
+  },
+  {
+   "text": "examen sin problemas.",
+   "start": 69.538,
+   "end": 71.24
+  }
+ ]
+}
