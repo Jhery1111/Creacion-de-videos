@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:04,621
+MINERVA: cómo prerregistrarse para el examen de ascenso.
+
+2
+00:00:05,292 --> 00:00:08,180
+El examen es el domingo 4 de enero.
+
+3
+00:00:08,230 --> 00:00:14,240
+El prerregistro es hasta el 3 de enero, a las 23:59.
+
+4
+00:00:14,840 --> 00:00:19,503
+Ingrese desde su celular o computadora a minerva.policia.bo.
+
+5
+00:00:21,980 --> 00:00:24,296
+Toque la tarjeta Prerregistro.
+
+6
+00:00:24,968 --> 00:00:27,772
+Si le aparece Postulante en vez de Prerregistro,
+
+7
+00:00:27,822 --> 00:00:30,817
+abra la página en una pestaña de incógnito.
+
+8
+00:00:32,284 --> 00:00:35,613
+Escriba sus datos tal como figuran en su carnet.
+
+9
+00:00:36,280 --> 00:00:38,083
+Su escalafón será su contraseña
+
+10
+00:00:38,133 --> 00:00:40,190
+para entrar el día del examen.
+
+11
+00:00:43,576 --> 00:00:45,120
+Primero elija su grado;
+
+12
+00:00:45,170 --> 00:00:48,276
+el sistema le mostrará la sesión que le corresponde.
+
+13
+00:00:50,440 --> 00:00:52,188
+Revise con calma.
+
+14
+00:00:52,852 --> 00:00:55,601
+Si algo está mal, toque Corregir.
+
+15
+00:00:56,272 --> 00:00:58,872
+Si todo está bien, confirme.
+
+16
+00:01:00,648 --> 00:01:03,044
+Si ya tenía cuenta, no se preocupe:
+
+17
+00:01:03,094 --> 00:01:06,670
+puede continuar y su inscripción quedará en la sesión elegida.
+
+18
+00:01:08,232 --> 00:01:10,548
+Su inscripción queda pendiente.
+
+19
+00:01:11,220 --> 00:01:13,950
+Presente su factura al habilitador de su departamento
+
+20
+00:01:14,000 --> 00:01:15,673
+para quedar habilitado.
+
+21
+00:01:17,244 --> 00:01:22,318
+Prerregistro hasta el 3 de enero, a las 23:59.
+
+22
+00:01:22,368 --> 00:01:24,758
+Examen el 4 de enero.
+
+23
+00:01:24,808 --> 00:01:28,724
+Ingrese a minerva.policia.bo.
