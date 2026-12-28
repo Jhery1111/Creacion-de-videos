@@ -1,0 +1,221 @@
+{
+ "0": [
+  {
+   "file": "h00_u0.mp3",
+   "dur": 5.256,
+   "segments": [
+    {
+     "text": "A veces el policía se prerregistró",
+     "start": 0.0,
+     "end": 1.731
+    },
+    {
+     "text": "con otro departamento",
+     "start": 1.743,
+     "end": 2.752
+    },
+    {
+     "text": "y por eso no aparece en tu lista.",
+     "start": 2.763,
+     "end": 4.445
+    }
+   ]
+  },
+  {
+   "file": "h00_u1.mp3",
+   "dur": 2.592,
+   "segments": [
+    {
+     "text": "Ahora lo puedes traer tú mismo.",
+     "start": 0.0,
+     "end": 1.778
+    }
+   ]
+  }
+ ],
+ "1": [
+  {
+   "file": "h01_u0.mp3",
+   "dur": 4.272,
+   "segments": [
+    {
+     "text": "En tu sesión, toca",
+     "start": 0.0,
+     "end": 1.256
+    },
+    {
+     "text": "Buscar en todo el país por C.I.",
+     "start": 1.268,
+     "end": 3.459
+    }
+   ]
+  }
+ ],
+ "2": [
+  {
+   "file": "h02_u0.mp3",
+   "dur": 4.632,
+   "segments": [
+    {
+     "text": "Escribe su número de carnet completo,",
+     "start": 0.0,
+     "end": 1.963
+    },
+    {
+     "text": "sin complemento, y busca.",
+     "start": 2.218,
+     "end": 3.819
+    }
+   ]
+  },
+  {
+   "file": "h02_u1.mp3",
+   "dur": 4.344,
+   "segments": [
+    {
+     "text": "Verás su nombre, su sesión",
+     "start": 0.0,
+     "end": 1.662
+    },
+    {
+     "text": "y el departamento con el que se registró.",
+     "start": 1.673,
+     "end": 3.517
+    }
+   ]
+  }
+ ],
+ "3": [
+  {
+   "file": "h03_u0.mp3",
+   "dur": 4.176,
+   "segments": [
+    {
+     "text": "Verifica que sea la misma persona,",
+     "start": 0.0,
+     "end": 1.836
+    },
+    {
+     "text": "con su carnet en la mano.",
+     "start": 2.126,
+     "end": 3.366
+    }
+   ]
+  }
+ ],
+ "4": [
+  {
+   "file": "h04_u0.mp3",
+   "dur": 3.024,
+   "segments": [
+    {
+     "text": "Elige tu departamento y toca Traer.",
+     "start": 0.0,
+     "end": 2.218
+    }
+   ]
+  },
+  {
+   "file": "h04_u1.mp3",
+   "dur": 3.192,
+   "segments": [
+    {
+     "text": "Listo: ahora es de tu departamento.",
+     "start": 0.0,
+     "end": 2.358
+    }
+   ]
+  }
+ ],
+ "5": [
+  {
+   "file": "h05_u0.mp3",
+   "dur": 3.552,
+   "segments": [
+    {
+     "text": "Cierra la ventana",
+     "start": 0.0,
+     "end": 1.024
+    },
+    {
+     "text": "y búscalo en la lista de tu sesión.",
+     "start": 1.036,
+     "end": 2.74
+    }
+   ]
+  },
+  {
+   "file": "h05_u1.mp3",
+   "dur": 3.12,
+   "segments": [
+    {
+     "text": "Revisa sus datos",
+     "start": 0.0,
+     "end": 1.059
+    },
+    {
+     "text": "y habilítalo como siempre.",
+     "start": 1.07,
+     "end": 2.311
+    }
+   ]
+  }
+ ],
+ "6": [
+  {
+   "file": "h06_u0.mp3",
+   "dur": 5.352,
+   "segments": [
+    {
+     "text": "Recuerda: solo puedes traer",
+     "start": 0.0,
+     "end": 1.755
+    },
+    {
+     "text": "a quien está pendiente,",
+     "start": 1.766,
+     "end": 2.717
+    },
+    {
+     "text": "solo a tu propio departamento,",
+     "start": 3.03,
+     "end": 4.537
+    }
+   ]
+  },
+  {
+   "file": "h06_u1.mp3",
+   "dur": 3.504,
+   "segments": [
+    {
+     "text": "y cada traslado queda registrado",
+     "start": 0.0,
+     "end": 1.928
+    },
+    {
+     "text": "con tu usuario.",
+     "start": 1.94,
+     "end": 2.694
+    }
+   ]
+  }
+ ],
+ "7": [
+  {
+   "file": "h07_u0.mp3",
+   "dur": 4.128,
+   "segments": [
+    {
+     "text": "Cada policía en su departamento,",
+     "start": 0.0,
+     "end": 1.708
+    },
+    {
+     "text": "examen sin problemas.",
+     "start": 2.01,
+     "end": 3.297
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>MINERVA</title>
+<!-- Pantallas de referencia de MINERVA (rol Habilitador, traer de otro departamento) para el video vertical. Datos ficticios.
+     El estado se elige con el hash: minerva.html#portal, #login, #sesion, ... (ver ESTADOS abajo). -->
+<style>
+  :root { --o0: #23290f; --o1: #343d18; --o2: #4a5622; --o3: #5f6e2c; --o4: #8d9c58; --o5: #eef1e3; --o6: #f6f7f1;
+    --ink: #22261a; --mut: #6b7160; --line: #e2e5d8; --amb: #b7791f; --amb5: #fdf3e1; --red: #c0392b; --red5: #fbeae8; --ok: #2e7d32; --ok5: #e6f4e7; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1600px; height: 900px; overflow: hidden; font-family: 'Inter', sans-serif; color: var(--ink); background: var(--o6); }
+  .hide { display: none !important; }
+  svg.i { width: 18px; height: 18px; flex: none; }
+  button { font-family: inherit; cursor: pointer; }
+  /* ---- portal y acceso ---- */
+  .portal { position: absolute; inset: 0; background: radial-gradient(1100px 700px at 50% 38%, #56632a 0%, #343d18 55%, #1b200b 100%); color: #fff; }
+  .portal .grid { position: absolute; inset: 0; background: linear-gradient(rgba(255,255,255,.04) 1px, transparent 1px) 0 0/48px 48px, linear-gradient(90deg, rgba(255,255,255,.04) 1px, transparent 1px) 0 0/48px 48px; }
+  .portal .head { position: absolute; left: 0; right: 0; top: 70px; text-align: center; }
+  .portal .head img.em { height: 96px; }
+  .portal .head img.wd { height: 40px; display: block; margin: 18px auto 0; }
+  .portal .head p { margin-top: 14px; color: #dfe5c9; font-size: 16px; }
+  .portal .head h2 { margin-top: 26px; font-size: 19px; font-weight: 700; }
+  .cards { position: absolute; top: 400px; left: 50%; transform: translateX(-50%); display: flex; gap: 22px; }
+  .pc { width: 290px; padding: 28px 24px; border-radius: 18px; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.16); text-align: center; }
+  .pc .ic { width: 58px; height: 58px; margin: 0 auto 16px; border-radius: 15px; background: rgba(255,255,255,.12); display: flex; align-items: center; justify-content: center; }
+  .pc .ic svg { width: 28px; height: 28px; }
+  .pc h3 { font-size: 21px; }
+  .pc p { margin-top: 8px; font-size: 14px; color: #d6dcc0; line-height: 1.45; min-height: 42px; }
+  .pc .tag { display: inline-block; margin-top: 14px; padding: 6px 14px; border-radius: 99px; background: rgba(255,255,255,.12); font-size: 13px; font-weight: 600; }
+  .pc .go { margin-top: 16px; font-weight: 700; font-size: 15px; color: #e8edd4; }
+  .login { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 1000px; height: 560px; display: flex; border-radius: 22px; overflow: hidden;
+    background: #fff; box-shadow: 0 40px 90px rgba(0,0,0,.45); }
+  .login .side { width: 420px; background: linear-gradient(160deg, #6a7a33, #343d18); color: #fff; padding: 46px 40px; display: flex; flex-direction: column; justify-content: space-between; }
+  .login .side img { height: 120px; width: auto; align-self: flex-start; }
+  .login .side h3 { font-size: 26px; } .login .side p { margin-top: 8px; color: #e1e7cb; font-size: 15px; line-height: 1.5; }
+  .login form { flex: 1; padding: 46px 56px; }
+  .back { color: var(--mut); font-size: 14px; font-weight: 600; }
+  .login h2 { margin-top: 26px; font-size: 30px; color: var(--o1); }
+  .login .sub { margin-top: 4px; color: var(--mut); font-size: 15px; }
+  label { display: block; font-size: 14px; font-weight: 700; color: #3c4230; margin: 22px 0 8px; }
+  .inp { height: 52px; border-radius: 12px; border: 1.5px solid var(--line); background: var(--o6); display: flex; align-items: center; gap: 12px; padding: 0 16px; font-size: 17px; color: var(--ink); }
+  .inp .ph { color: #a1a693; }
+  .inp svg { color: #8b917b; }
+  .btn-main { margin-top: 30px; width: 100%; height: 54px; border: 0; border-radius: 12px; background: linear-gradient(90deg, #5f6e2c, #4a5622); color: #fff; font-size: 17px; font-weight: 700;
+    display: flex; align-items: center; justify-content: center; gap: 10px; }
+  /* ---- panel ---- */
+  .app { position: absolute; inset: 0; display: flex; }
+  .nav { width: 270px; background: linear-gradient(180deg, #4a5622, #343d18); color: #fff; padding: 26px 18px; display: flex; flex-direction: column; }
+  .nav .logo { display: flex; align-items: center; gap: 12px; padding: 0 8px 22px; border-bottom: 1px solid rgba(255,255,255,.14); }
+  .nav .logo img.em { height: 44px; } .nav .logo img.wd { height: 19px; }
+  .nav .me { display: flex; align-items: center; gap: 12px; padding: 20px 8px; }
+  .nav .av { width: 46px; height: 46px; border-radius: 50%; background: #fff; color: var(--o2); font-weight: 800; display: flex; align-items: center; justify-content: center; }
+  .nav .me b { display: block; font-size: 15px; } .nav .me span { font-size: 13px; color: #d9dfc3; }
+  .nav .sec { margin: 10px 8px 8px; font-size: 11px; font-weight: 700; letter-spacing: .14em; color: #b9c29a; }
+  .nav a { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 10px; font-size: 15px; font-weight: 600; color: #eef1e3; }
+  .nav a.on { background: #fff; color: var(--o1); }
+  .nav .bottom { margin-top: auto; }
+  .main { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+  .top { height: 70px; background: #fff; border-bottom: 1px solid var(--line); display: flex; align-items: center; padding: 0 34px; gap: 14px; }
+  .top h1 { font-size: 21px; color: var(--o1); } .top .crumb { margin-left: auto; color: var(--mut); font-size: 14px; }
+  .top .rol { padding: 6px 14px; border-radius: 99px; background: var(--o5); color: var(--o2); font-weight: 700; font-size: 13px; }
+  .content { flex: 1; padding: 28px 34px; overflow: hidden; }
+  .hello h2 { font-size: 28px; color: var(--o1); } .hello p { margin-top: 6px; color: var(--mut); font-size: 16px; }
+  .tile { margin-top: 26px; width: 520px; padding: 26px; border-radius: 18px; background: #fff; border: 1px solid var(--line); display: flex; gap: 18px; align-items: center; }
+  .tile .ic { width: 58px; height: 58px; border-radius: 15px; background: var(--o5); color: var(--o3); display: flex; align-items: center; justify-content: center; }
+  .tile .ic svg { width: 30px; height: 30px; } .tile b { font-size: 19px; } .tile p { color: var(--mut); margin-top: 4px; font-size: 14px; }
+  .pagehead { display: flex; align-items: center; gap: 16px; }
+  .pagehead h2 { font-size: 26px; color: var(--o1); } .pagehead p { color: var(--mut); margin-top: 4px; font-size: 15px; }
+  .chip { display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 99px; font-size: 14px; font-weight: 700; white-space: nowrap; }
+  .chip.dep { margin-left: auto; background: var(--o5); color: var(--o2); }
+  .ses { margin-top: 26px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  .sc { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 22px 24px; display: flex; flex-direction: column; gap: 12px; }
+  .sc .row1 { display: flex; align-items: center; gap: 10px; }
+  .sc .badge { padding: 5px 12px; border-radius: 99px; background: var(--ok5); color: var(--ok); font-size: 12px; font-weight: 800; letter-spacing: .04em; }
+  .sc h3 { font-size: 22px; color: var(--o1); letter-spacing: .02em; }
+  .sc .meta { display: flex; gap: 22px; color: var(--mut); font-size: 14px; } .sc .meta span { display: flex; align-items: center; gap: 7px; }
+  .sc .nums { display: flex; gap: 10px; } .sc .nums div { flex: 1; padding: 10px 12px; border-radius: 12px; background: var(--o6); font-size: 13px; color: var(--mut); }
+  .sc .nums b { display: block; font-size: 21px; color: var(--ink); }
+  .sc .ver { align-self: flex-end; color: var(--o3); font-weight: 800; font-size: 15px; display: flex; align-items: center; gap: 6px; }
+  .counters { margin-top: 22px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .ct { background: #fff; border: 1.5px solid var(--line); border-radius: 16px; padding: 16px 20px; display: flex; align-items: center; gap: 14px; }
+  .ct .ic { width: 46px; height: 46px; border-radius: 13px; display: flex; align-items: center; justify-content: center; }
+  .ct b { display: block; font-size: 28px; line-height: 1.1; } .ct span { font-size: 14px; color: var(--mut); font-weight: 600; }
+  .ct.t .ic { background: var(--o5); color: var(--o3); } .ct.p .ic { background: var(--amb5); color: var(--amb); }
+  .ct.h .ic { background: var(--ok5); color: var(--ok); } .ct.c .ic { background: var(--red5); color: var(--red); }
+  .ct.on { border-color: var(--amb); box-shadow: 0 0 0 3px rgba(183,121,31,.15); }
+  .bar { margin-top: 18px; display: flex; gap: 14px; align-items: center; }
+  .search { flex: 1; max-width: 560px; height: 48px; border-radius: 12px; background: #fff; border: 1.5px solid var(--line); display: flex; align-items: center; gap: 12px; padding: 0 16px; font-size: 16px; }
+  .search .ph { color: #a1a693; } .search.on { border-color: var(--o3); }
+  .filter { padding: 8px 14px; border-radius: 99px; background: var(--amb5); color: var(--amb); font-size: 14px; font-weight: 700; }
+  .count { margin-left: auto; color: var(--mut); font-size: 14px; }
+  table { margin-top: 16px; width: 100%; border-collapse: separate; border-spacing: 0; background: #fff; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; font-size: 14.5px; }
+  th { text-align: left; padding: 13px 18px; background: var(--o6); color: var(--mut); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
+  td { padding: 12px 18px; border-top: 1px solid var(--line); vertical-align: middle; }
+  td .nm { font-weight: 700; } td .ci { color: var(--mut); font-size: 13px; margin-top: 2px; }
+  .st { display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border-radius: 99px; font-size: 12px; font-weight: 800; letter-spacing: .04em; }
+  .st.p { background: var(--amb5); color: var(--amb); } .st.h { background: var(--ok5); color: var(--ok); } .st.c { background: var(--red5); color: var(--red); }
+  .fac { display: block; margin-top: 4px; color: var(--ok); font-size: 12.5px; font-weight: 700; }
+  .acts { display: flex; gap: 8px; }
+  .b { height: 34px; padding: 0 14px; border-radius: 9px; font-size: 13.5px; font-weight: 700; display: inline-flex; align-items: center; gap: 6px; border: 1.5px solid var(--line); background: #fff; color: #3c4230; }
+  .b.hab { background: var(--ok); border-color: var(--ok); color: #fff; } .b.des { color: var(--amb); border-color: #ecd3a8; } .b.qui { color: var(--red); border-color: #f0c6c1; }
+  .b svg { width: 15px; height: 15px; }
+  /* ---- ventanas ---- */
+  .veil { position: absolute; inset: 0; background: rgba(25,30,12,.55); display: flex; align-items: center; justify-content: center; }
+  .dlg { width: 980px; background: #fff; border-radius: 20px; box-shadow: 0 40px 90px rgba(0,0,0,.4); overflow: hidden; }
+  .dlg .dh { padding: 20px 28px; background: linear-gradient(90deg, #5f6e2c, #4a5622); color: #fff; display: flex; align-items: center; gap: 12px; }
+  .dlg .dh h3 { font-size: 20px; } .dlg .dh span { margin-left: auto; font-size: 14px; color: #e1e7cb; }
+  .dlg .db { padding: 18px 28px 6px; }
+  .blk { border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px 16px; margin-bottom: 14px; }
+  .blk h4 { display: flex; align-items: center; gap: 10px; font-size: 15.5px; color: var(--o1); }
+  .blk h4 .n { width: 24px; height: 24px; border-radius: 50%; background: var(--o3); color: #fff; font-size: 13px; display: flex; align-items: center; justify-content: center; }
+  .blk h4 small { margin-left: auto; font-size: 12.5px; color: var(--mut); font-weight: 600; }
+  .fg { display: grid; gap: 10px 14px; margin-top: 10px; }
+  .fg.d { grid-template-columns: 1.3fr 1.3fr 1fr .7fr; } .fg.d2 { grid-template-columns: 1fr 1fr 1fr; } .fg.f { grid-template-columns: 1fr 1fr 1fr; }
+  .f label { margin: 0 0 5px; font-size: 12px; color: var(--mut); }
+  .f .v { height: 40px; border-radius: 9px; border: 1.5px solid var(--line); padding: 0 12px; display: flex; align-items: center; font-size: 15px; font-weight: 600; background: #fff; }
+  .f .v .ph { color: #a1a693; font-weight: 500; }
+  .rowr { display: flex; justify-content: flex-end; margin-top: 12px; }
+  .note { margin-top: 10px; display: flex; align-items: center; gap: 8px; color: var(--amb); font-size: 13px; font-weight: 700; }
+  .dlg .df { padding: 14px 28px 20px; display: flex; justify-content: flex-end; gap: 12px; border-top: 1px solid var(--line); }
+  .bb { height: 46px; padding: 0 22px; border-radius: 11px; font-size: 15px; font-weight: 700; display: inline-flex; align-items: center; gap: 8px; border: 1.5px solid var(--line); background: #fff; color: #3c4230; }
+  .bb.go { background: var(--ok); border-color: var(--ok); color: #fff; } .bb.ol { border-color: var(--o3); color: var(--o2); }
+  .pw { width: 560px; } .pw .db { padding: 22px 30px 10px; } .pw p { color: var(--mut); font-size: 15px; line-height: 1.5; }
+  .toast { position: absolute; right: 30px; top: 86px; display: flex; align-items: center; gap: 12px; padding: 14px 20px; border-radius: 14px; background: var(--ok); color: #fff; font-weight: 700; font-size: 15px;
+    box-shadow: 0 14px 34px rgba(46,125,50,.35); }
+
+  /* ---- ventana Datos del participante ---- */
+  .dd { width: 1240px; }
+  .dd .dh h3 { font-size: 23px; } .dd .dh span { font-size: 15px; }
+  .dd .db { padding: 20px 30px 8px; }
+  .ok-msg { display: flex; gap: 14px; align-items: flex-start; padding: 16px 20px; border-radius: 14px; background: var(--ok5); border: 1.5px solid #9fd0a2; color: #1f5f23;
+    font-size: 17px; font-weight: 600; line-height: 1.45; margin-bottom: 16px; }
+  .ok-msg svg { width: 28px; height: 28px; color: var(--ok); margin-top: 1px; } .ok-msg b { font-weight: 800; }
+  .dd .fg { gap: 14px 18px; margin-top: 0; }
+  .dd .fg.d { grid-template-columns: 1.25fr 1.25fr .8fr .6fr; } .dd .fg.d2 { grid-template-columns: 1fr 1.25fr .8fr; margin-top: 16px; }
+  .dd .f label { font-size: 14.5px; margin-bottom: 7px; }
+  .dd .f .v { height: 56px; font-size: 21px; font-weight: 700; padding: 0 16px; border-radius: 11px; background: var(--o6); }
+  .dd.ed .f.e .v { background: #fff; border: 2px solid var(--o4); }
+  .dd.ed .f.e .v.foc { border-color: var(--o3); box-shadow: 0 0 0 4px rgba(95,110,44,.18); }
+  .dd .f .v .chev { margin-left: auto; width: 20px; height: 20px; color: var(--mut); }
+  .dd .f .help { margin-top: 6px; font-size: 13.5px; color: var(--mut); font-weight: 600; }
+  .dd .f { position: relative; }
+  .dd .list { position: absolute; left: 0; right: 0; top: 92px; z-index: 5; background: #fff; border: 1.5px solid var(--line); border-radius: 12px; box-shadow: 0 18px 40px rgba(0,0,0,.18); padding: 6px; }
+  .dd .list div { padding: 12px 14px; border-radius: 8px; font-size: 19px; font-weight: 700; color: #3c4230; }
+  .dd .list div.sel { background: var(--o5); color: var(--o1); }
+  .acc { margin-top: 18px; display: flex; align-items: center; gap: 18px; padding: 16px 20px; border-radius: 14px; border: 1.5px dashed var(--o4); background: #fbfcf7; }
+  .acc .ic { width: 48px; height: 48px; border-radius: 13px; background: var(--o5); color: var(--o3); display: flex; align-items: center; justify-content: center; }
+  .acc .ic svg { width: 26px; height: 26px; }
+  .acc label { margin: 0 0 4px; font-size: 14.5px; color: var(--mut); } .acc b { font-size: 22px; }
+  .acc .pw { margin-left: auto; text-align: right; } .acc .pw b { font-size: 19px; }
+  .dd .df { align-items: center; } .dd .df .hint { margin-right: auto; color: var(--mut); font-size: 15px; font-weight: 600; display: flex; align-items: center; gap: 8px; }
+  .dd .bb { height: 52px; font-size: 17px; padding: 0 26px; }
+  .empty { padding: 34px; text-align: center; color: var(--mut); font-size: 16px; font-weight: 600; }
+
+  /* ---- buscar en todo el pais ---- */
+  .b-pais { height: 48px; padding: 0 18px; border-radius: 12px; border: 2px solid var(--o3); background: #fff; color: var(--o2); font-size: 15.5px; font-weight: 800; display: inline-flex; align-items: center; gap: 9px; }
+  .dp { width: 1040px; } .dp .dh h3 { font-size: 23px; }
+  .dp .db { padding: 22px 30px 10px; }
+  .dp .lab { font-size: 15px; font-weight: 700; color: #3c4230; margin-bottom: 8px; }
+  .dp .row { display: flex; gap: 14px; align-items: center; }
+  .dp .ci { flex: 1; height: 58px; border-radius: 12px; border: 2px solid var(--o4); display: flex; align-items: center; gap: 12px; padding: 0 18px; font-size: 23px; font-weight: 800; }
+  .dp .ci .ph { color: #a1a693; font-weight: 600; }
+  .dp .help { margin-top: 8px; font-size: 14.5px; color: var(--mut); font-weight: 600; }
+  .dp .go { height: 58px; padding: 0 28px; border-radius: 12px; border: 0; background: var(--o3); color: #fff; font-size: 18px; font-weight: 800; display: inline-flex; align-items: center; gap: 10px; }
+  .res { margin-top: 20px; border: 1.5px solid var(--line); border-radius: 16px; padding: 18px 22px; display: grid; grid-template-columns: 1.4fr 1fr; gap: 14px 24px; }
+  .res .nm { grid-column: 1 / -1; display: flex; align-items: center; gap: 14px; font-size: 24px; font-weight: 900; color: var(--o1); }
+  .res .nm .st { font-size: 13px; }
+  .res label { display: block; font-size: 13.5px; font-weight: 700; color: var(--mut); letter-spacing: .04em; }
+  .res b { display: block; font-size: 20px; margin-top: 2px; }
+  .res .dep { grid-column: 1 / -1; display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-radius: 12px; background: var(--amb5); color: #8a5a12; font-size: 18px; font-weight: 700; }
+  .res .dep b { display: inline; font-size: 20px; margin: 0; } .res .dep svg { width: 24px; height: 24px; }
+  .res .dep.ok { background: var(--ok5); color: #1f5f23; }
+  .tr { margin-top: 16px; display: flex; align-items: flex-end; gap: 14px; position: relative; }
+  .tr .sel { width: 330px; height: 56px; border-radius: 12px; border: 2px solid var(--o4); display: flex; align-items: center; padding: 0 16px; font-size: 20px; font-weight: 800; background: #fff; }
+  .tr .sel .ph { color: #a1a693; font-weight: 600; } .tr .sel svg { margin-left: auto; width: 20px; height: 20px; color: var(--mut); }
+  .tr .sel.foc { border-color: var(--o3); box-shadow: 0 0 0 4px rgba(95,110,44,.18); }
+  .tr .btr { height: 56px; padding: 0 26px; border-radius: 12px; border: 0; background: var(--ok); color: #fff; font-size: 19px; font-weight: 800; display: inline-flex; align-items: center; gap: 10px; }
+  .tr .btr.off { background: #c9cdb8; }
+  .tr .list { position: absolute; left: 0; width: 330px; bottom: 62px; z-index: 5; background: #fff; border: 1.5px solid var(--line); border-radius: 12px; box-shadow: 0 18px 40px rgba(0,0,0,.18); padding: 6px; }
+  .tr .list div { padding: 12px 14px; border-radius: 8px; font-size: 19px; font-weight: 700; } .tr .list div.sel2 { background: var(--o5); color: var(--o1); }
+  .ok2 { margin-top: 16px; display: flex; gap: 12px; align-items: center; padding: 16px 20px; border-radius: 14px; background: var(--ok5); border: 1.5px solid #9fd0a2; color: #1f5f23; font-size: 18.5px; font-weight: 700; }
+  .ok2 svg { width: 28px; height: 28px; color: var(--ok); }
+</style>
+</head>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="user" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></g></symbol>
+  <symbol id="userplus" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10" cy="8" r="4"/><path d="M3 21a7 7 0 0 1 14 0M19 8v6M16 11h6"/></g></symbol>
+  <symbol id="lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></g></symbol>
+  <symbol id="ingresar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 17l5-5-5-5M15 12H3"/><path d="M14 3h5a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-5"/></g></symbol>
+  <symbol id="home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v10H3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></g></symbol>
+  <symbol id="cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></g></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></g></symbol>
+  <symbol id="users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></g></symbol>
+  <symbol id="clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></g></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></g></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="edit" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16z"/></g></symbol>
+  <symbol id="doc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4M9 13h6M9 17h6"/></g></symbol>
+  <symbol id="ban" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M6 6l12 12"/></g></symbol>
+  <symbol id="trash" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></g></symbol>
+  <symbol id="key" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3"/></g></symbol>
+  <symbol id="out" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 7l5 5-5 5M19 12H9"/><path d="M10 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h5"/></g></symbol>
+  <symbol id="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></g></symbol>
+  <symbol id="alert" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 16.5v.5"/></g></symbol>
+</svg>
+
+<!-- PORTAL -->
+<div id="portal" class="portal">
+  <div class="grid"></div>
+  <div class="head"><img class="em" src="minerva_emblem.png"><img class="wd" src="minerva_word.png">
+    <p>Sistema de Evaluación Psicológica — Policía Boliviana</p><h2>Selecciona tu tipo de acceso</h2></div>
+  <div class="cards">
+    <div class="pc" data-t="admin"><div class="ic"><svg><use href="#shield"/></svg></div><h3>Administrador</h3>
+      <p>Personal del sistema: administradores, evaluadores y habilitadores</p><span class="tag">Usuario y contraseña</span><div class="go">Ingresar →</div></div>
+    <div class="pc"><div class="ic"><svg><use href="#user"/></svg></div><h3>Policía</h3>
+      <p>Oficiales en proceso de evaluación para ascenso</p><span class="tag">Carnet y escalafón policial</span><div class="go">Ingresar →</div></div>
+    <div class="pc" data-t="prereg"><div class="ic"><svg><use href="#doc"/></svg></div><h3>Pre-registro</h3>
+      <p>Policías que se preparan para el examen de ascenso</p><span class="tag">Carnet y escalafón policial</span><div class="go">Ingresar →</div></div>
+    <div class="pc"><div class="ic"><svg><use href="#userplus"/></svg></div><h3>Postulante</h3>
+      <p>Aspirantes de pregrado, primer ingreso a la institución</p><span class="tag">Carnet y fecha de nacimiento</span><div class="go">Ingresar →</div></div>
+  </div>
+  <div class="login hide" id="login">
+    <div class="side"><img src="minerva_emblem.png"><div><h3>Administrador</h3><p>Administradores, evaluadores y habilitadores de MINERVA.</p></div></div>
+    <form>
+      <div class="back">← Cambiar tipo de acceso</div>
+      <h2>Acceso Administrador</h2><div class="sub">Ingrese con el usuario y la contraseña que le entregaron</div>
+      <label>Usuario</label><div class="inp" data-t="usuario"><svg class="i"><use href="#user"/></svg><span class="val" data-ph="Usuario" data-v="JperezL"></span></div>
+      <label>Contraseña</label><div class="inp" data-t="clave"><svg class="i"><use href="#lock"/></svg><span class="val" data-ph="Contraseña" data-v="••••••••••"></span></div>
+      <button type="button" class="btn-main" data-t="ingresar"><svg class="i"><use href="#ingresar"/></svg>Ingresar al Sistema</button>
+    </form>
+  </div>
+</div>
+
+<!-- PANEL -->
+<div id="app" class="app hide">
+  <aside class="nav">
+    <div class="logo"><img class="em" src="minerva_emblem.png"><img class="wd" src="minerva_word.png"></div>
+    <div class="me"><div class="av">JP</div><div><b>Juan Pérez L.</b><span>Habilitador · La Paz</span></div></div>
+    <div class="sec">MENÚ</div>
+    <a id="m-inicio"><svg class="i"><use href="#home"/></svg>Inicio</a>
+    <a id="m-hab" data-t="menuHab"><svg class="i"><use href="#check"/></svg>Habilitaciones</a>
+    <a><svg class="i"><use href="#key"/></svg>Mi contraseña</a>
+    <div class="bottom"><a><svg class="i"><use href="#out"/></svg>Cerrar sesión</a></div>
+  </aside>
+  <div class="main">
+    <div class="top"><h1 id="ttl">Inicio</h1><span class="rol">HABILITADOR</span><span class="crumb" id="crumb">MINERVA / Inicio</span></div>
+    <div class="content">
+      <div id="v-inicio" class="hello"><h2>Bienvenido, Juan Pérez L.</h2><p>Departamento de La Paz · Rol Habilitador</p>
+        <div class="tile"><div class="ic"><svg><use href="#check"/></svg></div><div><b>Habilitaciones</b><p>Habilite a los policías inscritos de su departamento para el examen de ascenso.</p></div></div></div>
+
+      <div id="v-sesiones" class="hide">
+        <div class="pagehead"><div><h2>Sesiones Abiertas a Inscripción</h2><p>Elija la sesión del grado del policía para ver a sus inscritos.</p></div>
+          <span class="chip dep" data-t="dep"><svg class="i"><use href="#pin"/></svg>Departamento: La Paz</span></div>
+        <div class="ses" data-t="grupos"></div>
+      </div>
+
+      <div id="v-sesion" class="hide">
+        <div class="pagehead"><div><div class="back" style="margin-bottom:6px">← Sesiones</div><h2 id="ses-t">ASCENSOS · GRUPO 3 · SARGENTOS PRIMEROS</h2>
+          <p>Examen: 4 de enero de 2027, 08:30 · Inscritos del departamento de La Paz</p></div></div>
+        <div class="counters" data-t="contadores">
+          <div class="ct t" data-t="total"><div class="ic"><svg class="i"><use href="#users"/></svg></div><div><b id="n-t">48</b><span>Total inscritos</span></div></div>
+          <div class="ct p" data-t="pend"><div class="ic"><svg class="i"><use href="#clock"/></svg></div><div><b id="n-p">31</b><span>Pendientes</span></div></div>
+          <div class="ct h" data-t="habc"><div class="ic"><svg class="i"><use href="#check"/></svg></div><div><b id="n-h">15</b><span>Habilitados</span></div></div>
+          <div class="ct c" data-t="canc"><div class="ic"><svg class="i"><use href="#x"/></svg></div><div><b>1</b><span>Cancelados</span></div></div>
+        </div>
+        <div class="bar"><div class="search" data-t="buscar"><svg class="i"><use href="#search"/></svg><span class="val" id="q" data-ph="Buscar por nombre o CI..."></span></div>
+          <button class="b-pais" data-t="pais"><svg class="i"><use href="#globe"/></svg>Buscar en todo el país por C.I.</button>
+          <span class="filter hide" id="flt">Filtro: Pendientes ✕</span><span class="count" id="cnt"></span></div>
+        <table data-t="tabla"><thead><tr><th>Participante</th><th>Escalafón</th><th>Grado</th><th>Estado</th><th>Acciones</th></tr></thead><tbody id="rows"></tbody></table>
+      </div>
+    </div>
+  </div>
+  <div class="toast hide" id="toast" data-t="toast"><svg class="i"><use href="#check"/></svg>Participante habilitado · Factura 000123</div>
+</div>
+
+<!-- VENTANA: CAMBIO DE CONTRASENA -->
+<div class="veil hide" id="w-clave"><div class="dlg pw" data-t="dialogo">
+  <div class="dh"><svg class="i"><use href="#key"/></svg><h3>Primer ingreso: cambie su contraseña</h3></div>
+  <div class="db"><p>Por seguridad, reemplace la contraseña que le entregaron por una propia.</p>
+    <label>Nueva contraseña</label><div class="inp"><svg class="i"><use href="#lock"/></svg>••••••••••</div>
+    <label>Repita la nueva contraseña</label><div class="inp"><svg class="i"><use href="#lock"/></svg>••••••••••</div></div>
+  <div class="df"><button class="bb go" data-t="guardarClave"><svg class="i"><use href="#check"/></svg>Cambiar contraseña</button></div>
+</div></div>
+
+<!-- VENTANA: HABILITAR -->
+<div class="veil hide" id="w-hab"><div class="dlg" data-t="dialogo">
+  <div class="dh"><svg class="i"><use href="#check"/></svg><h3>Habilitar participante</h3><span>ASCENSOS · GRUPO 3 · SARGENTOS PRIMEROS</span></div>
+  <div class="db">
+    <div class="blk" data-t="datos"><h4><span class="n">1</span>Datos del participante<small>Compare con el carnet físico</small></h4>
+      <div class="fg d">
+        <div class="f"><label>Nombres</label><div class="v">JUAN CARLOS</div></div>
+        <div class="f"><label>Apellidos</label><div class="v">QUISPE MAMANI</div></div>
+        <div class="f"><label>CI</label><div class="v">1234567</div></div>
+        <div class="f"><label>Complemento</label><div class="v"><span class="ph">—</span></div></div>
+      </div>
+      <div class="fg d2" style="margin-top:10px">
+        <div class="f"><label>Escalafón</label><div class="v">12345-PC</div></div>
+        <div class="f"><label>Grado</label><div class="v">SGTO. 1RO.</div></div>
+        <div class="f"><label>Departamento</label><div class="v">LA PAZ</div></div>
+      </div>
+      <div class="rowr"><button class="bb ol" data-t="guardarCorr"><svg class="i"><use href="#edit"/></svg>Guardar correcciones</button></div>
+    </div>
+    <div class="blk" data-t="factura"><h4><span class="n">2</span>Factura del participante</h4>
+      <div class="fg f">
+        <div class="f"><label>Número de factura</label><div class="v" data-t="numero"><span class="val" data-ph="Ej: 000123" data-v="000123"></span></div></div>
+        <div class="f"><label>Monto (Bs)</label><div class="v" data-t="monto"><span class="val" data-ph="0,00" data-v="150,00"></span></div></div>
+        <div class="f"><label>Fecha de la factura</label><div class="v" data-t="fecha"><span class="val" data-ph="dd/mm/aaaa" data-v="28/12/2026"></span></div></div>
+      </div>
+      <div class="note" data-t="nota"><svg class="i"><use href="#alert"/></svg>Un número de factura no se puede usar dos veces.</div>
+    </div>
+  </div>
+  <div class="df"><button class="bb">Cancelar</button><button class="bb go" data-t="habilitar"><svg class="i"><use href="#check"/></svg>Guardar factura y habilitar</button></div>
+</div></div>
+
+<!-- VENTANA: DATOS DEL PARTICIPANTE -->
+<div class="veil hide" id="w-dat"><div class="dlg dd" data-t="dialogoDatos">
+  <div class="dh"><svg class="i"><use href="#doc"/></svg><h3>Datos del participante</h3><span>ASCENSOS · GRUPO 7 · SARGENTOS PRIMEROS DE SERVICIO</span></div>
+  <div class="db">
+    <div class="ok-msg hide" id="okmsg" data-t="aviso"><svg><use href="#check"/></svg><div><b>Datos corregidos;</b> ahora ingresa con su CI y escalafón corregidos.
+      Por su grado pasó a la sesión <b>ASCENSOS · GRUPO 3 · SARGENTOS PRIMEROS</b>.</div></div>
+    <div class="fg d">
+      <div class="f"><label>Nombres</label><div class="v">JUAN CARLOS</div></div>
+      <div class="f e"><label>Apellidos</label><div class="v" data-t="apellidos"><span class="val" data-k="ap"></span></div></div>
+      <div class="f e"><label>CI</label><div class="v" data-t="ci">1234567</div></div>
+      <div class="f"><label>Complemento</label><div class="v"><span class="ph">—</span></div></div>
+    </div>
+    <div class="fg d2">
+      <div class="f e"><label>Escalafón</label><div class="v" data-t="escalafon"><span class="val" data-k="es"></span></div><div class="help hide" id="esc-help">Primero números, guion y letras · Ej: 12345-PC</div></div>
+      <div class="f e"><label>Grado</label><div class="v" data-t="grado"><span class="val" data-k="gr"></span><svg class="chev hide"><use href="#chev"/></svg></div>
+        <div class="list hide" id="gr-list" data-t="gradoLista"><div>SARGENTO 1RO. SERV.</div><div class="sel" data-t="opcion">SGTO. 1RO.</div><div>SGTO. 2DO.</div><div>SARGENTO 2DO. SERV.</div></div></div>
+      <div class="f"><label>Departamento</label><div class="v">LA PAZ</div></div>
+    </div>
+    <div class="acc" data-t="acceso"><div class="ic"><svg><use href="#key"/></svg></div>
+      <div><label>Usuario de acceso (portal Policía)</label><b data-t="usuarioAcceso">1234567</b></div>
+      <div class="pw"><label>Contraseña</label><b>su escalafón: <span class="val" data-k="es2"></span></b></div></div>
+  </div>
+  <div class="df"><span class="hint"><svg class="i"><use href="#alert"/></svg>Compare con el carnet físico del policía</span>
+    <span id="btn-ver"><button class="bb">Cerrar</button> <button class="bb ol" data-t="editar"><svg class="i"><use href="#edit"/></svg>Editar datos</button></span>
+    <span id="btn-ed" class="hide"><button class="bb">Cancelar</button> <button class="bb go" data-t="guardarCorr"><svg class="i"><use href="#check"/></svg>Guardar correcciones</button></span></div>
+</div></div>
+
+<!-- VENTANA: BUSCAR EN TODO EL PAIS -->
+<div class="veil hide" id="w-pais"><div class="dlg dp" data-t="dialogoPais">
+  <div class="dh"><svg class="i"><use href="#globe"/></svg><h3>Buscar en todo el país por C.I.</h3><span>Habilitador · La Paz</span></div>
+  <div class="db">
+    <div class="lab">Número de C.I. del policía</div>
+    <div class="row"><div class="ci" data-t="ciPais"><svg class="i"><use href="#search"/></svg><span id="ci-v"></span></div>
+      <button class="go" data-t="buscarPais"><svg class="i"><use href="#search"/></svg>Buscar</button></div>
+    <div class="help">Escribe el carnet completo, sin complemento.</div>
+    <div class="res hide" id="res" data-t="resultado">
+      <div class="nm">JUAN CARLOS QUISPE MAMANI <span class="st p">PENDIENTE</span></div>
+      <div><label>C.I.</label><b>1234567</b></div><div><label>GRADO</label><b>SGTO. 1RO.</b></div>
+      <div style="grid-column:1/-1"><label>SESIÓN</label><b>ASCENSOS · GRUPO 3 · SARGENTOS PRIMEROS</b></div>
+      <div class="dep" id="dep" data-t="depReg"><svg><use href="#pin"/></svg><span>Departamento registrado: <b id="dep-v">COCHABAMBA</b></span></div>
+    </div>
+    <div class="tr hide" id="tr" data-t="traer">
+      <div><div class="lab">Traer a</div><div class="sel" data-t="traerA"><span id="tr-v"></span><svg><use href="#chev"/></svg></div>
+        <div class="list hide" id="tr-list" data-t="traerLista"><div class="sel2" data-t="optLP">La Paz</div><div>El Alto</div></div></div>
+      <button class="btr" id="btr" data-t="btnTraer"><svg class="i"><use href="#ingresar"/></svg><span id="btr-t">Traer</span></button>
+    </div>
+    <div class="ok2 hide" id="ok2" data-t="listo"><svg><use href="#check"/></svg><span><b>Listo:</b> ahora es de La Paz y aparece en la lista de su sesión.</span></div>
+  </div>
+  <div class="df"><button class="bb" data-t="cerrarPais">Cerrar</button></div>
+</div></div>
+
+<script>
+const GRUPOS = [[3, 'SARGENTOS PRIMEROS', '08:30', 42, 25], [4, 'SARGENTOS SEGUNDOS', '08:30', 51, 30],
+  [7, 'SARGENTOS PRIMEROS DE SERVICIO', '14:30', 19, 11], [8, 'SARGENTOS SEGUNDOS DE SERVICIO', '14:30', 23, 14]];
+document.querySelector('.ses').innerHTML = GRUPOS.map(([g, gr, h, n, p]) => `
+  <div class="sc" data-t="g${g}"><div class="row1"><span class="badge">INSCRIPCIÓN ABIERTA</span></div><h3 style="font-size:20px">ASCENSOS · GRUPO ${g} · ${gr}</h3>
+    <div class="meta"><span><svg class="i"><use href="#cal"/></svg>Examen: 4 de enero de 2027, ${h}</span><span><svg class="i"><use href="#pin"/></svg>La Paz</span></div>
+    <div class="nums"><div><b>${n}</b>Inscritos</div><div><b>${p}</b>Pendientes</div><div><b>${n - p - 1}</b>Habilitados</div></div>
+    <div class="ver">Ver inscritos <svg class="i"><use href="#arrow"/></svg></div></div>`).join('');
+
+// participantes ficticios de la sesion ASCENSOS · GRUPO 2 (La Paz)
+const P = [
+  ['JUAN CARLOS QUISPE MAMANI', '1234567', '12345-PC', 'SGTO. 1RO.', 'p'],
+  ['FREDDY ARIEL CONDORI LIMA', '6543210', '23871-FC', 'SGTO. 1RO.', 'h', '000098'],
+  ['ELIZABETH ROJAS PAREDES', '4567890', '24190-ER', 'SGTO. 1RO.', 'p'],
+  ['WILSON HUANCA COPA', '5823146', '23962-WH', 'SGTO. 1RO.', 'p'],
+  ['MIRIAM ESPEJO VILLCA', '7012385', '24407-ME', 'SGTO. 1RO.', 'h', '000105'],
+  ['ROLANDO TICONA QUISBERT', '4938271', '23715-RT', 'SGTO. 1RO.', 'p'],
+  ['GLADYS MENDOZA ARCE', '6120974', '24233-GM', 'SGTO. 1RO.', 'p'],
+];
+const EST = { p: 'PENDIENTE', h: 'HABILITADO', c: 'CANCELADO' };
+const norm = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+function filas(lista) {
+  document.getElementById('rows').innerHTML = lista.map(([n, ci, esc, gr, st, fac], i) => {
+    const tag = i === 0 ? 'fila' : (ci === '4567890' ? 'filaR' : '');
+    const acc = st === 'p'
+      ? `<button class="b hab" ${ci === '1234567' ? 'data-t="habilitarFila"' : ''}><svg><use href="#check"/></svg>Habilitar</button><button class="b" ${ci === '1234567' ? 'data-t="datosFila"' : ''}><svg><use href="#doc"/></svg>Datos</button><button class="b qui" ${ci === '4567890' ? 'data-t="quitar"' : ''}><svg><use href="#trash"/></svg>Quitar</button>`
+      : st === 'h' ? `<button class="b" ${ci === '1234567' ? 'data-t="datosBtn"' : ''}><svg><use href="#doc"/></svg>Datos</button><button class="b des" ${ci === '1234567' ? 'data-t="deshab"' : ''}><svg><use href="#ban"/></svg>Deshabilitar</button>`
+      : `<button class="b"><svg><use href="#doc"/></svg>Datos</button>`;
+    return `<tr ${tag ? `data-t="${tag}"` : ''}><td><div class="nm">${n}</div><div class="ci">CI ${ci}</div></td><td>${esc}</td><td>${gr}</td>
+      <td><span class="st ${st}" ${ci === '1234567' ? 'data-t="estado"' : ''}>${EST[st]}</span>${fac ? `<span class="fac" ${ci === '1234567' ? 'data-t="facturaFila"' : ''}>Factura ${fac}</span>` : ''}</td>
+      <td><div class="acts">${acc}</div></td></tr>`;
+  }).join('');
+  document.getElementById('cnt').textContent = `${lista.length} resultado${lista.length === 1 ? '' : 's'}`;
+}
+function valores(sel, lleno) {
+  document.querySelectorAll(sel + ' .val').forEach((v) => {
+    v.innerHTML = lleno ? v.dataset.v : `<span class="ph">${v.dataset.ph}</span>`;
+  });
+}
+const $ = (id) => document.getElementById(id);
+function vista(v) {
+  ['v-inicio', 'v-sesiones', 'v-sesion'].forEach((x) => $(x).classList.toggle('hide', x !== v));
+  $('m-inicio').classList.toggle('on', v === 'v-inicio'); $('m-hab').classList.toggle('on', v !== 'v-inicio');
+  $('ttl').textContent = v === 'v-inicio' ? 'Inicio' : 'Habilitaciones';
+  $('crumb').textContent = v === 'v-inicio' ? 'MINERVA / Inicio' : v === 'v-sesiones' ? 'MINERVA / Habilitaciones' : 'MINERVA / Habilitaciones / Grupo 2';
+}
+const VAL = {
+  viejo: { ap: 'QISPE MAMANI', es: 'PC-12345', gr: 'SARGENTO 1RO. SERV.' },
+  nuevo: { ap: 'QUISPE MAMANI', es: '12345-PC', gr: 'SGTO. 1RO.' },
+};
+function datos(s) {
+  const on = s.startsWith('dat-');
+  $('w-dat').classList.toggle('hide', !on);
+  if (!on) return;
+  const ed = ['dat-editar', 'dat-vacio', 'dat-lista', 'dat-editado'].includes(s);
+  document.querySelector('.dd').classList.toggle('ed', ed);
+  $('btn-ver').classList.toggle('hide', ed); $('btn-ed').classList.toggle('hide', !ed);
+  $('okmsg').classList.toggle('hide', s !== 'dat-guardado');
+  $('esc-help').classList.toggle('hide', !ed);
+  $('gr-list').classList.toggle('hide', s !== 'dat-lista');
+  document.querySelector('.dd .chev').classList.toggle('hide', !ed);
+  const nuevo = ['dat-editado', 'dat-guardado'].includes(s);
+  const v = { ...(nuevo ? VAL.nuevo : VAL.viejo) };
+  if (s === 'dat-vacio') { v.ap = ''; v.es = ''; }
+  if (s === 'dat-lista') { v.ap = VAL.nuevo.ap; v.es = VAL.nuevo.es; }
+  document.querySelectorAll('.dd .val').forEach((n) => { n.textContent = n.dataset.k === 'es2' ? (nuevo ? VAL.nuevo.es : VAL.viejo.es) : v[n.dataset.k]; });
+  document.querySelectorAll('.dd .v').forEach((n) => n.classList.remove('foc'));
+  if (s === 'dat-vacio') document.querySelector('[data-t="apellidos"]').classList.add('foc');
+  if (s === 'dat-lista') document.querySelector('[data-t="grado"]').classList.add('foc');
+}
+function pais(s) {
+  const on = s.startsWith('pais-');
+  $('w-pais').classList.toggle('hide', !on);
+  if (!on) return;
+  const res = ['pais-res', 'pais-lista', 'pais-elegido', 'pais-listo'].includes(s);
+  $('ci-v').innerHTML = s === 'pais-vacio' ? '<span class="ph">Ej: 1234567</span>' : '1234567';
+  $('res').classList.toggle('hide', !res); $('tr').classList.toggle('hide', !res);
+  const listo = s === 'pais-listo', elegido = s === 'pais-elegido' || listo;
+  $('dep').classList.toggle('ok', listo); $('dep-v').textContent = listo ? 'LA PAZ' : 'COCHABAMBA';
+  $('tr-v').innerHTML = elegido ? 'La Paz' : '<span class="ph">Elige el departamento</span>';
+  $('tr-list').classList.toggle('hide', s !== 'pais-lista');
+  document.querySelector('.tr .sel').classList.toggle('foc', s === 'pais-lista');
+  $('btr').classList.toggle('off', !elegido); $('btr-t').textContent = elegido ? 'Traer a La Paz' : 'Traer';
+  $('ok2').classList.toggle('hide', !listo);
+  $('tr').classList.toggle('hide', !res || listo);
+}
+function estado(s) {
+  const panel = !['portal', 'login', 'login-lleno'].includes(s);
+  $('portal').classList.toggle('hide', panel); $('app').classList.toggle('hide', !panel);
+  document.querySelector('.cards').classList.toggle('hide', s !== 'portal');
+  document.querySelector('.portal .head').classList.toggle('hide', s !== 'portal');
+  $('login').classList.toggle('hide', !s.startsWith('login'));
+  valores('#login', s === 'login-lleno');
+  $('w-clave').classList.add('hide');
+  $('w-hab').classList.toggle('hide', s !== 'hab-lleno');
+  valores('#w-hab', true);
+  $('toast').classList.toggle('hide', s !== 'habilitado');
+  $('w-dat').classList.add('hide');
+  pais(s);
+  if (!panel) return;
+  if (s === 'inicio') return vista('v-inicio');
+  if (s === 'sesiones') return vista('v-sesiones');
+  vista('v-sesion');
+  $('crumb').textContent = 'MINERVA / Habilitaciones / Grupo 3';
+  const traido = ['sesion-ok', 'hab-lleno', 'habilitado'].includes(s);
+  const busca = s !== 'sesion';
+  $('flt').classList.add('hide');
+  document.querySelector('.ct.p').classList.remove('on');
+  $('q').innerHTML = busca ? '1234567' : `<span class="ph">Buscar por nombre o CI...</span>`;
+  document.querySelector('.search').classList.toggle('on', busca);
+  const hecho = s === 'habilitado';
+  $('n-t').textContent = traido ? '43' : '42'; $('n-p').textContent = traido && !hecho ? '26' : '25'; $('n-h').textContent = hecho ? '17' : '16';
+  let lista = P.map((r) => (hecho && r[1] === '1234567' ? [...r.slice(0, 4), 'h', '000123'] : r));
+  if (!traido) lista = lista.filter((r) => r[1] !== '1234567');
+  if (busca) lista = lista.filter((r) => r[1] === '1234567');
+  filas(lista);
+  if (busca && !lista.length) document.getElementById('rows').innerHTML = '<tr><td colspan="5" class="empty" data-t="vacio">No se encontraron participantes con «1234567» en esta sesión.</td></tr>';
+}
+window.ESTADOS = ['sesion', 'vacia', 'pais-vacio', 'pais-lleno', 'pais-res', 'pais-lista', 'pais-elegido', 'pais-listo', 'sesion-ok', 'hab-lleno', 'habilitado'];
+window.mostrar = estado;
+estado(location.hash.slice(1) || 'portal');
+</script>
+</body>
+</html>
