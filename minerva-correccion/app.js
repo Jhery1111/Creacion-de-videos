@@ -386,7 +386,7 @@
     k.shot(SN).shot(BU, tR, 0.25).shot(DA, tD + 0.35, 0.3);
     k.zoom(union(R(SN, 'buscar'), R(SN, 'fila')), 1.55, 0.5, 0.6);
     k.click(SN, 'buscar', tB - 0.15, 0.5).type(BU, 'buscar', tB, 0.75);
-    k.tip('Carnet · nombre · escalafón', 'Ejemplo: 1234567', 0.6, S(1, 0) - 0.1, { icon: IC.search });
+    k.tip('Carnet · nombre · escalafón', 'Ejemplo: 1234567', 0.6, S(1, 0) - 0.5, { icon: IC.search });
     k.hl(BU, 'fila', tR + 0.3, tD, 4);
     k.arrow(BU, 'datosFila', S(1, 0) - 0.3, tD + 0.2, { size: 40 }).click(BU, 'datosFila', tD, 0.7);
     k.tip('Abre sus datos', 'Botón Datos', S(1, 0), T.dur - 0.1, { icon: IC.file });

@@ -1,0 +1,135 @@
+1
+00:00:00,800 --> 00:00:02,210
+Si un policía se prerregistró
+
+2
+00:00:02,260 --> 00:00:03,379
+con algún dato mal,
+
+3
+00:00:03,429 --> 00:00:05,710
+el habilitador lo corrige en un minuto.
+
+4
+00:00:05,968 --> 00:00:07,408
+Te mostramos cómo.
+
+5
+00:00:08,688 --> 00:00:10,414
+Ingresa con tu usuario de habilitador
+
+6
+00:00:10,464 --> 00:00:12,068
+y entra a Habilitación.
+
+7
+00:00:12,736 --> 00:00:14,302
+Elige la sesión.
+
+8
+00:00:15,608 --> 00:00:17,400
+Busca al policía por su carnet,
+
+9
+00:00:17,450 --> 00:00:19,250
+su nombre o su escalafón.
+
+10
+00:00:19,920 --> 00:00:21,508
+Abre sus datos.
+
+11
+00:00:22,792 --> 00:00:25,036
+Compara los datos con su carnet.
+
+12
+00:00:25,612 --> 00:00:27,240
+Fíjate bien en el apellido,
+
+13
+00:00:27,290 --> 00:00:27,939
+el escalafón
+
+14
+00:00:27,989 --> 00:00:30,019
+y, sobre todo, el grado:
+
+15
+00:00:30,492 --> 00:00:32,229
+muchos se registraron como «de servicio»
+
+16
+00:00:32,279 --> 00:00:33,326
+sin serlo.
+
+17
+00:00:34,588 --> 00:00:35,910
+Pulsa Editar datos,
+
+18
+00:00:35,960 --> 00:00:36,959
+corrige lo que esté mal
+
+19
+00:00:37,009 --> 00:00:37,946
+y guarda.
+
+20
+00:00:38,612 --> 00:00:40,830
+El escalafón se escribe primero con números,
+
+21
+00:00:40,880 --> 00:00:42,779
+luego un guion y las letras.
+
+22
+00:00:44,052 --> 00:00:45,407
+Si corregiste el grado,
+
+23
+00:00:45,457 --> 00:00:47,778
+el sistema lo pasa solo a la sesión de su grado,
+
+24
+00:00:47,828 --> 00:00:49,300
+con su nuevo horario.
+
+25
+00:00:49,872 --> 00:00:51,041
+Por eso ya no aparecerá
+
+26
+00:00:51,091 --> 00:00:52,848
+en la lista de esta sesión:
+
+27
+00:00:53,312 --> 00:00:55,829
+búscalo en la sesión que indica el aviso.
+
+28
+00:00:56,996 --> 00:00:59,291
+Y si corregiste el escalafón o el carnet,
+
+29
+00:00:59,341 --> 00:01:01,327
+su acceso también se actualiza:
+
+30
+00:01:01,904 --> 00:01:03,237
+desde ahora el policía ingresa
+
+31
+00:01:03,287 --> 00:01:05,721
+con su carnet y el escalafón corregido.
+
+32
+00:01:05,969 --> 00:01:07,091
+Avísale.
+
+33
+00:01:08,352 --> 00:01:09,488
+Datos correctos,
+
+34
+00:01:09,538 --> 00:01:11,240
+examen sin problemas.
