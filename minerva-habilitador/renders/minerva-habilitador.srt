@@ -1,0 +1,119 @@
+1
+00:00:01,400 --> 00:00:04,000
+MINERVA: Guía del Habilitador.
+
+2
+00:00:04,728 --> 00:00:08,535
+Cómo habilitar a los policías inscritos para el examen de ascenso.
+
+3
+00:00:11,056 --> 00:00:12,837
+Ingrese por la tarjeta Administrador
+
+4
+00:00:12,887 --> 00:00:15,589
+con el usuario y contraseña que le entregaron.
+
+5
+00:00:16,628 --> 00:00:19,603
+En el primer ingreso, cambie su contraseña.
+
+6
+00:00:21,816 --> 00:00:24,896
+En el menú lateral, entre a Habilitaciones.
+
+7
+00:00:25,824 --> 00:00:29,010
+Usted solo verá a los inscritos de su departamento.
+
+8
+00:00:31,252 --> 00:00:34,086
+Entre a una sesión y verá sus contadores.
+
+9
+00:00:35,020 --> 00:00:39,049
+Toque una tarjeta para filtrar: por ejemplo, Pendientes.
+
+10
+00:00:41,288 --> 00:00:45,013
+Busque por carnet, nombre, apellido o escalafón.
+
+11
+00:00:45,330 --> 00:00:48,126
+No importan las tildes ni las mayúsculas.
+
+12
+00:00:49,040 --> 00:00:51,934
+Si no aparece, verifique que sea de su departamento
+
+13
+00:00:51,984 --> 00:00:54,581
+y que esté buscando en la sesión de su grado.
+
+14
+00:00:56,796 --> 00:00:58,541
+Presione Habilitar.
+
+15
+00:00:59,360 --> 00:01:01,340
+Revise los datos contra el carnet;
+
+16
+00:01:01,390 --> 00:01:05,006
+si hay un error, corríjalo y guarde las correcciones.
+
+17
+00:01:05,936 --> 00:01:08,302
+Registre la factura y habilite.
+
+18
+00:01:08,607 --> 00:01:11,579
+Un número de factura no se puede usar dos veces.
+
+19
+00:01:14,012 --> 00:01:17,371
+Listo. El policía ya puede rendir el examen
+
+20
+00:01:17,421 --> 00:01:19,479
+el día y la hora de su sesión.
+
+21
+00:01:22,096 --> 00:01:24,895
+Con Datos puede ver o corregir la información.
+
+22
+00:01:25,816 --> 00:01:29,260
+Use Deshabilitar o Quitar solo para corregir errores.
+
+23
+00:01:31,284 --> 00:01:32,104
+Recuerde:
+
+24
+00:01:32,154 --> 00:01:34,529
+solo verá a los inscritos de su departamento,
+
+25
+00:01:34,579 --> 00:01:37,574
+y cada policía debe estar en la sesión de su grado.
+
+26
+00:01:38,384 --> 00:01:40,504
+El usuario del policía es su carnet,
+
+27
+00:01:40,554 --> 00:01:42,753
+y su contraseña es su escalafón.
+
+28
+00:01:43,588 --> 00:01:47,020
+Si la pantalla no se actualiza, recargue la página.
+
+29
+00:01:49,232 --> 00:01:52,804
+Habilitaciones hasta antes del examen del 4 de enero.
+
+30
+00:01:53,110 --> 00:01:55,578
+MINERVA, Policía Boliviana.
