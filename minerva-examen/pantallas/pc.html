@@ -20,7 +20,7 @@
   .portal { position: absolute; inset: 0; background: radial-gradient(900px 600px at 50% 20%, #56632a 0%, #2f3d17 60%, #1b220b 100%); color: #fff; text-align: center; padding-top: 70px; }
   .portal .em { height: 110px; } .portal .wd { height: 40px; display: block; margin: 14px auto 0; }
   .portal p { margin-top: 12px; font-size: 18px; color: #dfe5c9; } .portal h2 { margin-top: 30px; font-size: 24px; }
-  .pcs { margin: 26px auto 0; width: 1320px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; text-align: left; }
+  .pcs { margin: 26px auto 0; width: 1050px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; text-align: left; }
   .pc { padding: 26px 24px; border-radius: 20px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.2); min-height: 250px; }
   .pc .i { width: 62px; height: 62px; border-radius: 16px; background: rgba(255,255,255,.14); display: flex; align-items: center; justify-content: center; }
   .pc .i .ic { width: 32px; height: 32px; } .pc h3 { margin-top: 18px; font-size: 23px; } .pc p { margin-top: 6px; font-size: 15px; color: #d6dcc0; }
@@ -153,8 +153,7 @@ function portal() {
     <h2>Selecciona tu tipo de acceso</h2><div class="pcs">
     ${c('admin', 'Administrador', 'Personal del sistema', 'Usuario y contraseña', 'shield')}
     ${c('policia', 'Policía', 'Policías que rinden su evaluación', 'Carnet y escalafón policial', 'user')}
-    ${c('prereg', 'Prerregistro', 'Policías que se preparan para el examen', 'Carnet y escalafón policial', 'doc')}
-    ${c('postulante', 'Postulante', 'Aspirantes de primer ingreso', 'Carnet y fecha de nacimiento', 'userplus')}</div></div>`;
+    ${c('prereg', 'Prerregistro', 'Policías que se preparan para el examen', 'Carnet y escalafón policial', 'doc')}</div></div>`;
 }
 function login() {
   return `<div class="login"><div class="l"><img class="em" src="minerva_emblem.png"><img class="wd" src="minerva_word.png"><p>Acceso Policía</p></div>

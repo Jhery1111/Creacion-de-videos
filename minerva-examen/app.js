@@ -375,7 +375,7 @@
     k.note('m', 'No use la tarjeta «Administrador».', S(3, 0), null, { kind: 'stop', small: 'Advertencia', y: 220 });
     k.note('m', 'Use la tarjeta «Prerregistro» solo si todavía no se prerregistró.', S(3, 1), null, { kind: 'warn', y: 380 });
     k.show('m', 0).show('d', tPC);
-    d.shot(DP).zoom(DP, ['admin', 'postulante'], 1.25, 0.01, 0.01);
+    d.shot(DP).zoom(DP, ['admin', 'prereg'], 1.25, 0.01, 0.01);
     d.hl(DP, 'policia', tPC + 0.6, T.dur, { pad: 4 }).arrow(DP, 'policia', tPC + 0.7, T.dur, { size: 44 });
     d.move(DP, 'prereg', tPC + 0.5, 0.4).tap(DP, 'policia', T.dur - 1.0, 0.8);
     k.lab('d', 'Haga clic en', bb('dark', 'user', 'Policía') + desc('«Carnet y escalafón policial»'), tPC + 0.5, null);
