@@ -1,4 +1,4 @@
-/* MINERVA · Como dar su examen (para policias). Horizontal 1920x1080, 12 escenas.
+/* MINERVA · Como dar su evaluación (para policias). Horizontal 1920x1080, 12 escenas.
  * En cada paso se ve primero el CELULAR y despues la COMPUTADORA, con el texto del boton
  * en letras grandes en el panel de la derecha y el numero de paso fijo arriba a la izquierda.
  * Motor compartido: ../tutorial/core.js. Las capturas son pantallas de referencia
@@ -325,8 +325,8 @@
     });
   }
 
-  const STEPS = ['ABRIR LA PÁGINA', 'INGRESAR', 'SU PERFIL EN EL CELULAR', 'SU PERFIL EN LA COMPUTADORA', 'ANTES DEL DÍA DEL EXAMEN',
-    'LA SALA DE ESPERA (LOBBY)', 'ACEPTAR Y COMENZAR', 'RESPONDER LAS PREGUNTAS', 'ENVIAR EL EXAMEN', 'DESPUÉS DE ENVIAR'];
+  const STEPS = ['ABRIR LA PÁGINA', 'INGRESAR', 'SU PERFIL EN EL CELULAR', 'SU PERFIL EN LA COMPUTADORA', 'ANTES DEL DÍA DE LA EVALUACIÓN',
+    'LA SALA DE ESPERA (LOBBY)', 'ACEPTAR Y COMENZAR', 'RESPONDER LAS PREGUNTAS', 'ENVIAR LA EVALUACIÓN', 'DESPUÉS DE ENVIAR'];
   const NST = STEPS.length;
   const EMB = 'pantallas/minerva_emblem.png', WORD = 'pantallas/minerva_word.png', PB = '../tutorial/assets/logo200_white.png';
 
@@ -342,10 +342,10 @@
     const pb = el('logo-em', `<img src="${PB}">`, root); place(pb, 300, 120, 230);
     const em = el('logo-em', `<img src="${EMB}">`, root); place(em, W / 2 - 95, 90, 190);
     const wd = el('logo-em', `<img src="${WORD}">`, root); place(wd, W / 2 - 160, 322, 320);
-    const tt = el('title-x', `<div class="a">Cómo dar su examen en MINERVA</div><div class="b">PASO A PASO · EN EL CELULAR Y EN LA COMPUTADORA</div>`, root);
+    const tt = el('title-x', `<div class="a">Cómo dar su evaluación en MINERVA</div><div class="b">PASO A PASO · EN EL CELULAR Y EN LA COMPUTADORA</div>`, root);
     place(tt, 0, 410);
     const NEED = [['id', 'Carnet de identidad', 'Su número de carnet'], ['shield', 'Escalafón', 'Ejemplo: 5801-OF'],
-      ['phone', 'Celular o computadora', 'Con internet'], ['battery', 'Batería cargada', 'Durante todo el examen']];
+      ['phone', 'Celular o computadora', 'Con internet'], ['battery', 'Batería cargada', 'Durante toda la evaluación']];
     const cards = NEED.map(([ic, b, s], i) => { const n = el('need', `<div class="ic">${IC[ic]}</div><b>${b}</b><span>${s}</span>`, root); place(n, 210 + i * 385, 640, 345); return n; });
     const at = [S(1, 0) + 0.2, S(1, 0) + 1.6, S(1, 1), S(1, 2)];
     at.forEach((x) => ev(ctx, x, 'pop'));
@@ -442,11 +442,11 @@
       <div style="display:flex;gap:14px;flex-wrap:wrap">${bb('green', 'refresh', 'Actualizar')}${bb('red', 'out', 'Salir')}</div>`, 0.4, S(1, 0) - 0.2, { icon: IC.info });
     // la barra de abajo, boton por boton
     m.zoom(TO, 'barra', 1.0, S(1, 0) + 0.3, 0.8).hl(TO, 'barra', S(1, 0) + 0.4, S(2, 0) - 0.1, { pad: 1 });
-    const BAR = [['b-todas', 'Todas', 'list', 'Muestra todos sus exámenes juntos. Así se abre siempre.'],
-      ['b-insc', 'Inscripción', 'edit', 'Su examen mientras la habilitación está abierta.'],
-      ['b-prox', 'Próximas', 'clock', 'Su examen ya está programado. Muestra cuánto falta.'],
-      ['b-disp', 'Disponibles', 'play', 'El examen ya empezó: puede rendirlo AHORA.'],
-      ['b-calif', 'Calificación', 'hour', 'Ya lo envió y se está calificando.'],
+    const BAR = [['b-todas', 'Todas', 'list', 'Muestra todas sus evaluaciones juntas. Así se abre siempre.'],
+      ['b-insc', 'Inscripción', 'edit', 'Su evaluación mientras la habilitación está abierta.'],
+      ['b-prox', 'Próximas', 'clock', 'Su evaluación ya está programada. Muestra cuánto falta.'],
+      ['b-disp', 'Disponibles', 'play', 'La evaluación ya empezó: puede rendirla AHORA.'],
+      ['b-calif', 'Calificación', 'hour', 'Ya la envió y se está calificando.'],
       ['b-res', 'Resultados', 'star', 'Aquí verá su resultado.']];
     BAR.forEach(([key, name, ic, txt], i) => {
       const a = S(2 + i, 0) - 0.15, out = S(3 + i, 0) - 0.15;
@@ -455,8 +455,8 @@
     });
     // numero rojo
     m.zoom(TO, ['b-todas', 'b-insc'], 1.7, S(8, 0), 0.5).hl(TO, 'n-todas', S(8, 1), S(9, 0), { pad: 2, cls: 'bad round' }).hl(TO, 'n-insc', S(8, 1) + 0.3, S(9, 0), { pad: 2, cls: 'bad round' });
-    k.note('m', 'Mire siempre la barra de abajo. El <b style="color:#c62828">número rojo</b> dice cuántos exámenes hay en cada botón.', S(8, 0), S(9, 0) - 0.1, { kind: 'info', y: 220 });
-    // el examen pasa solo de un boton a otro
+    k.note('m', 'Mire siempre la barra de abajo. El <b style="color:#c62828">número rojo</b> dice cuántas evaluaciones hay en cada botón.', S(8, 0), S(9, 0) - 0.1, { kind: 'info', y: 220 });
+    // la evaluación pasa sola de un boton a otro
     m.zoom(TO, ['tarjeta', 'barra'], 1.0, S(9, 0) - 0.2, 0.7);
     m.hl(IN, 'b-insc', tIn, tPr, { pad: 0 }).hl(PR, 'b-prox', tPr + 0.1, tDi, { pad: 0 }).hl(DI, 'b-disp', tDi + 0.1, tBack, { pad: 0 });
     const flow = el('lab', `<div class="cap">${IC.refresh}Pasa solo</div><div class="flow"><span class="c">Inscripción</span>${IC.arrowR}<span class="c">Próximas</span>${IC.arrowR}<span class="c">Disponibles</span></div>`, root);
@@ -467,9 +467,9 @@
       pop(flow, t, S(9, 0), S(10, 0) - 0.2);
       [tIn, tPr, tDi].forEach((x, i) => fc[i].classList.toggle('on', t >= x && t < [tPr, tDi, Infinity][i]));
     });
-    // si no ve su examen
+    // si no ve su evaluación
     m.zoom(TO, 'actualizar', 1.0, tBack + 0.1, 0.5).hl(TO, 'b-todas', S(10, 0), S(11, 0) - 0.2, { pad: 0 }).hl(TO, 'actualizar', S(10, 1), S(11, 0) - 0.2, { pad: 3 });
-    k.lab('m', 'Si no ve su examen', `<div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center">${bb('wh', 'list', '«Todas»')}<span style="font:800 30px Inter;color:#6b7160">o</span>${bb('green', 'refresh', 'Actualizar')}</div>`, S(10, 0), S(11, 0) - 0.2);
+    k.lab('m', 'Si no ve su evaluación', `<div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center">${bb('wh', 'list', '«Todas»')}<span style="font:800 30px Inter;color:#6b7160">o</span>${bb('green', 'refresh', 'Actualizar')}</div>`, S(10, 0), S(11, 0) - 0.2);
     // tarjeta larga: deslizar
     m.swipe(PR, 585, 1900, 1300, tScr - 0.1, 0.9).hl(PS, 'lobby', tScr + 1.0, T.dur, { pad: 3 });
     k.note('m', 'Si la tarjeta es larga, deslice hacia arriba para ver los botones de abajo.', S(11, 0), null, { kind: 'info', icon: IC.up, y: 220 });
@@ -498,21 +498,21 @@
     // se abre en En Inscripcion
     d.zoom(IV, ['menu', 'vacio'], 1.1, S(1, 0) - 0.2, 0.7).hl(IV, 'm-insc', S(1, 0), S(2, 0), { pad: 1 });
     k.lab('d', 'Se abre en', bb('wh', 'edit', '«En Inscripción»'), S(1, 0), S(2, 0) - 0.1, { icon: IC.info });
-    // no aparece solo en el centro
+    // no aparece sola en el centro
     d.bad(IV, 'vacio', S(2, 0), S(3, 0), { pad: 6 }).arrow(IV, 'm-pend', S(2, 2), tPe + 0.2, { dir: 'left', size: 50 });
-    k.note('d', 'Su examen <b>NO aparece solo</b> en el centro: haga clic en el menú de la izquierda.', S(2, 0), S(3, 0) - 0.1, { kind: 'stop', small: 'Importante', y: 215 });
+    k.note('d', 'Su evaluación <b>NO aparece sola</b> en el centro: haga clic en el menú de la izquierda.', S(2, 0), S(3, 0) - 0.1, { kind: 'stop', small: 'Importante', y: 215 });
     d.hl(IV, 'm-pend', S(3, 0), tPe + 0.3, { pad: 1 }).tap(IV, 'm-pend', tPe, 0.8);
-    k.lab('d', 'Antes del examen', bb('org', 'clock', '«Pendientes»'), S(3, 0), S(4, 0) - 0.1);
+    k.lab('d', 'Antes de la evaluación', bb('org', 'clock', '«Pendientes»'), S(3, 0), S(4, 0) - 0.1);
     d.hl(PE, 'tarjeta', tPe + 0.5, S(4, 0), { pad: 4 });
     d.hl(PE, 'm-ya', S(4, 0), tYa + 0.3, { pad: 1 }).tap(PE, 'm-ya', tYa, 0.8);
     k.lab('d', 'Cuando empiece', bb('ok', 'play', '«Ya Disponibles»'), S(4, 0), S(5, 0) - 0.1);
     d.hl(YA, 'n-ya', S(5, 0), T.dur, { pad: 4, cls: 'round' }).hl(YA, 'tarjeta', tYa + 0.6, S(5, 0), { pad: 4 });
-    k.note('d', 'El <b>número de color</b> al lado de cada opción le dice dónde está su examen.', S(5, 0), null, { kind: 'ok', y: 215 });
+    k.note('d', 'El <b>número de color</b> al lado de cada opción le dice dónde está su evaluación.', S(5, 0), null, { kind: 'ok', y: 215 });
     k.note('d', 'En una laptop pequeña o en una tablet, la pantalla se ve como en el celular, con la barra de botones abajo.', S(5, 0) + 4.2, null, { kind: 'info', icon: IC.phone, small: 'Nota', y: 470 });
     return k.done();
   });
 
-  // ===== 5: ANTES DEL DIA DEL EXAMEN =====
+  // ===== 5: ANTES DEL DIA DE LA EVALUACIÓN =====
   scene(5, function (root, T, ctx) {
     const k = kit(root, ctx), S = T.S, m = k.m, d = k.d;
     const IN = 'm-insc', PR = 'm-prox', PE = 'd-pend';
@@ -542,7 +542,7 @@
     m.zoom(PR, 'lobby', 1.06, 0.01, 0.01).hl(PR, 'lobby', S(0, 0) + 0.6, tTap + 0.3, { pad: 3 }).arrow(PR, 'lobby', S(0, 0) + 0.8, tTap + 0.2, { size: 40 }).tap(PR, 'lobby', tTap, 0.7);
     k.lab('m', 'Toque', bb('org', 'door', 'Entrar al Lobby') + desc('Unos minutos antes de su hora.'), S(0, 0), S(1, 0) - 0.1);
     m.home(tTap + 0.5, 0.6).hl(LO, 'lobbyInfo', S(1, 0), S(2, 0), { pad: 3 });
-    k.lab('m', 'Sala de espera', desc('Nombre del examen, duración, intentos y estado de la inscripción.'), S(1, 0), S(2, 0) - 0.1, { icon: IC.door });
+    k.lab('m', 'Sala de espera', desc('Nombre de la evaluación, duración, intentos y estado de la inscripción.'), S(1, 0), S(2, 0) - 0.1, { icon: IC.door });
     m.zoom(LO, 'lobbyInfo', 1.12, S(2, 0) - 0.2, 0.6).hl(LO, 'estado', S(2, 0), S(3, 0), { pad: 4, cls: 'ok' });
     k.lab('m', 'Revise que diga', bb('stamp', 'check', 'HABILITADO'), S(2, 0), S(3, 0) - 0.1, { icon: IC.check });
     k.note('m', 'Si dice «PENDIENTE», acuda al habilitador.', S(2, 1), S(3, 0) - 0.1, { kind: 'warn', y: 440 });
@@ -550,8 +550,8 @@
     k.lab('m', 'Espere aquí', bb('gray', 'clock', 'Esperando Hora de Inicio') + desc('«Tiempo para inicio»: días, horas, minutos y segundos.'), S(3, 0), tVi - 0.1, { icon: IC.clock });
     k.note('m', 'No cierre la página.', S(3, 2), tVi - 0.1, { kind: 'stop', y: 520 });
     m.zoom(VI, ['toast', 'entrar'], 1.15, tVi + 0.1, 0.6).hl(VI, 'envivo', S(4, 0) + 1.8, tPC + 0.4, { pad: 3, cls: 'ok' }).hl(VI, 'entrar', S(4, 1), tPC + 0.4, { pad: 3 });
-    k.lab('m', 'Si ya empezó: en «Todas»', bb('live', '', '● EN VIVO — puede rendir ahora') + '<br>' + bb('ok', 'play', 'Entrar al Examen'), S(4, 0), null, { icon: IC.list });
-    k.note('m', 'Puede salir el aviso «¡Examen Disponible!» por unos segundos.', S(4, 0) + 1.0, null, { kind: 'ok', y: 560 });
+    k.lab('m', 'Si ya empezó: en «Todas»', bb('live', '', '● EN VIVO — puede rendir ahora') + '<br>' + bb('ok', 'play', 'Entrar a la Evaluación'), S(4, 0), null, { icon: IC.list });
+    k.note('m', 'Puede salir el aviso «¡Evaluación Disponible!» por unos segundos.', S(4, 0) + 1.0, null, { kind: 'ok', y: 560 });
     k.show('m', 0).show('d', tPC);
     d.shot(YA).zoom(YA, ['menu', 'tarjeta'], 1.15, 0.01, 0.01).hl(YA, 'm-ya', tPC + 0.4, T.dur, { pad: 1 }).hl(YA, 'entrar', tPC + 0.9, T.dur, { pad: 3 });
     k.lab('d', 'En la computadora', bb('ok', 'play', '«Ya Disponibles»'), tPC + 0.3, null);
@@ -565,7 +565,7 @@
     const tScr = S(1, 1) + 0.2, tChk = S(2, 0) + 1.1, tIni = S(3, 0) + 1.4, tPC = S(4, 0) - 0.3, tDc = S(4, 0) + 1.2, tDi = S(4, 0) + 2.4, tTu = S(5, 0) - 0.3;
     m.shot(DI).shot(TE, tScr, 1.0, { scroll: { dy: 990, y0: 174 } }).shot(CH, tChk + 0.1, 0.05).shot(LI, tIni + 0.25, 0.1).shot(TU, tTu, 0.35);
     m.hl(DI, 'hero', S(0, 0) + 0.4, S(1, 0), { pad: 3, cls: 'ok' });
-    k.lab('m', 'Verá', bb('ok', 'check', '¡Examen Disponible!') + desc('«¡Puedes iniciar tu examen ahora!»'), S(0, 0), S(1, 0) - 0.1, { icon: IC.info });
+    k.lab('m', 'Verá', bb('ok', 'check', '¡Evaluación Disponible!') + desc('«¡Puedes iniciar tu evaluación ahora!»'), S(0, 0), S(1, 0) - 0.1, { icon: IC.info });
     m.swipe(DI, 585, 2100, 1200, tScr, 1.0);
     k.note('m', 'Los términos y el botón están más abajo: deslice hacia arriba.', S(1, 0), S(2, 0) - 0.1, { kind: 'info', icon: IC.up, y: 220 });
     m.hl(TE, 'terminos', tScr + 1.1, S(2, 0), { pad: 3 });
@@ -573,11 +573,11 @@
     k.lab('m', 'Marque la casilla', `<div class="bb wh sm" style="display:flex;gap:14px;align-items:center"><span style="width:44px;height:44px;border-radius:10px;background:#2e7d32;color:#fff;display:flex;align-items:center;justify-content:center;flex:none">${IC.tick}</span>He leído completamente y acepto los Términos y Condiciones</div>`
       + desc('Si no la marca, el botón no funciona.'), S(2, 0), S(3, 0) - 0.1, { icon: IC.check });
     m.zoom(CH, ['casilla', 'iniciar'], 1.15, S(3, 0) - 0.2, 0.6).hl(CH, 'iniciar', S(3, 0), tIni + 0.2, { pad: 3 }).tap(CH, 'iniciar', tIni, 0.6);
-    k.lab('m', 'Después toque', bb('ok', 'play', 'Iniciar Examen') + `<div class="lib" style="margin-top:14px">${bb('ok', 'play', 'Liberando Preguntas...')}</div>`, S(3, 0), tPC);
+    k.lab('m', 'Después toque', bb('ok', 'play', 'Iniciar Evaluación') + `<div class="lib" style="margin-top:14px">${bb('ok', 'play', 'Liberando Preguntas...')}</div>`, S(3, 0), tPC);
     k.show('m', 0).show('d', tPC);
     d.shot(DD).shot(DC, tDc + 0.1, 0.05).shot(DL, tDi + 0.2, 0.1);
     d.zoom(DD, ['hero', 'terminos'], 1.1, 0.01, 0.01).hl(DD, 'terminos', tPC + 0.4, tDc, { pad: 4 }).tap(DD, 'caja', tDc, 0.7).tap(DC, 'iniciar', tDi, 0.6);
-    k.lab('d', 'Caja a la derecha', desc('Marque la casilla y haga clic en:') + bb('ok', 'play', 'Iniciar Examen'), tPC + 0.3, tTu - 0.1, { icon: IC.check });
+    k.lab('d', 'Caja a la derecha', desc('Marque la casilla y haga clic en:') + bb('ok', 'play', 'Iniciar Evaluación'), tPC + 0.3, tTu - 0.1, { icon: IC.check });
     k.show('m', tTu);
     m.zoom(TU, ['turno', 'iniciar'], 1.12, tTu + 0.1, 0.01).hl(TU, 'turno', tTu + 0.4, T.dur, { pad: 3 });
     k.note('m', 'Si aparece «Su turno de ingreso se habilita en … s», espere esos segundos sin salir.', S(5, 0), null, { kind: 'warn', icon: IC.clock, y: 220 });
@@ -630,7 +630,7 @@
     const tFa = S(1, 0) - 0.4, tLs = S(3, 0) - 0.3, tSend = S(5, 0) + 2.3, tEn = S(6, 1) - 0.4, tPC = S(6, 2) - 0.2, tEr = S(7, 0) - 0.3, tAg = S(7, 1) - 0.3;
     m.shot(UL).shot(FA, tFa + 0.3, 0.3).shot(LS, tLs, 0.35).shot(EV, tSend + 0.3, 0.3).shot(EN, tEn, 0.4).shot(ER, tEr, 0.35).shot(AG, tAg, 0.35);
     m.zoom(UL, 'xnav', 1.25, 0.01, 0.01).hl(UL, 'xenvex', S(0, 0) + 0.3, S(0, 1), { pad: 3 }).arrow(UL, 'xenvex', S(0, 0) + 0.5, S(0, 1), { size: 34 });
-    k.lab('m', 'En la última pregunta', bb('ok', 'send', 'Enviar examen'), S(0, 0), S(1, 0) - 0.1);
+    k.lab('m', 'En la última pregunta', bb('ok', 'send', 'Enviar evaluación'), S(0, 0), S(1, 0) - 0.1);
     m.zoom(UL, 'xenviar', 1.7, S(0, 1) - 0.2, 0.6).hl(UL, 'xenviar', S(0, 1) + 0.2, tFa + 0.3, { pad: 3 }).tap(UL, 'xenviar', tFa, 0.6);
     k.lab('m', 'O arriba', bb('green', 'send', 'Enviar'), S(0, 1), tFa + 0.2, { y: 420 });
     m.home(tFa + 0.4, 0.6).hl(FA, 'noenviada', S(1, 1), S(2, 0), { pad: 3 });
@@ -640,19 +640,19 @@
     m.zoom(LS, 'modal', 1.1, tLs + 0.1, 0.6).hl(LS, 'listo', S(3, 0) + 0.3, S(4, 0), { pad: 3, cls: 'ok' });
     k.lab('m', 'Si respondió todo', bb('wh', 'check', '¡Todo listo! Falta enviar'), S(3, 0), tSend + 0.6, { icon: IC.check });
     m.zoom(LS, 'enviarEx', 1.3, S(4, 0) - 0.1, 0.6).hl(LS, 'enviarEx', S(4, 0) + 0.2, tSend + 0.3, { pad: 3 }).arrow(LS, 'enviarEx', S(4, 0) + 0.3, tSend + 0.2, { size: 30 }).tap(LS, 'enviarEx', tSend, 0.7);
-    k.lab('m', 'Para terminar de verdad', bb('ok', '', '✓ Enviar Examen'), S(4, 0), tSend + 0.6, { y: 420 });
-    k.note('m', 'Si cierra esta ventana, su examen <b>NO</b> se envía.', S(5, 0), tSend + 0.6, { kind: 'stop', small: 'Importante', y: 640 });
+    k.lab('m', 'Para terminar de verdad', bb('ok', '', '✓ Enviar Evaluación'), S(4, 0), tSend + 0.6, { y: 420 });
+    k.note('m', 'Si cierra esta ventana, su evaluación <b>NO</b> se envía.', S(5, 0), tSend + 0.6, { kind: 'stop', small: 'Importante', y: 640 });
     m.home(tSend + 0.4, 0.5).hl(EV, 'progreso', tSend + 0.6, tEn, { pad: 4 });
-    k.lab('m', 'Espere', desc('«Enviando tu examen» · «Progreso del envío»'), S(6, 0), tEn, { icon: IC.clock });
+    k.lab('m', 'Espere', desc('«Enviando tu evaluación» · «Progreso del envío»'), S(6, 0), tEn, { icon: IC.clock });
     m.hl(EN, 'exito', tEn + 0.4, tPC + 0.5, { pad: 4, cls: 'ok' });
-    k.lab('m', 'Al final', bb('ok', 'check', '¡Examen Enviado Exitosamente!'), tEn, tEr - 0.1, { icon: IC.check });
+    k.lab('m', 'Al final', bb('ok', 'check', '¡Evaluación Enviada Exitosamente!'), tEn, tEr - 0.1, { icon: IC.check });
     k.show('m', 0).show('d', tPC).show('m', tEr);
     d.shot(DE).hl(DE, 'volver', tPC + 0.4, tEr, { pad: 4 }).tap(DE, 'volver', tEr - 0.5, 0.6);
     k.lab('d', 'Después', bb('', 'left', 'Volver al Perfil'), tPC + 0.3, null);
     m.hl(ER, 'reintentar', tEr + 0.5, tAg, { pad: 3 });
     k.lab('m', 'Si sale «Error en el envío»', bb('red', 'refresh', 'Reintentar Envío') + desc('No cierre la página. Avise al encargado de la sala.'), tEr + 0.2, tAg - 0.1, { icon: IC.alert });
     m.hl(AG, 'agotado', tAg + 0.4, T.dur, { pad: 4 });
-    k.note('m', '«Tiempo Agotado»: el examen se envía solo con lo que respondió.', tAg + 0.2, null, { kind: 'warn', icon: IC.clock, y: 220 });
+    k.note('m', '«Tiempo Agotado»: la evaluación se envía sola con lo que respondió.', tAg + 0.2, null, { kind: 'warn', icon: IC.clock, y: 220 });
     return k.done();
   });
 
@@ -662,7 +662,7 @@
     const EA = 'm-enviada', DC = 'd-calif';
     const tPC = S(1, 2) - 0.2, tM2 = S(2, 0) - 0.2, tPC2 = S(2, 1) - 0.2;
     m.shot(EA).zoom(EA, 'tarjeta', 1.12, 0.01, 0.01).hl(EA, 'enviada', S(0, 0) + 0.2, S(1, 0), { pad: 3, cls: 'ok' }).hl(EA, 'bloq', S(0, 0) + 1.0, S(1, 0), { pad: 3 });
-    k.lab('m', 'Listo', `<div style="display:flex;gap:12px;flex-wrap:wrap">${bb('stamp sm', 'tick', '✓ EVALUACIÓN ENVIADA')}${bb('blue sm', '', 'YA ENVIASTE')}</div>` + bb('gray sm', 'lock', 'Examen enviado'), S(0, 0), S(1, 0) - 0.1, { icon: IC.check });
+    k.lab('m', 'Listo', `<div style="display:flex;gap:12px;flex-wrap:wrap">${bb('stamp sm', 'tick', '✓ EVALUACIÓN ENVIADA')}${bb('blue sm', '', 'YA ENVIASTE')}</div>` + bb('gray sm', 'lock', 'Evaluación enviada'), S(0, 0), S(1, 0) - 0.1, { icon: IC.check });
     m.zoom(EA, ['b-calif', 'b-res'], 1.7, S(1, 0) - 0.2, 0.6).hl(EA, 'b-calif', S(1, 0), tPC + 0.3, { pad: 0 }).hl(EA, 'b-res', S(1, 1), tPC + 0.3, { pad: 0 });
     k.lab('m', 'Más adelante', `<div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center">${bb('wh', 'hour', '«Calificación»')}<span class="ar">${IC.arrowR}</span>${bb('wh', 'star', '«Resultados»')}</div>`, S(1, 0), tM2, { icon: IC.info });
     k.show('m', 0).show('d', tPC).show('m', tM2).show('d', tPC2);
@@ -682,12 +682,12 @@
     place(card, 210, 60, 1500);
     const ITEMS = ['<q>minerva.policia.bo</q> → tarjeta <q>Policía</q>.', 'Carnet + escalafón → <q>Ingresar al Sistema</q>.',
       'Mire la barra de abajo (celular) o el menú de la izquierda (computadora).', '<q>Próximas</q>/<q>Pendientes</q> → <q>Entrar al Lobby</q> y espere.',
-      'Marque la casilla → <q>Iniciar Examen</q>.', 'Responda con las flechas o con el mapa de preguntas.',
-      '<q>Enviar</q> → <q>✓ Enviar Examen</q> → <q>¡Examen Enviado Exitosamente!</q>'];
+      'Marque la casilla → <q>Iniciar Evaluación</q>.', 'Responda con las flechas o con el mapa de preguntas.',
+      '<q>Enviar</q> → <q>✓ Enviar Evaluación</q> → <q>¡Evaluación Enviada Exitosamente!</q>'];
     const rows = ITEMS.map((x, i) => el('srow', `<div class="ic">${i + 1}</div><div>${x}</div>`, card));
     const at = ITEMS.map((_, i) => S(0, 0) + 0.6 + i * 1.05);
     at.forEach((x) => ev(ctx, x, 'pop'));
-    const bye = el('bye', '<div class="a">Si tiene dudas, pida ayuda al encargado de la sala.</div><div class="b">¡Éxitos en su examen!</div>', root);
+    const bye = el('bye', '<div class="a">Si tiene dudas, pida ayuda al encargado de la sala.</div><div class="b">¡Éxitos en su evaluación!</div>', root);
     place(bye, 0, 300);
     ev(ctx, S(2, 0), 'chime');
     return function (t) {

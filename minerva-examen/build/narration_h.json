@@ -2,7 +2,7 @@
  "0": [
   {
    "file": "h00_u0.mp3",
-   "dur": 6.432,
+   "dur": 6.624,
    "segments": [
     {
      "text": "En este video aprenderá, paso a paso,",
@@ -15,9 +15,9 @@
      "end": 3.493
     },
     {
-     "text": "cómo encontrar su examen y cómo enviarlo.",
+     "text": "cómo encontrar su evaluación y cómo enviarla.",
      "start": 3.777,
-     "end": 5.618
+     "end": 5.811
     }
    ]
   },
@@ -244,65 +244,65 @@
   },
   {
    "file": "h03_u2.mp3",
-   "dur": 5.52,
+   "dur": 5.592,
    "segments": [
     {
-     "text": "«Todas»: muestra todos sus exámenes juntos.",
+     "text": "«Todas»: muestra todas sus evaluaciones juntas.",
      "start": 0.0,
-     "end": 2.755
+     "end": 2.834
     },
     {
      "text": "Así se abre siempre.",
-     "start": 3.545,
-     "end": 4.716
+     "start": 3.625,
+     "end": 4.795
     }
    ]
   },
   {
    "file": "h03_u3.mp3",
-   "dur": 4.248,
+   "dur": 4.488,
    "segments": [
     {
-     "text": "«Inscripción»: su examen",
+     "text": "«Inscripción»: su evaluación",
      "start": 0.0,
-     "end": 1.527
+     "end": 1.766
     },
     {
      "text": "mientras la habilitación está abierta.",
-     "start": 1.539,
-     "end": 3.436
+     "start": 1.777,
+     "end": 3.675
     }
    ]
   },
   {
    "file": "h03_u4.mp3",
-   "dur": 5.928,
+   "dur": 6.096,
    "segments": [
     {
-     "text": "«Próximas»: su examen ya está programado.",
+     "text": "«Próximas»: su evaluación ya está programada.",
      "start": 0.0,
-     "end": 2.55
+     "end": 2.732
     },
     {
      "text": "Muestra cuánto falta para que empiece.",
-     "start": 3.33,
-     "end": 5.114
+     "start": 3.511,
+     "end": 5.295
     }
    ]
   },
   {
    "file": "h03_u5.mp3",
-   "dur": 4.44,
+   "dur": 4.608,
    "segments": [
     {
-     "text": "«Disponibles»: el examen ya empezó",
+     "text": "«Disponibles»: la evaluación ya empezó",
      "start": 0.0,
-     "end": 2.107
+     "end": 2.186
     },
     {
-     "text": "y usted puede rendirlo AHORA.",
-     "start": 2.118,
-     "end": 3.652
+     "text": "y usted puede rendirla AHORA.",
+     "start": 2.198,
+     "end": 3.8
     }
    ]
   },
@@ -311,7 +311,7 @@
    "dur": 3.648,
    "segments": [
     {
-     "text": "«Calificación»: ya lo envió y se está calificando.",
+     "text": "«Calificación»: ya la envió y se está calificando.",
      "start": 0.0,
      "end": 2.845
     }
@@ -330,7 +330,7 @@
   },
   {
    "file": "h03_u8.mp3",
-   "dur": 6.408,
+   "dur": 6.48,
    "segments": [
     {
      "text": "Mire siempre la barra de abajo.",
@@ -340,54 +340,54 @@
     {
      "text": "El número rojo en cada botón",
      "start": 2.409,
-     "end": 3.818
+     "end": 3.83
     },
     {
-     "text": "indica cuántos exámenes hay ahí.",
-     "start": 3.83,
-     "end": 5.591
+     "text": "indica cuántas evaluaciones hay ahí.",
+     "start": 3.841,
+     "end": 5.67
     }
    ]
   },
   {
    "file": "h03_u9.mp3",
-   "dur": 7.464,
+   "dur": 7.536,
    "segments": [
     {
-     "text": "Cuando su examen cambia de estado,",
+     "text": "Cuando su evaluación cambia de estado,",
      "start": 0.0,
-     "end": 1.505
+     "end": 1.618
     },
     {
-     "text": "pasa solo de un botón a otro:",
-     "start": 1.789,
-     "end": 3.277
+     "text": "pasa sola de un botón a otro:",
+     "start": 1.902,
+     "end": 3.38
     },
     {
      "text": "de «Inscripción» a «Próximas»,",
-     "start": 3.561,
-     "end": 4.868
+     "start": 3.675,
+     "end": 4.959
     },
     {
      "text": "y de «Próximas» a «Disponibles».",
-     "start": 5.095,
-     "end": 6.652
+     "start": 5.186,
+     "end": 6.732
     }
    ]
   },
   {
    "file": "h03_u10.mp3",
-   "dur": 4.536,
+   "dur": 4.704,
    "segments": [
     {
-     "text": "Si no ve su examen, toque «Todas»",
+     "text": "Si no ve su evaluación, toque «Todas»",
      "start": 0.0,
-     "end": 1.993
+     "end": 2.13
     },
     {
      "text": "o toque «Actualizar», arriba.",
-     "start": 2.164,
-     "end": 3.743
+     "start": 2.3,
+     "end": 3.902
     }
    ]
   },
@@ -438,50 +438,50 @@
   },
   {
    "file": "h04_u2.mp3",
-   "dur": 6.72,
+   "dur": 6.888,
    "segments": [
     {
-     "text": "Cuando su examen cambie de estado,",
+     "text": "Cuando su evaluación cambie de estado,",
      "start": 0.0,
-     "end": 1.47
+     "end": 1.584
     },
     {
-     "text": "NO aparece solo en la pantalla del centro:",
-     "start": 1.777,
-     "end": 3.584
+     "text": "NO aparece sola en la pantalla del centro:",
+     "start": 1.891,
+     "end": 3.72
     },
     {
      "text": "usted debe hacer clic en el menú de la izquierda.",
-     "start": 3.777,
-     "end": 5.925
+     "start": 3.914,
+     "end": 6.073
     }
    ]
   },
   {
    "file": "h04_u3.mp3",
-   "dur": 3.312,
+   "dur": 3.456,
    "segments": [
     {
-     "text": "Antes del examen haga clic en «Pendientes».",
+     "text": "Antes de la evaluación haga clic en «Pendientes».",
      "start": 0.0,
-     "end": 2.505
+     "end": 2.641
     }
    ]
   },
   {
    "file": "h04_u4.mp3",
-   "dur": 3.912,
+   "dur": 4.008,
    "segments": [
     {
-     "text": "Cuando el examen empiece, haga clic en «Ya Disponibles».",
+     "text": "Cuando la evaluación empiece, haga clic en «Ya Disponibles».",
      "start": 0.0,
-     "end": 3.118
+     "end": 3.209
     }
    ]
   },
   {
    "file": "h04_u5.mp3",
-   "dur": 4.728,
+   "dur": 4.848,
    "segments": [
     {
      "text": "Fíjese en el número de color al lado de cada opción:",
@@ -489,9 +489,9 @@
      "end": 2.584
     },
     {
-     "text": "ahí está su examen.",
-     "start": 2.811,
-     "end": 3.925
+     "text": "ahí está su evaluación.",
+     "start": 2.823,
+     "end": 4.05
     }
    ]
   }
@@ -526,22 +526,22 @@
   },
   {
    "file": "h05_u2.mp3",
-   "dur": 6.264,
+   "dur": 6.432,
    "segments": [
     {
      "text": "Cuando cierre la habilitación,",
      "start": 0.0,
-     "end": 1.38
+     "end": 1.391
     },
     {
-     "text": "su examen pasa al botón «Próximas»;",
-     "start": 1.686,
-     "end": 3.414
+     "text": "su evaluación pasa al botón «Próximas»;",
+     "start": 1.698,
+     "end": 3.55
     },
     {
      "text": "en la computadora, «Pendientes».",
-     "start": 3.698,
-     "end": 5.47
+     "start": 3.834,
+     "end": 5.63
     }
    ]
   },
@@ -565,17 +565,17 @@
  "6": [
   {
    "file": "h06_u0.mp3",
-   "dur": 4.728,
+   "dur": 4.92,
    "segments": [
     {
-     "text": "El día del examen, unos minutos antes de su hora,",
+     "text": "El día de la evaluación, unos minutos antes de su hora,",
      "start": 0.0,
-     "end": 2.584
+     "end": 2.766
     },
     {
      "text": "toque «Entrar al Lobby».",
-     "start": 2.891,
-     "end": 3.925
+     "start": 3.084,
+     "end": 4.118
     }
    ]
   },
@@ -629,17 +629,17 @@
   },
   {
    "file": "h06_u4.mp3",
-   "dur": 8.256,
+   "dur": 8.52,
    "segments": [
     {
-     "text": "Si el examen ya empezó, en el celular la tarjeta sale primero en «Todas»,",
+     "text": "Si la evaluación ya empezó, en el celular la tarjeta sale primero en «Todas»,",
      "start": 0.0,
-     "end": 3.959
+     "end": 4.061
     },
     {
-     "text": "con «EN VIVO» y el botón verde «Entrar al Examen».",
-     "start": 4.186,
-     "end": 7.448
+     "text": "con «EN VIVO» y el botón verde «Entrar a la Evaluación».",
+     "start": 4.289,
+     "end": 7.732
     }
    ]
   },
@@ -658,17 +658,17 @@
  "7": [
   {
    "file": "h07_u0.mp3",
-   "dur": 3.552,
+   "dur": 3.768,
    "segments": [
     {
      "text": "Cuando llegue la hora,",
      "start": 0.0,
-     "end": 1.016
+     "end": 1.05
     },
     {
-     "text": "verá «¡Examen Disponible!».",
-     "start": 1.232,
-     "end": 2.755
+     "text": "verá «¡Evaluación Disponible!».",
+     "start": 1.255,
+     "end": 2.959
     }
    ]
   },
@@ -711,12 +711,12 @@
   },
   {
    "file": "h07_u3.mp3",
-   "dur": 2.568,
+   "dur": 2.688,
    "segments": [
     {
-     "text": "Después toque «Iniciar Examen».",
+     "text": "Después toque «Iniciar Evaluación».",
      "start": 0.0,
-     "end": 1.777
+     "end": 1.891
     }
    ]
   },
@@ -855,17 +855,17 @@
  "9": [
   {
    "file": "h09_u0.mp3",
-   "dur": 7.272,
+   "dur": 7.344,
    "segments": [
     {
-     "text": "En la última pregunta, el botón dice «Enviar examen».",
+     "text": "En la última pregunta, el botón dice «Enviar evaluación».",
      "start": 0.0,
-     "end": 2.993
+     "end": 3.073
     },
     {
      "text": "También puede tocar el botón verde «Enviar» de arriba.",
-     "start": 3.784,
-     "end": 6.466
+     "start": 3.852,
+     "end": 6.534
     }
    ]
   },
@@ -919,34 +919,34 @@
   },
   {
    "file": "h09_u4.mp3",
-   "dur": 3.6,
+   "dur": 3.72,
    "segments": [
     {
      "text": "Para terminar de verdad,",
      "start": 0.0,
-     "end": 1.118
+     "end": 1.107
     },
     {
-     "text": "debe tocar «✓ Enviar Examen».",
-     "start": 1.436,
-     "end": 2.8
+     "text": "debe tocar «✓ Enviar Evaluación».",
+     "start": 1.425,
+     "end": 2.925
     }
    ]
   },
   {
    "file": "h09_u5.mp3",
-   "dur": 3.552,
+   "dur": 3.672,
    "segments": [
     {
-     "text": "Si cierra esta ventana, su examen NO se envía.",
+     "text": "Si cierra esta ventana, su evaluación NO se envía.",
      "start": 0.0,
-     "end": 2.755
+     "end": 2.868
     }
    ]
   },
   {
    "file": "h09_u6.mp3",
-   "dur": 7.128,
+   "dur": 7.32,
    "segments": [
     {
      "text": "Espere mientras se envía.",
@@ -954,20 +954,20 @@
      "end": 1.357
     },
     {
-     "text": "Al final verá «¡Examen Enviado Exitosamente!»",
+     "text": "Al final verá «¡Evaluación Enviada Exitosamente!»",
      "start": 2.136,
-     "end": 4.67
+     "end": 4.841
     },
     {
      "text": "y el botón «Volver al Perfil».",
-     "start": 4.966,
-     "end": 6.318
+     "start": 5.136,
+     "end": 6.511
     }
    ]
   },
   {
    "file": "h09_u7.mp3",
-   "dur": 7.248,
+   "dur": 7.344,
    "segments": [
     {
      "text": "Si sale «Error en el envío», toque «Reintentar Envío».",
@@ -975,9 +975,9 @@
      "end": 3.152
     },
     {
-     "text": "Si se acaba el tiempo, el examen se envía solo.",
+     "text": "Si se acaba el tiempo, la evaluación se envía sola.",
      "start": 3.932,
-     "end": 6.455
+     "end": 6.534
     }
    ]
   }
@@ -985,12 +985,12 @@
  "10": [
   {
    "file": "h10_u0.mp3",
-   "dur": 3.672,
+   "dur": 3.84,
    "segments": [
     {
-     "text": "Listo. Su examen quedó guardado.",
+     "text": "Listo. Su evaluación quedó guardada.",
      "start": 0.0,
-     "end": 2.852
+     "end": 3.034
     }
    ]
   },
@@ -1057,12 +1057,12 @@
   },
   {
    "file": "h11_u2.mp3",
-   "dur": 2.112,
+   "dur": 2.208,
    "segments": [
     {
-     "text": "¡Éxitos en su examen!",
+     "text": "¡Éxitos en su evaluación!",
      "start": 0.0,
-     "end": 1.3
+     "end": 1.402
     }
    ]
   }

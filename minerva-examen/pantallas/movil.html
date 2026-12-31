@@ -171,13 +171,13 @@ const T_PROX = () => `<div class="cardx" data-t="tarjeta"><h4>${D.examen}</h4><d
   <div class="cd" data-t="reloj"><div><b>02</b><span>DÍAS</span></div><div><b>05</b><span>HORAS</span></div><div><b>12</b><span>MINUTOS</span></div></div>
   <button class="btn org" data-t="lobby">${ic('door')}Entrar al Lobby</button></div>`;
 const T_VIVO = () => `<div class="cardx" data-t="tarjeta"><div class="live" data-t="envivo"><i></i>EN VIVO — puede rendir ahora</div><h4>${D.examen}</h4><div class="ses">${D.sesion} · ${D.dep}</div>${info()}
-  <button class="btn ok" data-t="entrar">${ic('play')}Entrar al Examen</button></div>`;
+  <button class="btn ok" data-t="entrar">${ic('play')}Entrar a la Evaluación</button></div>`;
 const T_ENV = () => `<div class="cardx" data-t="tarjeta"><h4>${D.examen}</h4><div class="ses">${D.sesion} · ${D.dep}</div>
   <div style="display:flex;gap:8px;flex-wrap:wrap"><div class="stamp" data-t="enviada">${ic('tick')}EVALUACIÓN ENVIADA</div><div class="stamp blue">YA ENVIASTE</div></div>${info()}
-  <button class="btn gray" data-t="bloq">${ic('lock')}Examen enviado</button></div>`;
+  <button class="btn gray" data-t="bloq">${ic('lock')}Evaluación enviada</button></div>`;
 function perfil(tab, card, n, sect, scroll, toast) {
   return chrome('minerva.policia.bo') + `<div class="page"><div class="inner" style="top:${-(scroll || 0)}px">${perfilTop()}<div class="sect">${sect}</div>${card}</div>
-    ${toast ? `<div class="toast" data-t="toast">${ic('check')}¡Examen Disponible!</div>` : ''}${barra(tab, n)}</div>`;
+    ${toast ? `<div class="toast" data-t="toast">${ic('check')}¡Evaluación Disponible!</div>` : ''}${barra(tab, n)}</div>`;
 }
 function portal() {
   const c = (t, nm, p, tag, i, cls) => `<div class="pc ${cls || ''}" data-t="${t}"><div class="i">${ic(i)}</div><div><h3>${nm}</h3><p>${p}</p><span class="tag">${tag}</span></div></div>`;
@@ -185,7 +185,7 @@ function portal() {
     <p>Sistema de Evaluación Psicológica — Policía Boliviana</p><h2>Selecciona tu tipo de acceso</h2></div><div class="pcs">
     ${c('admin', 'Administrador', 'Personal del sistema', 'Usuario y contraseña', 'shield')}
     ${c('policia', 'Policía', 'Policías que rinden su evaluación', 'Carnet y escalafón policial', 'user')}
-    ${c('prereg', 'Prerregistro', 'Policías que se preparan para el examen', 'Carnet y escalafón policial', 'doc')}</div></div></div>`;
+    ${c('prereg', 'Prerregistro', 'Policías que se preparan para la evaluación', 'Carnet y escalafón policial', 'doc')}</div></div></div>`;
 }
 function login(ci, esc, foc, teclado, err) {
   const v = (x, ph) => (x ? x : `<span class="ph">${ph}</span>`);
@@ -197,7 +197,7 @@ function login(ci, esc, foc, teclado, err) {
     <button class="btn" style="margin-top:46px" data-t="ingresar">${ic('in')}Ingresar al Sistema</button></div>${teclado ? kb() : ''}</div>`;
 }
 function lobby() {
-  return chrome('minerva.policia.bo') + `<div class="page"><div class="disp"><div class="hero" style="background:linear-gradient(150deg,#5a6e2c,#2f3d17)">${ic('door')}<h2>Lobby</h2><p>Sala de espera del examen</p></div>
+  return chrome('minerva.policia.bo') + `<div class="page"><div class="disp"><div class="hero" style="background:linear-gradient(150deg,#5a6e2c,#2f3d17)">${ic('door')}<h2>Lobby</h2><p>Sala de espera de la evaluación</p></div>
     <div class="cardx" style="margin:14px 0" data-t="lobbyInfo"><h4>${D.examen}</h4>
       <div class="rows"><div>${ic('hour')}Duración<b>${D.dur}</b></div><div>${ic('refresh')}Intentos<b>1</b></div><div>${ic('check')}Estado de la inscripción<b style="color:var(--ok)" data-t="estado">HABILITADO</b></div></div></div>
     <div class="cardx" style="margin:0" data-t="inicio"><h4 style="text-align:center">Tiempo para inicio</h4>
@@ -206,12 +206,12 @@ function lobby() {
 }
 function disponible(scroll, chk, lib, turno) {
   return chrome('minerva.policia.bo') + `<div class="page"><div class="inner disp" style="top:${-scroll}px">
-    <div class="hero" data-t="hero">${ic('check')}<h2>¡Examen Disponible!</h2><p>¡Puedes iniciar tu examen ahora!</p></div>
+    <div class="hero" data-t="hero">${ic('check')}<h2>¡Evaluación Disponible!</h2><p>¡Puedes iniciar tu evaluación ahora!</p></div>
     <div class="cardx" style="margin:14px 0"><h4>${D.examen}</h4>${info(`<div>${ic('list')}Preguntas<b>${D.preg}</b></div>`)}</div>
     <div class="terms" data-t="terminos"><h4>Términos y Condiciones de Uso durante la Evaluación</h4><ul>${TERMINOS.map((x) => `<li>${x}</li>`).join('')}</ul>
       <div class="chk" data-t="casilla"><div class="bx ${chk ? 'on' : ''}" data-t="caja">${chk ? ic('tick') : ''}</div>He leído completamente y acepto los Términos y Condiciones</div></div>
     ${turno ? `<div class="alert y" data-t="turno">${ic('clock')}<div><b>Su turno de ingreso se habilita en 12 s</b>Espere sin salir de esta página.</div></div>` : ''}
-    <button class="btn ${chk ? 'ok' : 'gray'}" style="margin-top:14px" data-t="iniciar">${ic('play')}${lib ? 'Liberando Preguntas...' : 'Iniciar Examen'}</button></div></div>`;
+    <button class="btn ${chk ? 'ok' : 'gray'}" style="margin-top:14px" data-t="iniciar">${ic('play')}${lib ? 'Liberando Preguntas...' : 'Iniciar Evaluación'}</button></div></div>`;
 }
 function examen(o) {
   o = o || {};
@@ -222,13 +222,13 @@ function examen(o) {
   const ops = OPCIONES.map((x, i) => `<div class="op ${resp === i ? 'on' : ''}" ${i === 1 ? 'data-t="op1"' : i === 0 ? 'data-t="op0"' : ''}><span class="o"></span>${x}</div>`).join('');
   const ult = n === D.preg;
   const nav = `<div class="nav" data-t="xnav"><div class="ar" data-t="xant">${ic('left')}</div><div class="num" data-t="xnum">${n} / ${D.preg}</div>
-    ${ult ? `<div class="env" data-t="xenvex">${ic('send')}Enviar examen</div>` : `<div class="ar" data-t="xsig">${ic('right')}</div>`}</div>`;
+    ${ult ? `<div class="env" data-t="xenvex">${ic('send')}Enviar evaluación</div>` : `<div class="ar" data-t="xsig">${ic('right')}</div>`}</div>`;
   const cells = Array.from({ length: 40 }, (_, i) => `<i class="${i < done ? 'v' : ''} ${i + 1 === n ? 'c' : ''}" ${i === 5 ? 'data-t="celda"' : ''}>${i + 1}</i>`).join('');
   const mapa = `<div class="mapa" data-t="mapa"><h4>${ic('grid')}Mapa de preguntas</h4><div class="mg">${cells}</div></div>`;
   const q = `<div class="q" data-t="pregunta"><div class="h">Pregunta ${n} de ${D.preg} <span class="tg ${resp != null ? 'r' : 'p'}" data-t="xtag">${resp != null ? 'Respondida' : 'Pendiente'}</span></div>
     <div class="tx">${PREGUNTA}</div><div class="ops" data-t="ops">${ops}</div></div>`;
   return chrome('minerva.policia.bo') + `<div class="page">${tx}<div class="inner" style="position:relative;top:${-(o.scroll || 0)}px">${q}${nav}${mapa}</div>
-    ${o.tapa ? `<div class="tapa" data-t="tapa">${ic('alert')}<h3>Las preguntas están ocultas</h3><p>Salió de la pantalla del examen. Esta salida quedó registrada.</p><button class="btn gold" data-t="continuar">${ic('hand')}Toque para continuar</button></div>` : ''}
+    ${o.tapa ? `<div class="tapa" data-t="tapa">${ic('alert')}<h3>Las preguntas están ocultas</h3><p>Salió de la pantalla de la evaluación. Esta salida quedó registrada.</p><button class="btn gold" data-t="continuar">${ic('hand')}Toque para continuar</button></div>` : ''}
     ${o.modal || ''}</div>`;
 }
 const modalFaltan = () => `<div class="veil"><div class="modal" data-t="modal"><div class="alert y" style="margin:0" data-t="noenviada">${ic('alert')}<div><b>Su evaluación todavía NO fue enviada</b></div></div>
@@ -236,17 +236,17 @@ const modalFaltan = () => `<div class="veil"><div class="modal" data-t="modal"><
   <button class="btn org" data-t="responder">${ic('edit')}Responder las que faltan</button></div></div>`;
 const modalListo = () => `<div class="veil"><div class="modal" data-t="modal"><div class="alert y" style="margin:0" data-t="noenviada">${ic('alert')}<div><b>Su evaluación todavía NO fue enviada</b></div></div>
   <h3 data-t="listo">¡Todo listo! Falta enviar</h3><div class="ring" data-t="anillo"><div>100 %</div></div>
-  <button class="btn ok" data-t="enviarEx">${ic('tick')}✓ Enviar Examen</button></div></div>`;
+  <button class="btn ok" data-t="enviarEx">${ic('tick')}✓ Enviar Evaluación</button></div></div>`;
 function full(kind) {
   const c = chrome('minerva.policia.bo');
-  if (kind === 'enviando') return c + `<div class="page"><div class="full"><div class="big">${ic('send')}</div><h2>Enviando tu examen</h2><p>No cierre esta página.</p>
+  if (kind === 'enviando') return c + `<div class="page"><div class="full"><div class="big">${ic('send')}</div><h2>Enviando tu evaluación</h2><p>No cierre esta página.</p>
     <div class="pbar" data-t="progreso">Progreso del envío<div class="b"><i></i></div></div></div></div>`;
-  if (kind === 'enviado') return c + `<div class="page"><div class="full" data-t="exito"><div class="big">${ic('check')}</div><h2>¡Examen Enviado Exitosamente!</h2>
+  if (kind === 'enviado') return c + `<div class="page"><div class="full" data-t="exito"><div class="big">${ic('check')}</div><h2>¡Evaluación Enviada Exitosamente!</h2>
     <div class="stats"><div><b>90</b><span>Preguntas</span></div><div><b>52 min</b><span>Duración</span></div></div>
     <button class="btn" data-t="volver">${ic('left')}Volver al Perfil</button></div></div>`;
   if (kind === 'error') return c + `<div class="page"><div class="full" data-t="errorEnvio"><div class="big r">${ic('alert')}</div><h2>Error en el envío</h2><p>No cierre la página.</p>
     <button class="btn red" data-t="reintentar">${ic('refresh')}Reintentar Envío</button></div></div>`;
-  return c + `<div class="page"><div class="full" data-t="agotado"><div class="big y">${ic('clock')}</div><h2>Tiempo Agotado</h2><p>Su examen se envía con lo que respondió.</p>
+  return c + `<div class="page"><div class="full" data-t="agotado"><div class="big y">${ic('clock')}</div><h2>Tiempo Agotado</h2><p>Su evaluación se envía con lo que respondió.</p>
     <div class="pbar">Progreso del envío<div class="b"><i></i></div></div></div></div>`;
 }
 const N0 = { todas: 1, insc: 1 }, NP = { todas: 1, prox: 1 }, ND = { todas: 1, disp: 1 }, NC = { todas: 1, calif: 1 };
