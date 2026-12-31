@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>MINERVA · computadora</title>
+<!-- Pantallas de referencia de MINERVA en la COMPUTADORA (rol Policia) para el video. Datos ficticios.
+     El estado se elige con window.mostrar('d-...'). -->
+<style>
+  :root { --g0: #1f2a10; --g1: #2f3d17; --g2: #435521; --g3: #5a6e2c; --g4: #8d9c58; --g5: #eef1e3; --g6: #f6f7f1;
+    --gold: #c9a227; --ink: #20241a; --mut: #6b7160; --line: #e2e5d8; --red: #c62828; --red5: #fdecea;
+    --ok: #2e7d32; --ok5: #e7f4e8; --org: #e07b00; --amb: #b7791f; --amb5: #fdf3e1; --blue: #3a62b8; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1600px; height: 900px; overflow: hidden; font-family: 'Inter', sans-serif; color: var(--ink); background: var(--g6); }
+  .ic { width: 20px; height: 20px; flex: none; }
+  #scr { position: absolute; inset: 0; }
+  .btn { height: 52px; border: 0; border-radius: 12px; display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 0 22px; font: 800 17px 'Inter'; color: #fff; background: var(--g3); }
+  .btn.ok { background: var(--ok); } .btn.org { background: var(--org); } .btn.red { background: var(--red); } .btn.gray { background: #c3c7b8; }
+  .btn.out { background: #fff; color: var(--g2); border: 2px solid var(--g3); } .btn.w { width: 100%; }
+  /* portal */
+  .portal { position: absolute; inset: 0; background: radial-gradient(900px 600px at 50% 20%, #56632a 0%, #2f3d17 60%, #1b220b 100%); color: #fff; text-align: center; padding-top: 70px; }
+  .portal .em { height: 110px; } .portal .wd { height: 40px; display: block; margin: 14px auto 0; }
+  .portal p { margin-top: 12px; font-size: 18px; color: #dfe5c9; } .portal h2 { margin-top: 30px; font-size: 24px; }
+  .pcs { margin: 26px auto 0; width: 1320px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; text-align: left; }
+  .pc { padding: 26px 24px; border-radius: 20px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.2); min-height: 250px; }
+  .pc .i { width: 62px; height: 62px; border-radius: 16px; background: rgba(255,255,255,.14); display: flex; align-items: center; justify-content: center; }
+  .pc .i .ic { width: 32px; height: 32px; } .pc h3 { margin-top: 18px; font-size: 23px; } .pc p { margin-top: 6px; font-size: 15px; color: #d6dcc0; }
+  .pc .tag { display: inline-block; margin-top: 16px; padding: 7px 13px; border-radius: 99px; background: rgba(255,255,255,.14); font-size: 14px; font-weight: 700; }
+  /* login */
+  .login { position: absolute; inset: 0; display: grid; grid-template-columns: 1fr 1fr; }
+  .login .l { background: radial-gradient(700px 600px at 40% 30%, #56632a 0%, #2f3d17 60%, #1b220b 100%); color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; }
+  .login .l img.em { height: 150px; } .login .l img.wd { height: 46px; } .login .l p { font-size: 18px; color: #dfe5c9; }
+  .login .r { display: flex; align-items: center; justify-content: center; }
+  .form { width: 480px; } .form h2 { font-size: 32px; color: var(--g1); } .form .s { margin-top: 6px; color: var(--mut); font-size: 16px; }
+  .lab { display: block; font-size: 15px; font-weight: 800; color: #3c4230; margin: 26px 0 9px; }
+  .inp { height: 58px; border-radius: 12px; border: 2px solid var(--line); background: #fff; display: flex; align-items: center; gap: 12px; padding: 0 16px; font-size: 20px; font-weight: 700; }
+  .inp .ic { color: #8b917b; } .hint { margin-top: 7px; font-size: 13.5px; color: var(--mut); }
+  /* app */
+  .app { position: absolute; inset: 0; display: grid; grid-template-columns: 300px 1fr; }
+  .side { background: linear-gradient(180deg, #2f3d17, #1f2a10); color: #fff; display: flex; flex-direction: column; padding: 20px 16px; }
+  .side .brand { display: flex; align-items: center; gap: 10px; } .side .brand img.em { height: 40px; } .side .brand img.wd { height: 20px; }
+  .who { margin-top: 20px; padding: 16px; border-radius: 14px; background: rgba(255,255,255,.07); }
+  .who .av { width: 50px; height: 50px; border-radius: 50%; background: #fff; color: var(--g2); font-weight: 900; display: flex; align-items: center; justify-content: center; font-size: 18px; }
+  .who b { display: block; margin-top: 10px; font-size: 15px; line-height: 1.25; } .who span { display: block; font-size: 13px; color: #d6dcc0; margin-top: 3px; }
+  .who .cnt { margin-top: 12px; display: flex; gap: 6px; }
+  .who .cnt i { font-style: normal; flex: 1; text-align: center; padding: 5px 0; border-radius: 7px; background: rgba(255,255,255,.1); font-size: 12px; font-weight: 800; }
+  .who .cnt i.on { background: var(--gold); color: #2a2205; }
+  .menu { margin-top: 18px; display: grid; gap: 5px; }
+  .mi { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 11px; font-size: 15.5px; font-weight: 700; color: #e4e9d1; }
+  .mi .ic { width: 20px; height: 20px; } .mi.on { background: #fff; color: var(--g1); }
+  .mi .n { margin-left: auto; min-width: 24px; height: 24px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 12.5px; font-weight: 900; padding: 0 7px; background: rgba(255,255,255,.12); color: #cfd6b6; }
+  .mi .n.c1 { background: var(--blue); color: #fff; } .mi .n.c2 { background: var(--org); color: #fff; } .mi .n.c3 { background: var(--ok); color: #fff; } .mi .n.c4 { background: #7b4fb8; color: #fff; }
+  .side .sp { flex: 1; } .side .foot { display: grid; gap: 8px; }
+  .side .foot .btn { height: 44px; font-size: 15px; width: 100%; }
+  .main { padding: 30px 36px; overflow: hidden; position: relative; }
+  .main h1 { font-size: 28px; color: var(--g1); } .main .sub { margin-top: 4px; color: var(--mut); font-size: 15.5px; }
+  .card { margin-top: 22px; background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 22px 24px; box-shadow: 0 8px 22px rgba(30,40,10,.06); max-width: 860px; }
+  .card h4 { font-size: 19px; color: var(--g1); } .card .ses { font-size: 14px; color: var(--mut); margin-top: 4px; }
+  .stamp { display: inline-flex; align-items: center; gap: 7px; margin-top: 12px; padding: 7px 14px; border-radius: 9px; border: 2px solid var(--ok); color: var(--ok); font: 900 15px 'Inter'; letter-spacing: .06em; }
+  .stamp.blue { border-color: var(--blue); color: var(--blue); }
+  .live { display: flex; align-items: center; gap: 9px; margin: -22px -24px 16px; padding: 12px 24px; border-radius: 18px 18px 0 0; background: var(--ok); color: #fff; font: 800 15px 'Inter'; }
+  .live i { width: 11px; height: 11px; border-radius: 50%; background: #fff; display: block; }
+  .rows { margin-top: 14px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .rows div { padding: 12px 14px; border-radius: 12px; background: var(--g6); font-size: 13px; color: var(--mut); font-weight: 700; }
+  .rows b { display: block; margin-top: 3px; font-size: 16px; color: var(--ink); }
+  .cd { margin-top: 14px; display: flex; gap: 10px; max-width: 420px; }
+  .cd div { flex: 1; text-align: center; padding: 10px 0; border-radius: 12px; background: var(--g5); }
+  .cd b { display: block; font: 900 28px 'Inter'; color: var(--g1); } .cd span { font-size: 12px; color: var(--mut); font-weight: 700; }
+  .card .acts { margin-top: 18px; display: flex; gap: 12px; }
+  .empty { margin-top: 60px; text-align: center; color: var(--mut); max-width: 860px; }
+  .empty .ic { width: 70px; height: 70px; color: #b5bba3; } .empty h3 { margin-top: 14px; font-size: 21px; color: #4a5040; } .empty p { margin-top: 6px; font-size: 15.5px; }
+  /* disponible */
+  .two { display: grid; grid-template-columns: 1fr 520px; gap: 26px; margin-top: 22px; }
+  .hero { padding: 34px; border-radius: 20px; background: linear-gradient(150deg, #2e9d3a, #1f6b28); color: #fff; }
+  .hero .ic { width: 60px; height: 60px; } .hero h2 { margin-top: 12px; font-size: 34px; } .hero p { margin-top: 6px; font-size: 18px; color: #def3df; }
+  .hero .rows div { background: rgba(255,255,255,.14); color: #e7f6e8; } .hero .rows b { color: #fff; } .hero .rows { grid-template-columns: repeat(2, 1fr); margin-top: 22px; }
+  .terms { border: 1.5px solid var(--line); border-radius: 18px; background: #fff; padding: 22px; }
+  .terms h4 { font-size: 18px; color: var(--g1); } .terms ul { margin: 12px 0 0 20px; font-size: 15px; color: #3a3f30; line-height: 1.6; }
+  .chk { margin-top: 16px; display: flex; gap: 14px; align-items: center; padding: 14px; border-radius: 12px; background: var(--g6); font-size: 15.5px; font-weight: 700; }
+  .chk .bx { width: 32px; height: 32px; border-radius: 8px; border: 2.5px solid #9aa08a; background: #fff; flex: none; display: flex; align-items: center; justify-content: center; }
+  .chk .bx.on { background: var(--ok); border-color: var(--ok); color: #fff; } .chk .bx .ic { width: 24px; height: 24px; stroke-width: 3.2; }
+  .terms .btn { margin-top: 16px; }
+  /* examen */
+  .ex { position: absolute; inset: 0; display: flex; flex-direction: column; }
+  .xtop { height: 74px; flex: none; background: #fff; border-bottom: 1px solid var(--line); display: flex; align-items: center; gap: 16px; padding: 0 28px; }
+  .xtop img { height: 38px; } .xtop .t { font-size: 17px; font-weight: 800; color: var(--g1); } .xtop .sp { flex: 1; }
+  .clock { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 10px; background: var(--g5); font: 900 19px 'Inter'; color: var(--g1); }
+  .xtop .btn { height: 44px; font-size: 15.5px; padding: 0 18px; }
+  .xbody { flex: 1; display: grid; grid-template-columns: 1fr 380px; gap: 26px; padding: 26px 28px; }
+  .q { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 28px; }
+  .q .h { display: flex; align-items: center; gap: 12px; font-size: 16px; font-weight: 800; color: var(--g2); }
+  .tg { padding: 5px 12px; border-radius: 99px; font-size: 13px; font-weight: 800; } .tg.p { background: var(--amb5); color: var(--amb); } .tg.r { background: var(--ok5); color: var(--ok); }
+  .q .tx { margin-top: 16px; font-size: 24px; font-weight: 700; line-height: 1.4; }
+  .ops { margin-top: 22px; display: grid; gap: 11px; }
+  .op { display: flex; align-items: center; gap: 14px; padding: 15px 18px; border-radius: 13px; border: 2px solid var(--line); background: #fff; font-size: 17px; font-weight: 700; }
+  .op .o { width: 24px; height: 24px; border-radius: 50%; border: 2.5px solid #a3a893; flex: none; }
+  .op.on { border-color: var(--ok); background: var(--ok5); color: #1d5a21; } .op.on .o { border: 7px solid var(--ok); }
+  .nav { margin-top: 24px; display: flex; justify-content: space-between; }
+  .rc { display: flex; flex-direction: column; gap: 16px; }
+  .box { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 18px; }
+  .box h4 { font-size: 15px; color: var(--mut); font-weight: 800; display: flex; align-items: center; gap: 8px; }
+  .box .big { margin-top: 6px; font: 900 30px 'Inter'; color: var(--g1); }
+  .prog { height: 9px; border-radius: 5px; background: var(--g5); margin-top: 10px; overflow: hidden; } .prog i { display: block; height: 100%; background: var(--ok); }
+  .mg { margin-top: 12px; display: grid; grid-template-columns: repeat(8, 1fr); gap: 6px; }
+  .mg i { height: 32px; border-radius: 8px; background: #eceee6; color: #6b7160; font: 800 12.5px 'Inter'; font-style: normal; display: flex; align-items: center; justify-content: center; }
+  .mg i.v { background: var(--ok); color: #fff; } .mg i.c { outline: 3px solid var(--gold); }
+  .veil { position: absolute; inset: 0; background: rgba(20,26,8,.6); z-index: 30; display: flex; align-items: center; justify-content: center; }
+  .modal { width: 560px; background: #fff; border-radius: 22px; padding: 28px; box-shadow: 0 30px 60px rgba(0,0,0,.35); text-align: center; }
+  .alert { display: flex; gap: 10px; align-items: center; padding: 13px 16px; border-radius: 12px; font-size: 16px; font-weight: 800; text-align: left; }
+  .alert.y { background: #fff7d6; color: #7a5a00; border: 1.5px solid #ecd27a; }
+  .modal h3 { font-size: 26px; color: var(--g1); margin-top: 18px; }
+  .ring { width: 150px; height: 150px; margin: 18px auto 0; border-radius: 50%; background: conic-gradient(var(--ok) 100%, #e5e8dc 0); display: flex; align-items: center; justify-content: center; }
+  .ring div { width: 120px; height: 120px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; font: 900 32px 'Inter'; color: var(--ok); }
+  .modal .btn { margin-top: 20px; }
+  .full { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
+  .full .in { width: 620px; text-align: center; }
+  .full .bg { width: 120px; height: 120px; margin: 0 auto; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: var(--ok5); color: var(--ok); }
+  .full .bg .ic { width: 70px; height: 70px; } .full h2 { margin-top: 22px; font-size: 34px; color: var(--g1); }
+  .full .stats { margin-top: 22px; display: flex; gap: 14px; } .full .stats div { flex: 1; padding: 16px; border-radius: 14px; background: var(--g5); }
+  .full .stats b { display: block; font: 900 30px 'Inter'; color: var(--g1); } .full .stats span { font-size: 14px; color: var(--mut); font-weight: 700; }
+  .full .btn { margin-top: 26px; }
+</style>
+</head>
+<body>
+<div id="scr"></div>
+<script src="comun.js"></script>
+<script>
+const $ = (id) => document.getElementById(id);
+const MENU = [['insc', 'En Inscripción', 'edit', 'c1'], ['pend', 'Pendientes', 'clock', 'c2'], ['ya', 'Ya Disponibles', 'play', 'c3'], ['calif', 'En Calificación', 'hour', 'c4'], ['cal', 'Ya Calificados', 'star', 'c4']];
+function app(on, n, main) {
+  const cnt = MENU.map(([k]) => `<i class="${n[k] ? 'on' : ''}">${n[k] || 0}</i>`).join('');
+  return `<div class="app"><div class="side"><div class="brand"><img class="em" src="minerva_emblem.png"><img class="wd" src="minerva_word.png"></div>
+    <div class="who" data-t="who"><div class="av">CM</div><b>${D.nombre}</b><span>${D.grado}</span><span>${D.dep} · CI ${D.ci}</span><div class="cnt" data-t="cnt">${cnt}</div></div>
+    <div class="menu" data-t="menu">${MENU.map(([k, l, i, c]) => `<div class="mi ${k === on ? 'on' : ''}" data-t="m-${k}">${ic(i)}${l}<span class="n ${n[k] ? c : ''}" data-t="n-${k}">${n[k] || 0}</span></div>`).join('')}</div>
+    <div class="sp"></div><div class="foot"><button class="btn red" data-t="cerrar">${ic('out')}Cerrar Sesión</button><button class="btn ok" data-t="actualizar">${ic('refresh')}Actualizar</button></div></div>
+    <div class="main">${main}</div></div>`;
+}
+const head = (t, s) => `<h1 data-t="titulo">${t}</h1><div class="sub">${s}</div>`;
+const rows = (x) => `<div class="rows"><div>Fecha<b>${D.fecha}</b></div><div>Hora<b>${D.hora}</b></div><div>Duración<b>${D.dur}</b></div><div>${x ? x[0] : 'Preguntas'}<b>${x ? x[1] : D.preg}</b></div></div>`;
+const empty = (t) => `<div class="empty" data-t="vacio">${ic('list')}<h3>${t}</h3><p>Revise las otras opciones del menú de la izquierda.</p></div>`;
+const C_INSC = () => `<div class="card" data-t="tarjeta"><h4>${D.examen}</h4><div class="ses">${D.sesion} · ${D.dep}</div><div class="stamp" data-t="inscrito">${ic('tick')}INSCRITO</div>${rows()}
+  <div class="acts"><button class="btn out" data-t="consent">${ic('down')}Descargar Consentimiento</button></div></div>`;
+const C_PEND = () => `<div class="card" data-t="tarjeta"><h4>${D.examen}</h4><div class="ses">${D.sesion} · ${D.dep}</div>${rows()}
+  <div class="cd" data-t="reloj"><div><b>02</b><span>DÍAS</span></div><div><b>05</b><span>HORAS</span></div><div><b>12</b><span>MINUTOS</span></div></div>
+  <div class="acts"><button class="btn org" data-t="lobby">${ic('door')}Entrar al Lobby</button></div></div>`;
+const C_YA = () => `<div class="card" data-t="tarjeta"><div class="live" data-t="envivo"><i></i>EN VIVO — puede rendir ahora</div><h4>${D.examen}</h4><div class="ses">${D.sesion} · ${D.dep}</div>${rows()}
+  <div class="acts"><button class="btn ok" data-t="entrar">${ic('play')}Entrar al Examen</button></div></div>`;
+const C_ENV = () => `<div class="card" data-t="tarjeta"><h4>${D.examen}</h4><div class="ses">${D.sesion} · ${D.dep}</div>
+  <div style="display:flex;gap:10px"><div class="stamp" data-t="enviada">${ic('tick')}EVALUACIÓN ENVIADA</div><div class="stamp blue">YA ENVIASTE</div></div>${rows()}
+  <div class="acts"><button class="btn gray" data-t="bloq">${ic('lock')}Examen enviado</button></div></div>`;
+function portal() {
+  const c = (t, nm, p, tag, i) => `<div class="pc" data-t="${t}"><div class="i">${ic(i)}</div><h3>${nm}</h3><p>${p}</p><span class="tag">${tag}</span></div>`;
+  return `<div class="portal"><img class="em" src="minerva_emblem.png"><img class="wd" src="minerva_word.png"><p>Sistema de Evaluación Psicológica — Policía Boliviana</p>
+    <h2>Selecciona tu tipo de acceso</h2><div class="pcs">
+    ${c('admin', 'Administrador', 'Personal del sistema', 'Usuario y contraseña', 'shield')}
+    ${c('policia', 'Policía', 'Policías que rinden su evaluación', 'Carnet y escalafón policial', 'user')}
+    ${c('prereg', 'Prerregistro', 'Policías que se preparan para el examen', 'Carnet y escalafón policial', 'doc')}
+    ${c('postulante', 'Postulante', 'Aspirantes de primer ingreso', 'Carnet y fecha de nacimiento', 'userplus')}</div></div>`;
+}
+function login() {
+  return `<div class="login"><div class="l"><img class="em" src="minerva_emblem.png"><img class="wd" src="minerva_word.png"><p>Acceso Policía</p></div>
+    <div class="r"><div class="form"><h2>Acceso Policía</h2><div class="s">Ingrese con su carnet y su escalafón</div>
+    <label class="lab">Número de carnet</label><div class="inp" data-t="ci">${ic('id')}${D.ci}</div>
+    <label class="lab">Escalafón policial</label><div class="inp" data-t="esc">${ic('lock')}${D.esc}</div><div class="hint">Primero los números y después las letras.</div>
+    <button class="btn w" style="margin-top:28px" data-t="ingresar">${ic('in')}Ingresar al Sistema</button></div></div></div>`;
+}
+function disponible(chk, lib) {
+  return app('ya', { ya: 1 }, `${head('Ya Disponibles', 'Exámenes que puede rendir ahora')}<div class="two">
+    <div class="hero" data-t="hero">${ic('check')}<h2>¡Examen Disponible!</h2><p>¡Puedes iniciar tu examen ahora!</p>
+      <div class="rows"><div>Examen<b>Evaluación psicológica</b></div><div>Duración<b>${D.dur}</b></div><div>Preguntas<b>${D.preg}</b></div><div>Hora<b>${D.hora}</b></div></div></div>
+    <div class="terms" data-t="terminos"><h4>Términos y Condiciones de Uso durante la Evaluación</h4><ul>${TERMINOS.map((x) => `<li>${x}</li>`).join('')}</ul>
+      <div class="chk" data-t="casilla"><div class="bx ${chk ? 'on' : ''}" data-t="caja">${chk ? ic('tick') : ''}</div>He leído completamente y acepto los Términos y Condiciones</div>
+      <button class="btn w ${chk ? 'ok' : 'gray'}" data-t="iniciar">${ic('play')}${lib ? 'Liberando Preguntas...' : 'Iniciar Examen'}</button></div></div>`);
+}
+function examen(o) {
+  o = o || {};
+  const n = o.n || 1, resp = o.resp, done = o.done == null ? (resp != null ? n : n - 1) : o.done;
+  const ops = OPCIONES.map((x, i) => `<div class="op ${resp === i ? 'on' : ''}" ${i === 1 ? 'data-t="op1"' : ''}><span class="o"></span>${x}</div>`).join('');
+  const cells = Array.from({ length: 48 }, (_, i) => `<i class="${i < done ? 'v' : ''} ${i + 1 === n ? 'c' : ''}">${i + 1}</i>`).join('');
+  return `<div class="ex"><div class="xtop" data-t="xtop"><img src="minerva_emblem.png"><div class="t" data-t="xnombre">${D.examen}</div><div class="sp"></div>
+    <button class="btn red" data-t="xabandonar">${ic('out')}Abandonar</button><button class="btn ok" data-t="xenviar">${ic('send')}Enviar</button></div>
+    <div class="xbody"><div class="q" data-t="pregunta"><div class="h">Pregunta ${n} de ${D.preg} <span class="tg ${resp != null ? 'r' : 'p'}" data-t="xtag">${resp != null ? 'Respondida' : 'Pendiente'}</span></div>
+      <div class="tx">${PREGUNTA}</div><div class="ops" data-t="ops">${ops}</div>
+      <div class="nav" data-t="xnav"><button class="btn out" data-t="xant">${ic('left')}Anterior</button><button class="btn" data-t="xsig">Siguiente${ic('right')}</button></div></div>
+    <div class="rc" data-t="columna"><div class="box" data-t="xreloj"><h4>${ic('clock')}Tiempo restante</h4><div class="big">${o.reloj || '01:28:45'}</div></div>
+      <div class="box" data-t="xavance"><h4>${ic('check')}Avance</h4><div class="big">${done} / ${D.preg}</div><div class="prog"><i style="width:${(done / D.preg) * 100}%"></i></div></div>
+      <div class="box" data-t="mapa"><h4>${ic('grid')}Mapa de preguntas</h4><div class="mg">${cells}</div></div></div></div>${o.modal || ''}</div>`;
+}
+const modalListo = () => `<div class="veil"><div class="modal" data-t="modal"><div class="alert y" data-t="noenviada">${ic('alert')}Su evaluación todavía NO fue enviada</div>
+  <h3 data-t="listo">¡Todo listo! Falta enviar</h3><div class="ring"><div>100 %</div></div><button class="btn ok w" data-t="enviarEx">${ic('tick')}✓ Enviar Examen</button></div></div>`;
+const E = {
+  'd-portal': () => portal(),
+  'd-login': () => login(),
+  'd-insc': () => app('insc', { insc: 1 }, head('En Inscripción', 'Exámenes con la habilitación abierta') + C_INSC()),
+  'd-insc-vacio': () => app('insc', { pend: 1 }, head('En Inscripción', 'Exámenes con la habilitación abierta') + empty('No tiene exámenes en inscripción')),
+  'd-pend': () => app('pend', { pend: 1 }, head('Pendientes', 'Exámenes programados') + C_PEND()),
+  'd-ya-vacio': () => app('pend', { ya: 1 }, head('Pendientes', 'Exámenes programados') + empty('No tiene exámenes pendientes')),
+  'd-ya': () => app('ya', { ya: 1 }, head('Ya Disponibles', 'Exámenes que puede rendir ahora') + C_YA()),
+  'd-disp': () => disponible(false), 'd-check': () => disponible(true), 'd-lib': () => disponible(true, true),
+  'd-preg': () => examen({ n: 1 }), 'd-resp': () => examen({ n: 1, resp: 1 }),
+  'd-listo': () => examen({ n: 90, resp: 2, done: 90, reloj: '00:36:02', modal: modalListo() }),
+  'd-enviado': () => `<div class="full"><div class="in" data-t="exito"><div class="bg">${ic('check')}</div><h2>¡Examen Enviado Exitosamente!</h2>
+    <div class="stats"><div><b>90</b><span>Preguntas</span></div><div><b>52 min</b><span>Duración</span></div></div><button class="btn" data-t="volver">${ic('left')}Volver al Perfil</button></div></div>`,
+  'd-calif': () => app('calif', { calif: 1 }, head('En Calificación', 'Exámenes enviados que se están calificando') + C_ENV()),
+};
+window.ESTADOS = Object.keys(E);
+window.mostrar = (s) => { $('scr').innerHTML = E[s](); };
+window.mostrar(location.hash.slice(1) || 'd-portal');
+</script>
+</body>
+</html>

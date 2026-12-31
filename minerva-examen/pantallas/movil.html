@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>MINERVA · celular</title>
+<!-- Pantallas de referencia de MINERVA en el CELULAR (rol Policia) para el video. Datos ficticios.
+     El estado se elige con window.mostrar('m-...'); ver ESTADOS al final. -->
+<style>
+  :root { --g0: #1f2a10; --g1: #2f3d17; --g2: #435521; --g3: #5a6e2c; --g4: #8d9c58; --g5: #eef1e3; --g6: #f6f7f1;
+    --gold: #c9a227; --gold5: #fbf4dc; --ink: #20241a; --mut: #6b7160; --line: #e2e5d8; --red: #c62828; --red5: #fdecea;
+    --ok: #2e7d32; --ok5: #e7f4e8; --org: #e07b00; --amb: #b7791f; --amb5: #fdf3e1; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 390px; height: 844px; overflow: hidden; font-family: 'Inter', sans-serif; color: var(--ink); background: var(--g6); }
+  .ic { width: 20px; height: 20px; flex: none; }
+  #scr { position: absolute; inset: 0; display: flex; flex-direction: column; }
+  /* barra de Chrome */
+  .chrome { height: 58px; flex: none; background: #fff; border-bottom: 1px solid #dde0d3; display: flex; align-items: center; gap: 10px; padding: 0 12px; }
+  .chrome .addr { flex: 1; height: 40px; border-radius: 20px; background: #eef0e8; display: flex; align-items: center; gap: 8px; padding: 0 14px; font-size: 15.5px; color: #33372c; }
+  .chrome .addr .ic { width: 16px; height: 16px; color: #6b7160; }
+  .chrome .addr.foc { background: #fff; border: 2px solid #4a76d4; }
+  .chrome .addr .ph { color: #8a8f80; }
+  .chrome .dots { width: 4px; height: 18px; background: radial-gradient(circle, #555 1.6px, transparent 2px) 0 0/4px 6px; }
+  .page { flex: 1; overflow: hidden; position: relative; }
+  .inner { position: absolute; left: 0; right: 0; top: 0; }
+  /* pestana nueva */
+  .newtab { padding: 70px 24px; text-align: center; color: #5b6052; }
+  .newtab .g { font: 800 44px 'Inter'; letter-spacing: -.02em; color: #6c7a8c; }
+  .sug { position: absolute; left: 0; right: 0; top: 0; background: #fff; }
+  .sug div { display: flex; align-items: center; gap: 14px; padding: 14px 18px; font-size: 16px; border-bottom: 1px solid #eef0e8; }
+  .sug b { font-weight: 800; }
+  /* teclado */
+  .kb { position: absolute; left: 0; right: 0; bottom: 0; height: 292px; background: #d3d6cc; padding: 10px 4px 0; z-index: 20; }
+  .kb .r { display: flex; justify-content: center; gap: 5px; margin-bottom: 11px; }
+  .kb .k { width: 33px; height: 46px; border-radius: 6px; background: #fff; box-shadow: 0 1px 0 #9a9d92; display: flex; align-items: center; justify-content: center; font-size: 19px; color: #222; }
+  .kb .k.w { width: 52px; background: #b9bcb1; font-size: 14px; } .kb .k.sp { width: 170px; }
+  .kb .k.go { width: 70px; background: #4a76d4; color: #fff; font-size: 14px; font-weight: 700; }
+  /* portal */
+  .portal { background: radial-gradient(500px 420px at 50% 18%, #56632a 0%, #2f3d17 60%, #1b220b 100%); color: #fff; min-height: 786px; padding: 22px 20px 30px; }
+  .portal .head { text-align: center; } .portal .head .em { height: 64px; } .portal .head .wd { height: 24px; display: block; margin: 10px auto 0; }
+  .portal .head p { margin-top: 8px; font-size: 13px; color: #dfe5c9; } .portal .head h2 { margin-top: 14px; font-size: 16px; }
+  .pcs { margin-top: 16px; display: flex; flex-direction: column; gap: 12px; }
+  .pc { display: flex; gap: 14px; align-items: center; padding: 14px 16px; border-radius: 16px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.18); }
+  .pc .i { width: 46px; height: 46px; border-radius: 13px; background: rgba(255,255,255,.14); display: flex; align-items: center; justify-content: center; flex: none; }
+  .pc .i .ic { width: 24px; height: 24px; }
+  .pc h3 { font-size: 17px; } .pc p { font-size: 12.5px; color: #d6dcc0; margin-top: 2px; line-height: 1.35; }
+  .pc .tag { display: inline-block; margin-top: 7px; padding: 4px 10px; border-radius: 99px; background: rgba(255,255,255,.14); font-size: 12px; font-weight: 700; }
+  .pc.gold { border-color: var(--gold); background: rgba(201,162,39,.14); }
+  /* acceso */
+  .login { padding: 22px 22px; }
+  .login .top { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 8px; padding: 26px 18px 22px; border-radius: 18px; background: linear-gradient(140deg, #5a6e2c, #2f3d17); color: #fff; }
+  .login .top img { height: 104px; } .login .top h2 { font-size: 23px; } .login .top p { font-size: 13.5px; color: #e1e7cb; }
+  .lab { display: block; font-size: 14px; font-weight: 800; color: #3c4230; margin: 24px 0 8px; }
+  .inp { height: 54px; border-radius: 12px; border: 2px solid var(--line); background: #fff; display: flex; align-items: center; gap: 10px; padding: 0 14px; font-size: 19px; font-weight: 700; }
+  .inp .ph { color: #a1a693; font-weight: 500; } .inp .ic { color: #8b917b; }
+  .inp.foc { border-color: var(--g3); box-shadow: 0 0 0 4px rgba(90,110,44,.16); }
+  .hint { margin-top: 6px; font-size: 12.5px; color: var(--mut); }
+  .btn { height: 54px; border: 0; border-radius: 13px; display: flex; align-items: center; justify-content: center; gap: 10px; font: 800 17px 'Inter'; color: #fff; background: var(--g3); width: 100%; }
+  .btn.ok { background: var(--ok); } .btn.org { background: var(--org); } .btn.red { background: var(--red); } .btn.gray { background: #c3c7b8; color: #fff; }
+  .btn.gold { background: var(--gold); color: #2a2205; } .btn.out { background: #fff; color: var(--g2); border: 2px solid var(--g3); }
+  .alert { margin-top: 16px; display: flex; gap: 10px; align-items: flex-start; padding: 13px 14px; border-radius: 12px; font-size: 14.5px; font-weight: 600; line-height: 1.4; }
+  .alert.r { background: var(--red5); color: #8e1f1f; border: 1.5px solid #f3b9b3; } .alert.y { background: #fff7d6; color: #7a5a00; border: 1.5px solid #ecd27a; }
+  .alert.g { background: var(--ok5); color: #1f5f23; border: 1.5px solid #9fd0a2; }
+  .alert b { display: block; font-size: 15.5px; font-weight: 800; }
+  /* perfil */
+  .prof { background: linear-gradient(150deg, #5a6e2c, #2f3d17); color: #fff; padding: 16px 16px 14px; }
+  .prof .r1 { display: flex; gap: 12px; align-items: center; }
+  .prof .av { width: 48px; height: 48px; border-radius: 50%; background: #fff; color: var(--g2); font-weight: 900; display: flex; align-items: center; justify-content: center; }
+  .prof b { display: block; font-size: 15px; line-height: 1.2; } .prof span { font-size: 12.5px; color: #e1e7cb; }
+  .prof .r2 { display: flex; gap: 10px; margin-top: 12px; }
+  .sb { height: 38px; padding: 0 14px; border-radius: 10px; border: 0; display: inline-flex; align-items: center; gap: 7px; font: 800 14px 'Inter'; color: #fff; }
+  .sb.ok { background: #2e9d3a; } .sb.red { background: var(--red); } .sb .ic { width: 17px; height: 17px; }
+  .sect { padding: 14px 16px 6px; font-size: 13px; font-weight: 800; letter-spacing: .1em; color: var(--g2); text-transform: uppercase; }
+  .cardx { margin: 6px 14px 12px; background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 14px; box-shadow: 0 6px 16px rgba(30,40,10,.06); }
+  .cardx h4 { font-size: 15px; color: var(--g1); line-height: 1.3; }
+  .cardx .ses { font-size: 12.5px; color: var(--mut); margin-top: 3px; }
+  .stamp { display: inline-flex; align-items: center; gap: 6px; margin-top: 10px; padding: 6px 12px; border-radius: 8px; border: 2px solid var(--ok); color: var(--ok); font: 900 14px 'Inter'; letter-spacing: .06em; }
+  .stamp.blue { border-color: #3a62b8; color: #3a62b8; }
+  .live { display: flex; align-items: center; gap: 8px; margin: -14px -14px 12px; padding: 10px 14px; border-radius: 16px 16px 0 0; background: var(--ok); color: #fff; font: 800 14px 'Inter'; }
+  .live i { width: 10px; height: 10px; border-radius: 50%; background: #fff; display: block; }
+  .rows { margin-top: 10px; display: grid; gap: 7px; }
+  .rows div { display: flex; align-items: center; gap: 9px; font-size: 14px; color: #3a3f30; } .rows .ic { width: 17px; height: 17px; color: var(--g3); }
+  .rows b { margin-left: auto; font-weight: 800; }
+  .cd { margin-top: 12px; display: flex; gap: 8px; }
+  .cd div { flex: 1; text-align: center; padding: 8px 0; border-radius: 10px; background: var(--g5); }
+  .cd b { display: block; font: 900 22px 'Inter'; color: var(--g1); } .cd span { font-size: 11px; color: var(--mut); font-weight: 700; }
+  .cardx .btn { margin-top: 12px; height: 48px; font-size: 16px; }
+  .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 66px; background: #fff; border-top: 1px solid #dcdfd1; display: flex; z-index: 10; box-shadow: 0 -6px 16px rgba(0,0,0,.05); }
+  .bar div { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 10.5px; font-weight: 700; color: #7c8270; position: relative; }
+  .bar .ic { width: 22px; height: 22px; } .bar .on { color: var(--g2); } .bar .on::before { content: ''; position: absolute; top: 0; left: 14%; right: 14%; height: 3px; border-radius: 0 0 3px 3px; background: var(--g3); }
+  .bar .n { position: absolute; top: 5px; left: 54%; min-width: 18px; height: 18px; border-radius: 9px; background: var(--red); color: #fff; font-size: 11px; font-weight: 800; display: flex; align-items: center; justify-content: center; padding: 0 5px; }
+  /* disponible y terminos */
+  .disp { padding: 18px 16px 90px; }
+  .hero { text-align: center; padding: 20px 16px; border-radius: 18px; background: linear-gradient(150deg, #2e9d3a, #1f6b28); color: #fff; }
+  .hero .ic { width: 46px; height: 46px; } .hero h2 { margin-top: 8px; font-size: 24px; } .hero p { margin-top: 4px; font-size: 15px; color: #def3df; }
+  .terms { margin-top: 14px; border: 1.5px solid var(--line); border-radius: 16px; background: #fff; padding: 14px; }
+  .terms h4 { font-size: 15.5px; color: var(--g1); line-height: 1.3; }
+  .terms ul { margin: 10px 0 0 18px; font-size: 13.5px; color: #3a3f30; line-height: 1.5; }
+  .chk { margin-top: 14px; display: flex; gap: 12px; align-items: center; padding: 12px; border-radius: 12px; background: var(--g6); font-size: 14.5px; font-weight: 700; line-height: 1.35; }
+  .chk .bx { width: 30px; height: 30px; border-radius: 8px; border: 2.5px solid #9aa08a; background: #fff; flex: none; display: flex; align-items: center; justify-content: center; }
+  .chk .bx.on { background: var(--ok); border-color: var(--ok); color: #fff; } .chk .bx .ic { width: 22px; height: 22px; stroke-width: 3.2; }
+  /* examen */
+  .xtop { background: #fff; border-bottom: 1px solid var(--line); padding: 10px 14px; }
+  .xtop .t { font-size: 12.5px; font-weight: 800; color: var(--g1); }
+  .xtop .r { display: flex; align-items: center; gap: 8px; margin-top: 8px; }
+  .clock { display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border-radius: 9px; background: var(--g5); font: 900 16px 'Inter'; color: var(--g1); }
+  .clock .ic { width: 17px; height: 17px; }
+  .av2 { font-size: 13px; font-weight: 800; color: var(--mut); }
+  .xtop .sb { height: 34px; padding: 0 12px; font-size: 13.5px; } .xtop .sp { flex: 1; }
+  .prog { height: 6px; border-radius: 3px; background: var(--g5); margin-top: 8px; overflow: hidden; } .prog i { display: block; height: 100%; background: var(--ok); }
+  .q { padding: 16px 16px 0; }
+  .q .h { display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 800; color: var(--g2); }
+  .tg { padding: 4px 10px; border-radius: 99px; font-size: 12px; font-weight: 800; } .tg.p { background: var(--amb5); color: var(--amb); } .tg.r { background: var(--ok5); color: var(--ok); }
+  .q .tx { margin-top: 12px; font-size: 18px; font-weight: 700; line-height: 1.4; }
+  .ops { margin-top: 14px; display: grid; gap: 9px; }
+  .op { display: flex; align-items: center; gap: 12px; padding: 13px 14px; border-radius: 12px; border: 2px solid var(--line); background: #fff; font-size: 15.5px; font-weight: 700; }
+  .op .o { width: 22px; height: 22px; border-radius: 50%; border: 2.5px solid #a3a893; flex: none; }
+  .op.on { border-color: var(--ok); background: var(--ok5); color: #1d5a21; } .op.on .o { border: 6px solid var(--ok); }
+  .nav { display: flex; align-items: center; justify-content: space-between; padding: 16px 16px; }
+  .nav .ar { width: 60px; height: 52px; border-radius: 13px; background: var(--g3); color: #fff; display: flex; align-items: center; justify-content: center; }
+  .nav .ar.off { background: #d4d7ca; } .nav .ar .ic { width: 28px; height: 28px; stroke-width: 2.6; }
+  .nav .num { font: 900 20px 'Inter'; color: var(--g1); }
+  .nav .env { height: 52px; padding: 0 18px; border-radius: 13px; background: var(--ok); color: #fff; display: flex; align-items: center; gap: 8px; font: 800 16px 'Inter'; }
+  .mapa { margin: 4px 16px 20px; padding: 14px; border-radius: 14px; background: #fff; border: 1px solid var(--line); }
+  .mapa h4 { font-size: 14.5px; color: var(--g1); display: flex; align-items: center; gap: 8px; } .mapa h4 .ic { width: 18px; height: 18px; }
+  .mg { margin-top: 10px; display: grid; grid-template-columns: repeat(8, 1fr); gap: 6px; }
+  .mg i { height: 33px; border-radius: 8px; background: #eceee6; color: #6b7160; font: 800 12.5px 'Inter'; font-style: normal; display: flex; align-items: center; justify-content: center; }
+  .mg i.v { background: var(--ok); color: #fff; } .mg i.c { outline: 3px solid var(--gold); }
+  .veil { position: absolute; inset: 0; background: rgba(20,26,8,.6); z-index: 30; display: flex; align-items: center; justify-content: center; padding: 18px; }
+  .modal { width: 100%; background: #fff; border-radius: 20px; padding: 18px; box-shadow: 0 30px 60px rgba(0,0,0,.35); }
+  .modal h3 { font-size: 22px; color: var(--g1); text-align: center; margin-top: 12px; }
+  .modal .sub { text-align: center; color: var(--mut); font-size: 14px; margin-top: 4px; }
+  .chips { margin-top: 12px; display: flex; justify-content: center; gap: 10px; }
+  .chips i { width: 54px; height: 46px; border-radius: 11px; background: var(--amb5); border: 2px solid #ecc98a; color: #8a5a12; font: 900 18px 'Inter'; font-style: normal; display: flex; align-items: center; justify-content: center; }
+  .modal .btn { margin-top: 14px; }
+  .ring { width: 130px; height: 130px; margin: 14px auto 0; border-radius: 50%; background: conic-gradient(var(--ok) 100%, #e5e8dc 0); display: flex; align-items: center; justify-content: center; }
+  .ring div { width: 104px; height: 104px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; font: 900 28px 'Inter'; color: var(--ok); }
+  .full { padding: 40px 22px; text-align: center; }
+  .full .big { width: 96px; height: 96px; margin: 0 auto; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: var(--ok5); color: var(--ok); }
+  .full .big .ic { width: 58px; height: 58px; } .full .big.r { background: var(--red5); color: var(--red); } .full .big.y { background: var(--amb5); color: var(--amb); }
+  .full h2 { margin-top: 18px; font-size: 25px; color: var(--g1); line-height: 1.2; } .full p { margin-top: 8px; font-size: 15px; color: var(--mut); line-height: 1.45; }
+  .full .stats { margin-top: 18px; display: flex; gap: 10px; } .full .stats div { flex: 1; padding: 12px; border-radius: 12px; background: var(--g5); }
+  .full .stats b { display: block; font: 900 24px 'Inter'; color: var(--g1); } .full .stats span { font-size: 12.5px; color: var(--mut); font-weight: 700; }
+  .full .btn { margin-top: 20px; }
+  .pbar { margin-top: 18px; text-align: left; font-size: 13px; font-weight: 800; color: var(--g2); }
+  .pbar .b { margin-top: 8px; height: 14px; border-radius: 7px; background: var(--g5); overflow: hidden; } .pbar .b i { display: block; height: 100%; width: 62%; background: linear-gradient(90deg, #8d9c58, #2e7d32); }
+  .tapa { position: absolute; inset: 0; z-index: 25; background: rgba(31,42,16,.94); color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 30px; gap: 14px; }
+  .tapa .ic { width: 64px; height: 64px; } .tapa h3 { font-size: 22px; } .tapa p { font-size: 14.5px; color: #dfe5c9; line-height: 1.45; }
+  .tapa .btn { width: auto; padding: 0 26px; }
+  .toast { position: absolute; left: 14px; right: 14px; top: 12px; z-index: 40; display: flex; gap: 12px; align-items: center; padding: 14px 16px; border-radius: 14px; background: var(--ok); color: #fff; font: 800 16px 'Inter'; box-shadow: 0 14px 30px rgba(46,125,50,.4); }
+</style>
+</head>
+<body>
+<div id="scr"></div>
+<script src="comun.js"></script>
+<script>
+const $ = (id) => document.getElementById(id);
+const kb = () => {
+  const r = (ks) => `<div class="r">${ks.split('').map((k) => `<span class="k">${k}</span>`).join('')}</div>`;
+  return `<div class="kb">${r('1234567890')}${r('qwertyuiop')}${r('asdfghjklñ')}<div class="r"><span class="k w">⇧</span>${'zxcvbnm'.split('').map((k) => `<span class="k">${k}</span>`).join('')}<span class="k w">⌫</span></div>
+    <div class="r"><span class="k w">?123</span><span class="k">,</span><span class="k sp"></span><span class="k">.</span><span class="k go">Ir</span></div></div>`;
+};
+const chrome = (url, foc) => `<div class="chrome"><div class="addr ${foc ? 'foc' : ''}" data-t="url">${url ? ic('lock') + url : '<span class="ph">Buscar o escribir dirección web</span>'}</div><div class="dots"></div></div>`;
+const NB = [['todas', 'Todas', 'list'], ['insc', 'Inscripción', 'edit'], ['prox', 'Próximas', 'clock'], ['disp', 'Disponibles', 'play'], ['calif', 'Calificación', 'hour'], ['res', 'Resultados', 'star']];
+const barra = (on, n) => `<div class="bar" data-t="barra">${NB.map(([k, l, i]) => `<div class="${k === on ? 'on' : ''}" data-t="b-${k}">${ic(i)}${l}${n[k] ? `<span class="n" data-t="n-${k}">${n[k]}</span>` : ''}</div>`).join('')}</div>`;
+const perfilTop = () => `<div class="prof" data-t="perfil"><div class="r1"><div class="av">CM</div><div><b>${D.nombre}</b><span>${D.grado} · CI ${D.ci}</span></div></div>
+  <div class="r2"><button class="sb ok" data-t="actualizar">${ic('refresh')}Actualizar</button><button class="sb red" data-t="salir">${ic('out')}Salir</button></div></div>`;
+const info = (extra) => `<div class="rows"><div>${ic('cal')}Fecha<b>${D.fecha}</b></div><div>${ic('clock')}Hora<b>${D.hora}</b></div><div>${ic('hour')}Duración<b>${D.dur}</b></div>${extra || ''}</div>`;
+const T_INSC = () => `<div class="cardx" data-t="tarjeta"><h4>${D.examen}</h4><div class="ses">${D.sesion} · ${D.dep}</div>
+  <div class="stamp" data-t="inscrito">${ic('tick')}INSCRITO</div>${info()}<button class="btn out" data-t="consent">${ic('down')}Descargar Consentimiento</button></div>`;
+const T_PROX = () => `<div class="cardx" data-t="tarjeta"><h4>${D.examen}</h4><div class="ses">${D.sesion} · ${D.dep}</div>${info(`<div>${ic('list')}Preguntas<b>${D.preg}</b></div>`)}
+  <div class="cd" data-t="reloj"><div><b>02</b><span>DÍAS</span></div><div><b>05</b><span>HORAS</span></div><div><b>12</b><span>MINUTOS</span></div></div>
+  <button class="btn org" data-t="lobby">${ic('door')}Entrar al Lobby</button></div>`;
+const T_VIVO = () => `<div class="cardx" data-t="tarjeta"><div class="live" data-t="envivo"><i></i>EN VIVO — puede rendir ahora</div><h4>${D.examen}</h4><div class="ses">${D.sesion} · ${D.dep}</div>${info()}
+  <button class="btn ok" data-t="entrar">${ic('play')}Entrar al Examen</button></div>`;
+const T_ENV = () => `<div class="cardx" data-t="tarjeta"><h4>${D.examen}</h4><div class="ses">${D.sesion} · ${D.dep}</div>
+  <div style="display:flex;gap:8px;flex-wrap:wrap"><div class="stamp" data-t="enviada">${ic('tick')}EVALUACIÓN ENVIADA</div><div class="stamp blue">YA ENVIASTE</div></div>${info()}
+  <button class="btn gray" data-t="bloq">${ic('lock')}Examen enviado</button></div>`;
+function perfil(tab, card, n, sect, scroll, toast) {
+  return chrome('minerva.policia.bo') + `<div class="page"><div class="inner" style="top:${-(scroll || 0)}px">${perfilTop()}<div class="sect">${sect}</div>${card}</div>
+    ${toast ? `<div class="toast" data-t="toast">${ic('check')}¡Examen Disponible!</div>` : ''}${barra(tab, n)}</div>`;
+}
+function portal() {
+  const c = (t, nm, p, tag, i, cls) => `<div class="pc ${cls || ''}" data-t="${t}"><div class="i">${ic(i)}</div><div><h3>${nm}</h3><p>${p}</p><span class="tag">${tag}</span></div></div>`;
+  return chrome('minerva.policia.bo') + `<div class="page"><div class="portal"><div class="head"><img class="em" src="minerva_emblem.png"><img class="wd" src="minerva_word.png">
+    <p>Sistema de Evaluación Psicológica — Policía Boliviana</p><h2>Selecciona tu tipo de acceso</h2></div><div class="pcs">
+    ${c('admin', 'Administrador', 'Personal del sistema', 'Usuario y contraseña', 'shield')}
+    ${c('policia', 'Policía', 'Policías que rinden su evaluación', 'Carnet y escalafón policial', 'user')}
+    ${c('prereg', 'Prerregistro', 'Policías que se preparan para el examen', 'Carnet y escalafón policial', 'doc')}
+    ${c('postulante', 'Postulante', 'Aspirantes de primer ingreso', 'Carnet y fecha de nacimiento', 'userplus')}</div></div></div>`;
+}
+function login(ci, esc, foc, teclado, err) {
+  const v = (x, ph) => (x ? x : `<span class="ph">${ph}</span>`);
+  return chrome('minerva.policia.bo') + `<div class="page"><div class="login"><div class="top"><img src="minerva_emblem.png"><div><h2>Acceso Policía</h2><p>Ingrese con su carnet y su escalafón</p></div></div>
+    <label class="lab">Número de carnet</label><div class="inp ${foc === 'ci' ? 'foc' : ''}" data-t="ci">${ic('id')}${v(ci, 'Ej: 5520468')}</div>
+    <label class="lab">Escalafón policial</label><div class="inp ${foc === 'esc' ? 'foc' : ''}" data-t="esc">${ic('lock')}${v(esc, 'Ej: 5801-OF')}</div>
+    <div class="hint">Primero los números y después las letras.</div>
+    ${err ? `<div class="alert r" data-t="error">${ic('alert')}<div><b>${err}</b>Revise el escalafón.</div></div>` : ''}
+    <button class="btn" style="margin-top:46px" data-t="ingresar">${ic('in')}Ingresar al Sistema</button></div>${teclado ? kb() : ''}</div>`;
+}
+function lobby() {
+  return chrome('minerva.policia.bo') + `<div class="page"><div class="disp"><div class="hero" style="background:linear-gradient(150deg,#5a6e2c,#2f3d17)">${ic('door')}<h2>Lobby</h2><p>Sala de espera del examen</p></div>
+    <div class="cardx" style="margin:14px 0" data-t="lobbyInfo"><h4>${D.examen}</h4>
+      <div class="rows"><div>${ic('hour')}Duración<b>${D.dur}</b></div><div>${ic('refresh')}Intentos<b>1</b></div><div>${ic('check')}Estado de la inscripción<b style="color:var(--ok)" data-t="estado">HABILITADO</b></div></div></div>
+    <div class="cardx" style="margin:0" data-t="inicio"><h4 style="text-align:center">Tiempo para inicio</h4>
+      <div class="cd"><div><b>00</b><span>DÍAS</span></div><div><b>00</b><span>HORAS</span></div><div><b>04</b><span>MINUTOS</span></div><div><b>32</b><span>SEGUNDOS</span></div></div>
+      <button class="btn gray" data-t="esperando">${ic('clock')}Esperando Hora de Inicio</button></div></div></div>`;
+}
+function disponible(scroll, chk, lib, turno) {
+  return chrome('minerva.policia.bo') + `<div class="page"><div class="inner disp" style="top:${-scroll}px">
+    <div class="hero" data-t="hero">${ic('check')}<h2>¡Examen Disponible!</h2><p>¡Puedes iniciar tu examen ahora!</p></div>
+    <div class="cardx" style="margin:14px 0"><h4>${D.examen}</h4>${info(`<div>${ic('list')}Preguntas<b>${D.preg}</b></div>`)}</div>
+    <div class="terms" data-t="terminos"><h4>Términos y Condiciones de Uso durante la Evaluación</h4><ul>${TERMINOS.map((x) => `<li>${x}</li>`).join('')}</ul>
+      <div class="chk" data-t="casilla"><div class="bx ${chk ? 'on' : ''}" data-t="caja">${chk ? ic('tick') : ''}</div>He leído completamente y acepto los Términos y Condiciones</div></div>
+    ${turno ? `<div class="alert y" data-t="turno">${ic('clock')}<div><b>Su turno de ingreso se habilita en 12 s</b>Espere sin salir de esta página.</div></div>` : ''}
+    <button class="btn ${chk ? 'ok' : 'gray'}" style="margin-top:14px" data-t="iniciar">${ic('play')}${lib ? 'Liberando Preguntas...' : 'Iniciar Examen'}</button></div></div>`;
+}
+function examen(o) {
+  o = o || {};
+  const n = o.n || 1, resp = o.resp, done = o.done == null ? (resp ? n : n - 1) : o.done;
+  const tx = `<div class="xtop" data-t="xtop"><div class="t" data-t="xnombre">${D.examen}</div><div class="r"><span class="clock" data-t="xreloj">${ic('clock')}${o.reloj || '01:28:45'}</span>
+    <span class="av2" data-t="xavance">${done} / ${D.preg}</span><span class="sp"></span><button class="sb red" data-t="xsalir">${ic('out')}Salir</button><button class="sb ok" data-t="xenviar">${ic('send')}Enviar</button></div>
+    <div class="prog"><i style="width:${(done / D.preg) * 100}%"></i></div></div>`;
+  const ops = OPCIONES.map((x, i) => `<div class="op ${resp === i ? 'on' : ''}" ${i === 1 ? 'data-t="op1"' : i === 0 ? 'data-t="op0"' : ''}><span class="o"></span>${x}</div>`).join('');
+  const ult = n === D.preg;
+  const nav = `<div class="nav" data-t="xnav"><div class="ar" data-t="xant">${ic('left')}</div><div class="num" data-t="xnum">${n} / ${D.preg}</div>
+    ${ult ? `<div class="env" data-t="xenvex">${ic('send')}Enviar examen</div>` : `<div class="ar" data-t="xsig">${ic('right')}</div>`}</div>`;
+  const cells = Array.from({ length: 40 }, (_, i) => `<i class="${i < done ? 'v' : ''} ${i + 1 === n ? 'c' : ''}" ${i === 5 ? 'data-t="celda"' : ''}>${i + 1}</i>`).join('');
+  const mapa = `<div class="mapa" data-t="mapa"><h4>${ic('grid')}Mapa de preguntas</h4><div class="mg">${cells}</div></div>`;
+  const q = `<div class="q" data-t="pregunta"><div class="h">Pregunta ${n} de ${D.preg} <span class="tg ${resp != null ? 'r' : 'p'}" data-t="xtag">${resp != null ? 'Respondida' : 'Pendiente'}</span></div>
+    <div class="tx">${PREGUNTA}</div><div class="ops" data-t="ops">${ops}</div></div>`;
+  return chrome('minerva.policia.bo') + `<div class="page">${tx}<div class="inner" style="position:relative;top:${-(o.scroll || 0)}px">${q}${nav}${mapa}</div>
+    ${o.tapa ? `<div class="tapa" data-t="tapa">${ic('alert')}<h3>Las preguntas están ocultas</h3><p>Salió de la pantalla del examen. Esta salida quedó registrada.</p><button class="btn gold" data-t="continuar">${ic('hand')}Toque para continuar</button></div>` : ''}
+    ${o.modal || ''}</div>`;
+}
+const modalFaltan = () => `<div class="veil"><div class="modal" data-t="modal"><div class="alert y" style="margin:0" data-t="noenviada">${ic('alert')}<div><b>Su evaluación todavía NO fue enviada</b></div></div>
+  <h3 data-t="faltan">Le faltan 3 preguntas</h3><div class="sub">Toque un número para ir a esa pregunta</div><div class="chips" data-t="chips"><i data-t="chip1">12</i><i>47</i><i>63</i></div>
+  <button class="btn org" data-t="responder">${ic('edit')}Responder las que faltan</button></div></div>`;
+const modalListo = () => `<div class="veil"><div class="modal" data-t="modal"><div class="alert y" style="margin:0" data-t="noenviada">${ic('alert')}<div><b>Su evaluación todavía NO fue enviada</b></div></div>
+  <h3 data-t="listo">¡Todo listo! Falta enviar</h3><div class="ring" data-t="anillo"><div>100 %</div></div>
+  <button class="btn ok" data-t="enviarEx">${ic('tick')}✓ Enviar Examen</button></div></div>`;
+function full(kind) {
+  const c = chrome('minerva.policia.bo');
+  if (kind === 'enviando') return c + `<div class="page"><div class="full"><div class="big">${ic('send')}</div><h2>Enviando tu examen</h2><p>No cierre esta página.</p>
+    <div class="pbar" data-t="progreso">Progreso del envío<div class="b"><i></i></div></div></div></div>`;
+  if (kind === 'enviado') return c + `<div class="page"><div class="full" data-t="exito"><div class="big">${ic('check')}</div><h2>¡Examen Enviado Exitosamente!</h2>
+    <div class="stats"><div><b>90</b><span>Preguntas</span></div><div><b>52 min</b><span>Duración</span></div></div>
+    <button class="btn" data-t="volver">${ic('left')}Volver al Perfil</button></div></div>`;
+  if (kind === 'error') return c + `<div class="page"><div class="full" data-t="errorEnvio"><div class="big r">${ic('alert')}</div><h2>Error en el envío</h2><p>No cierre la página.</p>
+    <button class="btn red" data-t="reintentar">${ic('refresh')}Reintentar Envío</button></div></div>`;
+  return c + `<div class="page"><div class="full" data-t="agotado"><div class="big y">${ic('clock')}</div><h2>Tiempo Agotado</h2><p>Su examen se envía con lo que respondió.</p>
+    <div class="pbar">Progreso del envío<div class="b"><i></i></div></div></div></div>`;
+}
+const N0 = { todas: 1, insc: 1 }, NP = { todas: 1, prox: 1 }, ND = { todas: 1, disp: 1 }, NC = { todas: 1, calif: 1 };
+const E = {
+  'm-url-vacio': () => chrome('', true) + `<div class="page"><div class="newtab"><div class="g">Chrome</div></div>${kb()}</div>`,
+  'm-url': () => chrome('minerva.policia.bo', true) + `<div class="page"><div class="sug"><div>${ic('refresh')}<span><b>minerva.policia.bo</b></span></div></div>${kb()}</div>`,
+  'm-portal': () => portal(),
+  'm-login': () => login('', '', 'ci', false),
+  'm-login-kb1': () => login('', '', 'ci', true),
+  'm-login-kb2': () => login('5520468', '', 'esc', true),
+  'm-login-kb': () => login('5520468', '5801-OF', 'esc', true),
+  'm-login-lleno': () => login('5520468', '5801-OF', '', false),
+  'm-login-error': () => login('5520468', '5801-OF', '', false, 'Escalafón incorrecto'),
+  'm-todas': () => perfil('todas', T_INSC(), N0, 'Todas'),
+  'm-insc': () => perfil('insc', T_INSC(), N0, 'Inscripción'),
+  'm-prox': () => perfil('prox', T_PROX(), NP, 'Próximas'),
+  'm-prox-scroll': () => perfil('prox', T_PROX(), NP, 'Próximas', 150),
+  'm-lobby': () => lobby(),
+  'm-disptab': () => perfil('disp', T_VIVO(), ND, 'Disponibles'),
+  'm-vivo': () => perfil('todas', T_VIVO(), ND, 'Todas', 0, true),
+  'm-disp': () => disponible(0),
+  'm-terms': () => disponible(330),
+  'm-check': () => disponible(330, true),
+  'm-lib': () => disponible(330, true, true),
+  'm-turno': () => disponible(400, true, false, true),
+  'm-preg': () => examen({ n: 1 }),
+  'm-resp': () => examen({ n: 1, resp: 1 }),
+  'm-resp2': () => examen({ n: 1, resp: 0 }),
+  'm-preg6': () => examen({ n: 6, done: 5 }),
+  'm-mapa': () => examen({ n: 6, done: 5, scroll: 470 }),
+  'm-tapa': () => examen({ n: 6, done: 5, tapa: true }),
+  'm-ultima': () => examen({ n: 90, resp: 2, done: 87, reloj: '00:38:10' }),
+  'm-faltan': () => examen({ n: 90, resp: 2, done: 87, reloj: '00:38:10', modal: modalFaltan() }),
+  'm-listo': () => examen({ n: 90, resp: 2, done: 90, reloj: '00:36:02', modal: modalListo() }),
+  'm-enviando': () => full('enviando'), 'm-enviado': () => full('enviado'), 'm-error': () => full('error'), 'm-agotado': () => full('agotado'),
+  'm-enviada': () => perfil('todas', T_ENV(), NC, 'Todas'),
+};
+window.ESTADOS = Object.keys(E);
+window.mostrar = (s) => { $('scr').innerHTML = E[s](); };
+window.mostrar(location.hash.slice(1) || 'm-portal');
+</script>
+</body>
+</html>
